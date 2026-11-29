@@ -659,6 +659,8 @@ public class German extends Grammar {
         text("advancements.reikos_furniture.stargazer.description", "Betrachte den Nachthimmel durch ein Teleskop");
         text("advancements.reikos_furniture.mad_scientist.title", "Verrückter Wissenschaftler");
         text("advancements.reikos_furniture.mad_scientist.description", "Braue einen Trank in einem Alembik");
+        noun("elevator", "Aufzug", M);
+        text("subtitles.reikos_furniture.elevator", "Aufzug klingelt");
     }
 
     private void painting(String id, String title) {

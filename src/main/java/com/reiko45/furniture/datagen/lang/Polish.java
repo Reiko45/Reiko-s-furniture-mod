@@ -712,6 +712,8 @@ public class Polish extends SlavicGrammar {
         text("advancements.reikos_furniture.stargazer.description", "Popatrz na nocne niebo przez teleskop");
         text("advancements.reikos_furniture.mad_scientist.title", "Szalony naukowiec");
         text("advancements.reikos_furniture.mad_scientist.description", "Uwarz miksturę w alembiku");
+        noun("elevator", "Winda", F);
+        text("subtitles.reikos_furniture.elevator", "Winda dzwoni");
     }
 
     private void painting(String id, String title) {

@@ -94,6 +94,7 @@ public final class DataGenerators {
             new CatalogData(),
             new LightingData(),
             new com.reiko45.furniture.core.smarthome.SmartHomeData(),
+            new com.reiko45.furniture.core.elevator.ElevatorData(),
             new com.reiko45.furniture.core.text.TextSignsData(),
             new MailData(),
             new ToolsData());

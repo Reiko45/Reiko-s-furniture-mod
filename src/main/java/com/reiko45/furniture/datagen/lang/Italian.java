@@ -687,6 +687,8 @@ public class Italian extends RomanceGrammar {
         text("advancements.reikos_furniture.stargazer.description", "Guarda il cielo notturno con un telescopio");
         text("advancements.reikos_furniture.mad_scientist.title", "Scienziato pazzo");
         text("advancements.reikos_furniture.mad_scientist.description", "Prepara una pozione in un alambicco");
+        noun("elevator", "Ascensore", M);
+        text("subtitles.reikos_furniture.elevator", "L'ascensore suona");
     }
 
     private void painting(String id, String title) {

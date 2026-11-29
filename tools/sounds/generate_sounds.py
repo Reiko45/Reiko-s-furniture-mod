@@ -319,6 +319,11 @@ def churn(rnd):
     return out * env(n, 0.02, 0.2)
 
 
+def elevator():
+    """An elevator arriving: one soft, bright chime."""
+    return bell(1046.5, 1.1, 3.5)
+
+
 def toolbox_latch():
     tt = t(0.25)
     click = np.zeros(len(tt))
@@ -357,4 +362,5 @@ if __name__ == "__main__":
     write("basket_swish", basket_swish(rnd), 0.6)
     write("slide", slide(rnd), 0.6)
     write("churn", churn(rnd), 0.6)
+    write("elevator", elevator(), 0.5)
     print("sounds written to", os.path.normpath(OUT))

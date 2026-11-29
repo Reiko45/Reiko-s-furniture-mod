@@ -711,6 +711,8 @@ public class Russian extends SlavicGrammar {
         text("advancements.reikos_furniture.stargazer.description", "Посмотрите на ночное небо в телескоп");
         text("advancements.reikos_furniture.mad_scientist.title", "Безумный учёный");
         text("advancements.reikos_furniture.mad_scientist.description", "Сварите зелье в перегонном кубе");
+        noun("elevator", "Лифт", M);
+        text("subtitles.reikos_furniture.elevator", "Звонит лифт");
     }
 
     private void painting(String id, String title) {

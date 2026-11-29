@@ -1564,6 +1564,32 @@ def lab_textures():
     save(img, "block/lab/plasma.png", frametime=3)
 
 
+def elevator_plate():
+    """The elevator's steel plate: brushed steel with a rim, rivets and a pale arrow up and an arrow down."""
+    img = new(color=(0x5C, 0x60, 0x68))
+    px = img.load()
+    for y in range(16):
+        for x in range(16):
+            if (x + y * 3) % 7 == 0:
+                px[x, y] = (0x66, 0x6A, 0x72, 255)  # brushed streaks
+    for i in range(2, 14):  # the rim of the 12x12 plate the model shows
+        for x, y in ((i, 2), (i, 13), (2, i), (13, i)):
+            px[x, y] = (0x80, 0x86, 0x8E, 255)
+    for x, y in ((3, 3), (12, 3), (3, 12), (12, 12)):
+        px[x, y] = (0xA8, 0xAE, 0xB6, 255)  # rivets
+    arrow = (0xF2, 0xD8, 0x6A, 255)
+    for row, half in ((4, 0), (5, 1), (6, 2)):  # up arrow
+        for x in range(8 - half - 1, 8 + half + 1):
+            px[x, row] = arrow
+    for x in (7, 8):
+        px[x, 7] = arrow
+        px[x, 8] = arrow
+    for row, half in ((11, 0), (10, 1), (9, 2)):  # down arrow, sharing the stem
+        for x in range(8 - half - 1, 8 + half + 1):
+            px[x, row] = arrow
+    save(img, "block/decor/elevator_plate.png")
+
+
 if __name__ == "__main__":
     catalog_item()
     style_textures()
@@ -1596,4 +1622,5 @@ if __name__ == "__main__":
     arcade_screen()
     smart_home()
     lab_textures()
+    elevator_plate()
     print("textures written to", os.path.normpath(ROOT))

@@ -674,6 +674,8 @@ public class Japanese extends CjkGrammar {
         text("advancements.reikos_furniture.stargazer.description", "望遠鏡で夜空を見る");
         text("advancements.reikos_furniture.mad_scientist.title", "マッドサイエンティスト");
         text("advancements.reikos_furniture.mad_scientist.description", "蒸留器でポーションを醸造する");
+        noun("elevator", "エレベーター", N);
+        text("subtitles.reikos_furniture.elevator", "エレベーターのチャイム");
     }
 
     private void painting(String id, String title) {

@@ -647,6 +647,8 @@ public class French extends RomanceGrammar {
         text("advancements.reikos_furniture.stargazer.description", "Observe le ciel nocturne avec un télescope");
         text("advancements.reikos_furniture.mad_scientist.title", "Savant fou");
         text("advancements.reikos_furniture.mad_scientist.description", "Prépare une potion dans un alambic");
+        noun("elevator", "Ascenseur", M);
+        text("subtitles.reikos_furniture.elevator", "L'ascenseur sonne");
     }
 
     private void painting(String id, String title) {
