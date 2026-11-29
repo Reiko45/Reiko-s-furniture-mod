@@ -10,6 +10,17 @@
     "reikos_furniture:cherry_french_door",
     "reikos_furniture:bamboo_french_door",
     "reikos_furniture:crimson_french_door",
-    "reikos_furniture:warped_french_door"
+    "reikos_furniture:warped_french_door",
+    "reikos_furniture:oak_stable_door",
+    "reikos_furniture:spruce_stable_door",
+    "reikos_furniture:birch_stable_door",
+    "reikos_furniture:jungle_stable_door",
+    "reikos_furniture:acacia_stable_door",
+    "reikos_furniture:dark_oak_stable_door",
+    "reikos_furniture:mangrove_stable_door",
+    "reikos_furniture:cherry_stable_door",
+    "reikos_furniture:bamboo_stable_door",
+    "reikos_furniture:crimson_stable_door",
+    "reikos_furniture:warped_stable_door"
   ]
 }

@@ -45,6 +45,14 @@ public class DisplayBlockEntity extends BlockEntity {
 
     /** The slot one more of this item would go in (topping up a matching stack first), or -1 if it doesn't fit. */
     private int slotFor(ItemStack stack) {
+        int own = getBlockState().getBlock() instanceof DisplayFurnitureBlock display ? display.slotFor(stack) : -1;
+        if (own >= 0) {
+            // This item has its own spot: there or nowhere.
+            ItemStack existing = own < items.size() ? items.get(own) : null;
+            boolean fits = existing != null && (existing.isEmpty()
+                    || existing.getCount() < maxPerSlot() && ItemStack.isSameItemSameComponents(existing, stack));
+            return fits ? own : -1;
+        }
         for (int i = 0; i < items.size(); i++) {
             ItemStack existing = items.get(i);
             if (!existing.isEmpty() && existing.getCount() < maxPerSlot() && ItemStack.isSameItemSameComponents(existing, stack)) {

@@ -305,6 +305,20 @@ def slide(rnd):
     return rub * swell * 0.7
 
 
+def churn(rnd):
+    """A butter churn: the dasher thumps down into the milk, which sloshes, twice a second."""
+    n = int(RATE * 2.0)
+    tt = t(2.0)
+    out = np.zeros(n)
+    step = int(RATE * 0.5)
+    for start in range(0, n - step + 1, step):
+        m = min(step, n - start)
+        thump = np.sin(2 * np.pi * 110 * tt[:m]) * np.exp(-tt[:m] * 35) * 0.8
+        slosh = lowpass(rnd.standard_normal(m), 700) * np.exp(-((tt[:m] - 0.12) ** 2) / 0.004) * 0.5
+        out[start:start + m] += thump + slosh
+    return out * env(n, 0.02, 0.2)
+
+
 def toolbox_latch():
     tt = t(0.25)
     click = np.zeros(len(tt))
@@ -342,4 +356,5 @@ if __name__ == "__main__":
     write("punch_thud", punch_thud(rnd), 0.7)
     write("basket_swish", basket_swish(rnd), 0.6)
     write("slide", slide(rnd), 0.6)
+    write("churn", churn(rnd), 0.6)
     print("sounds written to", os.path.normpath(OUT))

@@ -1,0 +1,117 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_body"
+      },
+      "when": {
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_end"
+      },
+      "when": {
+        "facing": "north",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_end",
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_body",
+        "y": 90
+      },
+      "when": {
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_end",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_end",
+        "y": 270
+      },
+      "when": {
+        "facing": "east",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_body",
+        "y": 180
+      },
+      "when": {
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_end",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_end"
+      },
+      "when": {
+        "facing": "south",
+        "right": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_body",
+        "y": 270
+      },
+      "when": {
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_end",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "left": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/bamboo_feeding_trough_end",
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "right": "false"
+      }
+    }
+  ]
+}

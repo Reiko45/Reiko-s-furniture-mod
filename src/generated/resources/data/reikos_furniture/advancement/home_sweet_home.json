@@ -71,6 +71,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "farm": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#reikos_furniture:rooms/farm"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "gameroom": {
       "conditions": {
         "items": [
@@ -379,6 +389,9 @@
     ],
     [
       "playground"
+    ],
+    [
+      "farm"
     ]
   ],
   "rewards": {

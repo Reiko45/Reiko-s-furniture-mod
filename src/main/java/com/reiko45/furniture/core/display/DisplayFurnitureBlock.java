@@ -49,6 +49,14 @@ public class DisplayFurnitureBlock extends FurnitureBlock implements EntityBlock
         return true;
     }
 
+    /**
+     * The one slot an item must go in (a saddle rack keeps the saddle on its arm), or -1 for any free slot
+     * (the default).
+     */
+    public int slotFor(ItemStack stack) {
+        return -1;
+    }
+
     @Override
     @Nullable
     public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {

@@ -91,7 +91,7 @@ public final class DecorFurniture {
     }
 
     /** The vanilla wood's door sounds; other mods' woods sound like oak. */
-    private static BlockSetType blockSetType(FurnitureWood wood) {
+    public static BlockSetType blockSetType(FurnitureWood wood) {
         return switch (wood.id()) {
             case "spruce" -> BlockSetType.SPRUCE;
             case "birch" -> BlockSetType.BIRCH;

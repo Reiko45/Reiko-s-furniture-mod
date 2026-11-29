@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "minecraft:warped_planks"
+    },
+    "T": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "TPT",
+    "T T"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:warped_saddle_rack"
+  }
+}

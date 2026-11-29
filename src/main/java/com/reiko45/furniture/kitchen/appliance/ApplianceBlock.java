@@ -104,7 +104,7 @@ public class ApplianceBlock extends FurnitureBlock implements EntityBlock {
 
     @Override
     public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
-        if (state.getValue(RUNNING) && type != ApplianceType.BLENDER && random.nextInt(3) == 0) {
+        if (state.getValue(RUNNING) && type != ApplianceType.BLENDER && type != ApplianceType.CHURN && random.nextInt(3) == 0) {
             level.addParticle(ParticleTypes.WHITE_SMOKE, pos.getX() + 0.5, pos.getY() + 0.8, pos.getZ() + 0.5, 0, 0.02, 0);
         }
     }

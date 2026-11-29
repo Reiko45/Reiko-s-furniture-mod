@@ -116,7 +116,9 @@ public class CafeData implements RoomData {
         oven(output, "cookies", new ItemStack(Items.COOKIE, 8), 100, Items.WHEAT, Items.WHEAT, Items.COCOA_BEANS);
         oven(output, "cake", new ItemStack(Items.CAKE), 160, Items.WHEAT, Items.SUGAR, Items.EGG, Items.MILK_BUCKET);
         oven(output, "pumpkin_pie", new ItemStack(Items.PUMPKIN_PIE), 120, Items.PUMPKIN, Items.SUGAR, Items.EGG);
-        oven(output, "croissant", new ItemStack(CROISSANT.get(), 3), 120, Items.WHEAT, Items.WHEAT, Items.MILK_BUCKET);
+        // Milk or butter from the churn (one recipe, so the catalog finds it either way).
+        oven(output, "croissant", new ItemStack(CROISSANT.get(), 3), 120, Ingredient.of(Items.WHEAT), Ingredient.of(Items.WHEAT),
+                Ingredient.of(Items.MILK_BUCKET, com.reiko45.furniture.farm.FarmFurniture.BUTTER.get()));
         oven(output, "cupcake", new ItemStack(CUPCAKE.get(), 2), 120, Items.WHEAT, Items.SUGAR, Items.EGG, Items.COCOA_BEANS);
         oven(output, "berry_muffin", new ItemStack(BERRY_MUFFIN.get(), 2), 120, Items.WHEAT, Items.SUGAR, Items.SWEET_BERRIES);
         iceCream(output, CHOCOLATE_ICE_CREAM.get(), Items.COCOA_BEANS);
@@ -125,8 +127,12 @@ public class CafeData implements RoomData {
     }
 
     private static void oven(RecipeOutput output, String name, ItemStack result, int ticks, ItemLike... ingredients) {
+        oven(output, name, result, ticks, java.util.Arrays.stream(ingredients).map(Ingredient::of).toArray(Ingredient[]::new));
+    }
+
+    private static void oven(RecipeOutput output, String name, ItemStack result, int ticks, Ingredient... ingredients) {
         output.accept(ReikosFurniture.id("appliance/oven_" + name), new ApplianceRecipe(ApplianceType.OVEN.id(),
-                java.util.Arrays.stream(ingredients).map(Ingredient::of).toList(), result, ticks), null);
+                List.of(ingredients), result, ticks), null);
     }
 
     private static void iceCream(RecipeOutput output, Item result, Item flavor) {

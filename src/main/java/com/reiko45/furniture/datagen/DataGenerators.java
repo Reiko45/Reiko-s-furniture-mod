@@ -87,6 +87,7 @@ public final class DataGenerators {
             new com.reiko45.furniture.camping.CampingData(),
             new com.reiko45.furniture.gym.GymData(),
             new com.reiko45.furniture.playground.PlaygroundData(),
+            new com.reiko45.furniture.farm.FarmData(),
             new com.reiko45.furniture.villager.VillagerData(),
             new StyleData(),
             new CatalogData(),

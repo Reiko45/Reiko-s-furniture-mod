@@ -610,6 +610,17 @@ public class German extends Grammar {
         single("bird_bath", "Vogeltränke");
         text("room.reikos_furniture.playground", "Spielplatz & Garten");
         text("subtitles.reikos_furniture.slide", "Jemand rutscht");
+        noun("feeding_trough", "Futtertrog", M);
+        noun("saddle_rack", "Sattelhalter", M);
+        noun("stable_door", "Stalltür", F);
+        noun("nesting_box", "Nistkasten", M);
+        single("water_trough", "Wassertrog");
+        single("straw_bale", "Strohballen");
+        single("butter_churn", "Butterfass");
+        single("milk_can", "Milchkanne");
+        text("room.reikos_furniture.farm", "Bauernhof & Stall");
+        text("subtitles.reikos_furniture.churn", "Butterfass stampft");
+        text("item.reikos_furniture.butter", "Butter");
     }
 
     private void painting(String id, String title) {

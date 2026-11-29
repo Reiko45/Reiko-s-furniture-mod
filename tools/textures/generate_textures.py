@@ -753,6 +753,21 @@ def cafe_foods():
         save(img, f"item/{name}.png")
 
     ice_cream((0x7A, 0x4A, 0x2C), (0x58, 0x32, 0x1C), "chocolate_ice_cream")
+
+    # Butter from the churn: a pale yellow block, its top lighter, on a little paper wrapper.
+    img, px = canvas()
+    top, side, shade, paper = (0xFF, 0xF0, 0x9A), (0xF4, 0xD8, 0x62), (0xD2, 0xB0, 0x40), (0xF2, 0xF0, 0xE6)
+    for x in range(2, 14):  # the paper underneath
+        for y in range(11, 14):
+            put(px, x, y, paper if y < 13 else (0xC8, 0xC4, 0xB4))
+    for x in range(3, 13):
+        for y in range(4, 7):  # the top, seen at an angle
+            put(px, x, y, top)
+        for y in range(7, 12):
+            put(px, x, y, shade if x >= 11 else side)
+    for x in (4, 5):  # a smear where it was cut
+        put(px, x, 5, (0xFF, 0xFA, 0xD0))
+    save(img, "item/butter.png")
     ice_cream((0xE8, 0x5A, 0x78), (0xB8, 0x3A, 0x58), "berry_ice_cream")
     ice_cream((0x8C, 0xD8, 0x6A), (0x5E, 0xA8, 0x44), "melon_ice_cream")
 

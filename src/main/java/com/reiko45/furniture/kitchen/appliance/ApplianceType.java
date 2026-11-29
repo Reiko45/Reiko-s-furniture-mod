@@ -5,7 +5,7 @@ import java.util.function.Supplier;
 import net.minecraft.sounds.SoundEvent;
 import org.jetbrains.annotations.Nullable;
 
-/** The small appliances (kitchen, bar, theater, studio and café). Each has its own recipes ({@link ApplianceRecipe#appliance()} is the id). */
+/** The small appliances (kitchen, bar, theater, studio, café and farm). Each has its own recipes ({@link ApplianceRecipe#appliance()} is the id). */
 public enum ApplianceType {
     COFFEE_MACHINE("coffee_machine", () -> ModSounds.COFFEE_BREWING.get(), null),
     TOASTER("toaster", null, () -> ModSounds.TOASTER_POP.get()),
@@ -15,7 +15,8 @@ public enum ApplianceType {
     POTTERY_WHEEL("pottery_wheel", () -> ModSounds.POTTERY_WHEEL.get(), null),
     SEWING_MACHINE("sewing_machine", () -> ModSounds.SEWING_MACHINE.get(), null),
     OVEN("oven", null, () -> ModSounds.OVEN_DING.get()),
-    ICE_CREAM_MAKER("ice_cream_maker", () -> ModSounds.BLENDER.get(), null);
+    ICE_CREAM_MAKER("ice_cream_maker", () -> ModSounds.BLENDER.get(), null),
+    CHURN("butter_churn", () -> ModSounds.CHURN.get(), null);
 
     private final String id;
     @Nullable

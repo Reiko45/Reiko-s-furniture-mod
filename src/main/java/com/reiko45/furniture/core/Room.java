@@ -29,7 +29,8 @@ public enum Room {
     SPA("spa", "Spa & Pool"),
     CAMPING("camping", "Camping & Cabin"),
     GYM("gym", "Gym & Sports"),
-    PLAYGROUND("playground", "Playground & Backyard");
+    PLAYGROUND("playground", "Playground & Backyard"),
+    FARM("farm", "Farm & Stable");
 
     private final String id;
     private final String displayName;

@@ -8,9 +8,14 @@
     {
       "item": "minecraft:wheat"
     },
-    {
-      "item": "minecraft:milk_bucket"
-    }
+    [
+      {
+        "item": "minecraft:milk_bucket"
+      },
+      {
+        "item": "reikos_furniture:butter"
+      }
+    ]
   ],
   "result": {
     "count": 3,

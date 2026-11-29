@@ -150,6 +150,11 @@ public final class FurnitureRegistry {
         return block;
     }
 
+    /** Lets a single block catch fire and burn away (wood and color sets get this by themselves). */
+    public static void flammable(DeferredBlock<?> block, int igniteOdds, int burnOdds) {
+        FLAMMABLE.put(block, new int[] {igniteOdds, burnOdds});
+    }
+
     /** Every block with the room it belongs to (null for the workbench), in registration order. */
     public static Map<DeferredBlock<?>, Room> rooms() {
         return Collections.unmodifiableMap(ROOMS);

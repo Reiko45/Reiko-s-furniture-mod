@@ -56,6 +56,9 @@ class Box:
         b.f = [self.f[0] + dx, self.f[1] + dy, self.f[2] + dz]
         b.t = [self.t[0] + dx, self.t[1] + dy, self.t[2] + dz]
         b._uv_from = (self.f, self.t)
+        if self.rotation:  # a turned element turns about a point that moves with it
+            origin = self.rotation["origin"]
+            b.rotation = dict(self.rotation, origin=[origin[0] + dx, origin[1] + dy, origin[2] + dz])
         return b
 
     def json(self, allow_cull=True):

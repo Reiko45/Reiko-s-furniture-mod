@@ -1,0 +1,200 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#hay_side",
+    "hay": "minecraft:block/hay_block_top",
+    "hay_side": "minecraft:block/hay_block_side",
+    "twine": "minecraft:block/brown_wool"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        2
+      ],
+      "to": [
+        16,
+        10,
+        14
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            2,
+            16,
+            14
+          ],
+          "texture": "#hay_side",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            0,
+            2,
+            16,
+            14
+          ],
+          "texture": "#hay_side"
+        },
+        "north": {
+          "uv": [
+            0,
+            6,
+            16,
+            16
+          ],
+          "texture": "#hay_side"
+        },
+        "south": {
+          "uv": [
+            0,
+            6,
+            16,
+            16
+          ],
+          "texture": "#hay_side"
+        },
+        "west": {
+          "uv": [
+            2,
+            6,
+            14,
+            16
+          ],
+          "texture": "#hay",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            2,
+            6,
+            14,
+            16
+          ],
+          "texture": "#hay",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        0,
+        1.9
+      ],
+      "to": [
+        4.5,
+        10.1,
+        14.1
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            3.5,
+            1.9,
+            4.5,
+            14.1
+          ],
+          "texture": "#twine"
+        },
+        "north": {
+          "uv": [
+            11.5,
+            5.9,
+            12.5,
+            16
+          ],
+          "texture": "#twine"
+        },
+        "south": {
+          "uv": [
+            3.5,
+            5.9,
+            4.5,
+            16
+          ],
+          "texture": "#twine"
+        },
+        "west": {
+          "uv": [
+            1.9,
+            5.9,
+            14.1,
+            16
+          ],
+          "texture": "#twine"
+        },
+        "east": {
+          "uv": [
+            1.9,
+            5.9,
+            14.1,
+            16
+          ],
+          "texture": "#twine"
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        0,
+        1.9
+      ],
+      "to": [
+        12.5,
+        10.1,
+        14.1
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            11.5,
+            1.9,
+            12.5,
+            14.1
+          ],
+          "texture": "#twine"
+        },
+        "north": {
+          "uv": [
+            3.5,
+            5.9,
+            4.5,
+            16
+          ],
+          "texture": "#twine"
+        },
+        "south": {
+          "uv": [
+            11.5,
+            5.9,
+            12.5,
+            16
+          ],
+          "texture": "#twine"
+        },
+        "west": {
+          "uv": [
+            1.9,
+            5.9,
+            14.1,
+            16
+          ],
+          "texture": "#twine"
+        },
+        "east": {
+          "uv": [
+            1.9,
+            5.9,
+            14.1,
+            16
+          ],
+          "texture": "#twine"
+        }
+      }
+    }
+  ]
+}

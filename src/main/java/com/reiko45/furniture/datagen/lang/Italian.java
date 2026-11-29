@@ -638,6 +638,17 @@ public class Italian extends RomanceGrammar {
         single("bird_bath", "Bagnetto per uccelli");
         text("room.reikos_furniture.playground", "Parco giochi e giardino");
         text("subtitles.reikos_furniture.slide", "Qualcuno scende dallo scivolo");
+        noun("feeding_trough", "Mangiatoia", F);
+        noun("saddle_rack", "Portasella", M);
+        noun("stable_door", "Porta della stalla", F);
+        noun("nesting_box", "Nido per galline", M);
+        single("water_trough", "Abbeveratoio");
+        single("straw_bale", "Balla di paglia");
+        single("butter_churn", "Zangola");
+        single("milk_can", "Bidone del latte");
+        text("room.reikos_furniture.farm", "Fattoria e stalla");
+        text("subtitles.reikos_furniture.churn", "La zangola batte");
+        text("item.reikos_furniture.butter", "Burro");
     }
 
     private void painting(String id, String title) {

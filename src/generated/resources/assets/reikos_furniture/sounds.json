@@ -23,6 +23,12 @@
     ],
     "subtitle": "subtitles.reikos_furniture.cash_register"
   },
+  "churn": {
+    "sounds": [
+      "reikos_furniture:churn"
+    ],
+    "subtitle": "subtitles.reikos_furniture.churn"
+  },
   "coffee_brewing": {
     "sounds": [
       "reikos_furniture:coffee_brewing"

@@ -108,6 +108,7 @@ public class ReikosFurniture {
         com.reiko45.furniture.camping.CampingFurniture.init();
         com.reiko45.furniture.gym.GymFurniture.init();
         com.reiko45.furniture.playground.PlaygroundFurniture.init();
+        com.reiko45.furniture.farm.FarmFurniture.init();
         StyleFurniture.init();
         Workbench.init();
         Tools.init();

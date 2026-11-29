@@ -599,6 +599,17 @@ public class Portuguese extends RomanceGrammar {
         single("bird_bath", "Bebedouro de Pássaros");
         text("room.reikos_furniture.playground", "Parquinho e Quintal");
         text("subtitles.reikos_furniture.slide", "Alguém desce o escorregador");
+        noun("feeding_trough", "Cocho", M);
+        noun("saddle_rack", "Suporte de Sela", M);
+        noun("stable_door", "Porta de Estábulo", F);
+        noun("nesting_box", "Ninho", M);
+        single("water_trough", "Bebedouro");
+        single("straw_bale", "Fardo de Palha");
+        single("butter_churn", "Batedeira de Manteiga");
+        single("milk_can", "Latão de Leite");
+        text("room.reikos_furniture.farm", "Fazenda e Estábulo");
+        text("subtitles.reikos_furniture.churn", "Batedeira de manteiga bate");
+        text("item.reikos_furniture.butter", "Manteiga");
     }
 
     private void painting(String id, String title) {

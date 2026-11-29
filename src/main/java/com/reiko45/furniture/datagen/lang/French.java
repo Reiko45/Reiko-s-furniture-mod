@@ -598,6 +598,17 @@ public class French extends RomanceGrammar {
         single("bird_bath", "Bain d'oiseaux");
         text("room.reikos_furniture.playground", "Aire de jeux et jardin");
         text("subtitles.reikos_furniture.slide", "Quelqu'un descend le toboggan");
+        noun("feeding_trough", "Mangeoire", F);
+        noun("saddle_rack", "Porte-selle", M);
+        noun("stable_door", "Porte d'écurie", F);
+        noun("nesting_box", "Pondoir", M);
+        single("water_trough", "Abreuvoir");
+        single("straw_bale", "Botte de paille");
+        single("butter_churn", "Baratte");
+        single("milk_can", "Bidon à lait");
+        text("room.reikos_furniture.farm", "Ferme et écurie");
+        text("subtitles.reikos_furniture.churn", "Une baratte cogne");
+        text("item.reikos_furniture.butter", "Beurre");
     }
 
     private void painting(String id, String title) {

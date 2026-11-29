@@ -625,6 +625,17 @@ public class Chinese extends CjkGrammar {
         single("bird_bath", "鸟浴盆");
         text("room.reikos_furniture.playground", "游乐场与后院");
         text("subtitles.reikos_furniture.slide", "滑梯：有人滑下");
+        noun("feeding_trough", "饲料槽", N);
+        noun("saddle_rack", "马鞍架", N);
+        noun("stable_door", "马厩门", N);
+        noun("nesting_box", "产蛋箱", N);
+        single("water_trough", "水槽");
+        single("straw_bale", "稻草捆");
+        single("butter_churn", "黄油搅拌器");
+        single("milk_can", "牛奶罐");
+        text("room.reikos_furniture.farm", "农场与马厩");
+        text("subtitles.reikos_furniture.churn", "黄油搅拌器：咚咚作响");
+        text("item.reikos_furniture.butter", "黄油");
     }
 
     private void painting(String id, String title) {

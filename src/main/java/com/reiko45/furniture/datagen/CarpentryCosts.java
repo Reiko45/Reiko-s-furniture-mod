@@ -50,7 +50,11 @@ final class CarpentryCosts {
             Map.entry("pegboard", 3),
             Map.entry("library_ladder", 2),
             // Playground and backyard
-            Map.entry("picnic_table", 4));
+            Map.entry("picnic_table", 4),
+            // Farm and stable
+            Map.entry("feeding_trough", 2),
+            Map.entry("saddle_rack", 2),
+            Map.entry("stable_door", 3));
 
     private CarpentryCosts() {
     }

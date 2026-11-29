@@ -626,6 +626,17 @@ public class Japanese extends CjkGrammar {
         single("bird_bath", "バードバス");
         text("room.reikos_furniture.playground", "遊び場と裏庭");
         text("subtitles.reikos_furniture.slide", "誰かがすべり台をすべる");
+        noun("feeding_trough", "飼い葉桶", N);
+        noun("saddle_rack", "鞍掛け", N);
+        noun("stable_door", "馬房の扉", N);
+        noun("nesting_box", "産卵箱", N);
+        single("water_trough", "水飲み桶");
+        single("straw_bale", "わらの俵");
+        single("butter_churn", "バターチャーン");
+        single("milk_can", "ミルク缶");
+        text("room.reikos_furniture.farm", "農場と馬小屋");
+        text("subtitles.reikos_furniture.churn", "バターチャーンが鳴る");
+        text("item.reikos_furniture.butter", "バター");
     }
 
     private void painting(String id, String title) {

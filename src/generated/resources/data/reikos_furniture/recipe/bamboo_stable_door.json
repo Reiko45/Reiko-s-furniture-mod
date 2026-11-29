@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "minecraft:bamboo_planks"
+    },
+    "T": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "PP",
+    "TT",
+    "PP"
+  ],
+  "result": {
+    "count": 2,
+    "id": "reikos_furniture:bamboo_stable_door"
+  }
+}

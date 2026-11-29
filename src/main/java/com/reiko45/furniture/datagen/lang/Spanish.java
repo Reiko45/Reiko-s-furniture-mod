@@ -600,6 +600,17 @@ public class Spanish extends RomanceGrammar {
         single("bird_bath", "Bebedero para pájaros");
         text("room.reikos_furniture.playground", "Parque infantil y patio");
         text("subtitles.reikos_furniture.slide", "Alguien se tira por el tobogán");
+        noun("feeding_trough", "Comedero", M);
+        noun("saddle_rack", "Soporte para silla de montar", M);
+        noun("stable_door", "Puerta de establo", F);
+        noun("nesting_box", "Nidal", M);
+        single("water_trough", "Abrevadero");
+        single("straw_bale", "Fardo de paja");
+        single("butter_churn", "Mantequera");
+        single("milk_can", "Cántara de leche");
+        text("room.reikos_furniture.farm", "Granja y establo");
+        text("subtitles.reikos_furniture.churn", "La mantequera bate");
+        text("item.reikos_furniture.butter", "Mantequilla");
     }
 
     private void painting(String id, String title) {

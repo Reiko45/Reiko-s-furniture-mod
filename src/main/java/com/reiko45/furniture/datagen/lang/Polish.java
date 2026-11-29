@@ -663,6 +663,17 @@ public class Polish extends SlavicGrammar {
         single("bird_bath", "Poidełko dla ptaków");
         text("room.reikos_furniture.playground", "Plac zabaw i ogród");
         text("subtitles.reikos_furniture.slide", "Ktoś zjeżdża ze zjeżdżalni");
+        noun("feeding_trough", "Koryto", N);
+        noun("saddle_rack", "Stojak na siodło", M);
+        nounPlural("stable_door", "Drzwi do stajni", N);
+        noun("nesting_box", "Gniazdo dla kur", N);
+        single("water_trough", "Poidło");
+        single("straw_bale", "Bela słomy");
+        single("butter_churn", "Maselnica");
+        single("milk_can", "Bańka na mleko");
+        text("room.reikos_furniture.farm", "Farma i stajnia");
+        text("subtitles.reikos_furniture.churn", "Maselnica stuka");
+        text("item.reikos_furniture.butter", "Masło");
     }
 
     private void painting(String id, String title) {

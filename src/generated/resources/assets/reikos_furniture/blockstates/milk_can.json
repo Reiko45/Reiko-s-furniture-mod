@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "reikos_furniture:block/template/farm/milk_can",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "reikos_furniture:block/template/farm/milk_can"
+    },
+    "facing=south": {
+      "model": "reikos_furniture:block/template/farm/milk_can",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "reikos_furniture:block/template/farm/milk_can",
+      "y": 270
+    }
+  }
+}
