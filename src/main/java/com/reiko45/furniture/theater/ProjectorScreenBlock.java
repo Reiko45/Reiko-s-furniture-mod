@@ -2,6 +2,10 @@ package com.reiko45.furniture.theater;
 
 import com.reiko45.furniture.core.ShapeUtil;
 import com.reiko45.furniture.core.block.FurnitureBlock;
+import com.reiko45.furniture.core.placement.MultiBlockPiece;
+import com.reiko45.furniture.core.placement.PieceLayout;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Locale;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -28,7 +32,7 @@ import org.jetbrains.annotations.Nullable;
  * item places the bottom middle; the rest fills in to its sides and above. A {@link ProjectorBlock}
  * pointed at it lights it up with one of {@link #FILMS} films, each spread over the six parts.
  */
-public class ProjectorScreenBlock extends FurnitureBlock {
+public class ProjectorScreenBlock extends FurnitureBlock implements MultiBlockPiece {
     public static final int FILMS = 3;
     public static final EnumProperty<Part> PART = EnumProperty.create("part", Part.class);
     public static final BooleanProperty LIT = BlockStateProperties.LIT;
@@ -124,13 +128,27 @@ public class ProjectorScreenBlock extends FurnitureBlock {
         if (level.isClientSide) {
             return;
         }
+        for (PieceLayout.Part part : extraParts(pos, state)) {
+            level.setBlock(part.pos(), part.state().setValue(WATERLOGGED, level.getFluidState(part.pos()).getType() == Fluids.WATER),
+                    Block.UPDATE_ALL);
+        }
+    }
+
+    /** The five parts around the bottom middle. */
+    @Override
+    public List<PieceLayout.Part> extraParts(BlockPos main, BlockState state) {
+        List<PieceLayout.Part> parts = new ArrayList<>();
         for (Part part : Part.values()) {
             if (part != Part.BOTTOM_MIDDLE) {
-                BlockPos partPos = partPos(pos, state.getValue(FACING), part);
-                level.setBlock(partPos, state.setValue(PART, part)
-                        .setValue(WATERLOGGED, level.getFluidState(partPos).getType() == Fluids.WATER), Block.UPDATE_ALL);
+                parts.add(new PieceLayout.Part(partPos(main, state.getValue(FACING), part), state.setValue(PART, part).setValue(WATERLOGGED, false)));
             }
         }
+        return parts;
+    }
+
+    @Override
+    public boolean isMainPart(BlockState state) {
+        return state.getValue(PART) == Part.BOTTOM_MIDDLE;
     }
 
     /** A part disappears when one of its neighbouring parts is gone, so the whole screen goes at once. */

@@ -10,8 +10,13 @@ import com.reiko45.furniture.core.registry.ModDataComponents;
 import com.reiko45.furniture.core.tool.DollyItem;
 import com.reiko45.furniture.core.tool.HammerItem;
 import com.reiko45.furniture.core.tool.Tools;
+import com.reiko45.furniture.holiday.HolidayFurniture;
+import com.reiko45.furniture.holiday.StringLightsBlock;
 import com.reiko45.furniture.office.OfficeFurniture;
 import com.reiko45.furniture.office.SafeBlockEntity;
+import com.reiko45.furniture.outdoor.OutdoorFurniture;
+import com.reiko45.furniture.theater.ProjectorScreenBlock;
+import com.reiko45.furniture.theater.TheaterFurniture;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.gametest.framework.GameTest;
@@ -20,8 +25,11 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.GameType;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.ButtonBlock;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.AttachFace;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
@@ -60,6 +68,63 @@ public class ToolGameTests {
         helper.setBlock(new BlockPos(6, 1, 1), Blocks.FURNACE);
         helper.assertValueEqual(HammerItem.rotate(helper.getLevel(), helper.absolutePos(new BlockPos(6, 1, 1)), true),
                 HammerItem.Result.NOT_FURNITURE, "furnace");
+        helper.succeed();
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY)
+    public static void hammerKeepsProjectorScreenWhole(GameTestHelper helper) {
+        BlockPos main = new BlockPos(2, 1, 2);
+        BlockState state = TheaterFurniture.PROJECTOR_SCREEN.get().defaultBlockState().setValue(FurnitureBlock.FACING, Direction.NORTH);
+        helper.getLevel().setBlock(helper.absolutePos(main), state, Block.UPDATE_ALL);
+        state.getBlock().setPlacedBy(helper.getLevel(), helper.absolutePos(main), state, null,
+                new ItemStack(TheaterFurniture.PROJECTOR_SCREEN.get()));
+        BlockPos absolute = helper.absolutePos(main);
+        for (ProjectorScreenBlock.Part clicked : new ProjectorScreenBlock.Part[] {ProjectorScreenBlock.Part.BOTTOM_MIDDLE,
+                ProjectorScreenBlock.Part.TOP_LEFT}) {
+            BlockPos at = ProjectorScreenBlock.partPos(absolute, Direction.NORTH, clicked);
+            helper.assertValueEqual(HammerItem.rotate(helper.getLevel(), at, true), HammerItem.Result.CANNOT_TURN, "screen part " + clicked);
+        }
+        for (ProjectorScreenBlock.Part part : ProjectorScreenBlock.Part.values()) {
+            BlockState now = helper.getLevel().getBlockState(ProjectorScreenBlock.partPos(absolute, Direction.NORTH, part));
+            helper.assertTrue(now.is(TheaterFurniture.PROJECTOR_SCREEN.get()) && now.getValue(ProjectorScreenBlock.PART) == part
+                    && now.getValue(FurnitureBlock.FACING) == Direction.NORTH, "part " + part.getSerializedName() + " still in place");
+        }
+        helper.succeed();
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY)
+    public static void hammerRefusesWallStringLights(GameTestHelper helper) {
+        BlockPos wall = new BlockPos(2, 2, 1);
+        helper.setBlock(wall, Blocks.STONE);
+        BlockPos pos = wall.south();
+        helper.setBlock(pos, HolidayFurniture.WARM_STRING_LIGHTS.get().defaultBlockState()
+                .setValue(FurnitureBlock.FACING, Direction.SOUTH).setValue(StringLightsBlock.FACE, AttachFace.WALL));
+        helper.assertValueEqual(HammerItem.rotate(helper.getLevel(), helper.absolutePos(pos), true), HammerItem.Result.CANNOT_TURN, "result");
+        helper.assertBlockProperty(pos, FurnitureBlock.FACING, Direction.SOUTH);
+        helper.succeed();
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY)
+    public static void hammerTurnsCeilingStringLights(GameTestHelper helper) {
+        BlockPos pos = new BlockPos(2, 2, 2);
+        helper.setBlock(pos.above(), Blocks.STONE);
+        helper.setBlock(pos, HolidayFurniture.WARM_STRING_LIGHTS.get().defaultBlockState()
+                .setValue(FurnitureBlock.FACING, Direction.NORTH).setValue(StringLightsBlock.FACE, AttachFace.CEILING));
+        helper.assertValueEqual(HammerItem.rotate(helper.getLevel(), helper.absolutePos(pos), true), HammerItem.Result.TURNED, "result");
+        helper.assertBlockProperty(pos, FurnitureBlock.FACING, Direction.EAST);
+        helper.succeed();
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY)
+    public static void hammerRefusesWallDoorbell(GameTestHelper helper) {
+        BlockPos wall = new BlockPos(2, 2, 1);
+        helper.setBlock(wall, Blocks.STONE);
+        BlockPos pos = wall.south();
+        BlockState bell = OutdoorFurniture.DOORBELL.get().defaultBlockState()
+                .setValue(ButtonBlock.FACING, Direction.SOUTH).setValue(ButtonBlock.FACE, AttachFace.WALL);
+        helper.setBlock(pos, bell);
+        helper.assertValueEqual(HammerItem.rotate(helper.getLevel(), helper.absolutePos(pos), true), HammerItem.Result.CANNOT_TURN, "result");
+        helper.assertBlockState(pos, state -> state.equals(bell), () -> "the doorbell stays as it was");
         helper.succeed();
     }
 

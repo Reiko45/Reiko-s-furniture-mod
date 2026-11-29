@@ -3,6 +3,8 @@ package com.reiko45.furniture.core.tool;
 import com.reiko45.furniture.ReikosFurniture;
 import com.reiko45.furniture.bathroom.BathtubBlock;
 import com.reiko45.furniture.core.block.TallBlockHelper;
+import com.reiko45.furniture.holiday.StringLightsBlock;
+import com.reiko45.furniture.theater.ProjectorScreenBlock;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
@@ -21,13 +23,14 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DoorBlock;
 import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.AttachFace;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import org.jetbrains.annotations.Nullable;
 
 /**
  * Turns placed furniture: right-click to turn it clockwise, sneak and right-click for the other way.
- * Two-block-tall pieces turn as a whole. Pieces made of two side-by-side blocks (beds, bathtubs,
- * doors) can't be turned this way.
+ * Two-block-tall pieces turn as a whole. Pieces made of side-by-side blocks (beds, bathtubs, doors,
+ * the projector screen) and pieces hung on a wall can't be turned this way.
  */
 public class HammerItem extends Item {
     public HammerItem(Properties properties) {
@@ -64,14 +67,22 @@ public class HammerItem extends Item {
                 || !state.hasProperty(BlockStateProperties.HORIZONTAL_FACING)) {
             return Result.NOT_FURNITURE;
         }
-        if (state.getBlock() instanceof BedBlock || state.getBlock() instanceof DoorBlock || state.getBlock() instanceof BathtubBlock
-                || state.getBlock() instanceof net.minecraft.world.level.block.SignBlock) {
+        Block block = state.getBlock();
+        // Pieces of several blocks side by side, and pieces hung on a wall, can't turn on the spot.
+        if (block instanceof BedBlock || block instanceof DoorBlock || block instanceof BathtubBlock
+                || block instanceof net.minecraft.world.level.block.SignBlock || block instanceof ProjectorScreenBlock
+                || block instanceof StringLightsBlock && state.getValue(StringLightsBlock.FACE) == AttachFace.WALL) {
+            return Result.CANNOT_TURN;
+        }
+        Rotation rotation = clockwise ? Rotation.CLOCKWISE_90 : Rotation.COUNTERCLOCKWISE_90;
+        // Anything else that would come loose (a doorbell on a wall) is refused too.
+        BlockState turned = Block.updateFromNeighbourShapes(state.rotate(level, pos, rotation), level, pos);
+        if (!turned.is(block) || !turned.canSurvive(level, pos)) {
             return Result.CANNOT_TURN;
         }
         if (level.isClientSide) {
             return Result.TURNED;
         }
-        Rotation rotation = clockwise ? Rotation.CLOCKWISE_90 : Rotation.COUNTERCLOCKWISE_90;
         @Nullable BlockPos otherPos = state.hasProperty(TallBlockHelper.HALF) ? TallBlockHelper.otherHalf(state, pos) : null;
         turn(level, pos, state, rotation);
         if (otherPos != null && level.getBlockState(otherPos).is(state.getBlock())) {
