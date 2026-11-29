@@ -352,6 +352,9 @@ public class French extends RomanceGrammar {
         text(config + "modded_woods.styles", "Styles dans les bois des autres mods");
         text(config + "safe_owner_only", "Les coffres-forts ne s'ouvrent que pour leur propriétaire");
         text(config + "village_workshop_weight", "Fréquence des ateliers dans les villages");
+        text(config + "furnished_house_weight", "Fréquence des maisons meublées");
+        text(config + "furniture_store_weight", "Fréquence des magasins de meubles");
+        text(config + "furnish_vanilla_houses", "Meubler les maisons des villages");
         text(config + "world", "Monde");
         text(config + "display", "Affichage");
         text(config + "placement_preview", "Aperçu du placement");

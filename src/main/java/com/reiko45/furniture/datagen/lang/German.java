@@ -363,6 +363,9 @@ public class German extends Grammar {
         text(config + "modded_woods.styles", "Stile aus Hölzern anderer Mods");
         text(config + "safe_owner_only", "Tresore öffnen sich nur für ihren Besitzer");
         text(config + "village_workshop_weight", "Häufigkeit von Werkstätten in Dörfern");
+        text(config + "furnished_house_weight", "Häufigkeit eingerichteter Häuser");
+        text(config + "furniture_store_weight", "Häufigkeit von Möbelläden");
+        text(config + "furnish_vanilla_houses", "Vanilla-Dorfhäuser einrichten");
         text(config + "world", "Welt");
         text(config + "display", "Anzeige");
         text(config + "placement_preview", "Platzierungsvorschau");

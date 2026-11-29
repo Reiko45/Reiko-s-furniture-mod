@@ -60,6 +60,9 @@ public final class FurnitureConfig {
             java.util.Map.entry("dolly_carries_full_storage", "Dolly Carries Full Storage"),
             java.util.Map.entry("world", "World"),
             java.util.Map.entry("village_workshop_weight", "Village Workshop Weight"),
+            java.util.Map.entry("furnished_house_weight", "Furnished House Weight"),
+            java.util.Map.entry("furniture_store_weight", "Furniture Store Weight"),
+            java.util.Map.entry("furnish_vanilla_houses", "Furnish Vanilla Village Houses"),
             java.util.Map.entry("display", "Display"),
             java.util.Map.entry("placement_preview", "Placement Preview"),
             java.util.Map.entry("preview_opacity", "Preview Opacity"));
@@ -121,6 +124,9 @@ public final class FurnitureConfig {
 
     public static final class Common {
         public final ModConfigSpec.IntValue villageWorkshopWeight;
+        public final ModConfigSpec.IntValue furnishedHouseWeight;
+        public final ModConfigSpec.IntValue furnitureStoreWeight;
+        public final ModConfigSpec.BooleanValue furnishVanillaHouses;
 
         Common(ModConfigSpec.Builder builder) {
             builder.translation(key("world")).push("world");
@@ -128,6 +134,18 @@ public final class FurnitureConfig {
                     .comment("How often villages have a furniture maker's workshop (vanilla houses use 1 to 10). 0 turns them off.")
                     .translation(key("village_workshop_weight"))
                     .defineInRange("village_workshop_weight", 2, 0, 50);
+            furnishedHouseWeight = builder
+                    .comment("How often villages have each of the two furnished houses. 0 turns them off.")
+                    .translation(key("furnished_house_weight"))
+                    .defineInRange("furnished_house_weight", 3, 0, 50);
+            furnitureStoreWeight = builder
+                    .comment("How often villages have a furniture store. 0 turns it off.")
+                    .translation(key("furniture_store_weight"))
+                    .defineInRange("furniture_store_weight", 1, 0, 50);
+            furnishVanillaHouses = builder
+                    .comment("Give the vanilla village houses the mod's beds, tables and chairs as they are built.")
+                    .translation(key("furnish_vanilla_houses"))
+                    .define("furnish_vanilla_houses", true);
             builder.pop();
         }
     }
@@ -151,6 +169,18 @@ public final class FurnitureConfig {
     }
 
     // ---- Getters that work before the files are loaded ----------------------------------------
+
+    public static int furnishedHouseWeight() {
+        return COMMON_SPEC.isLoaded() ? COMMON.furnishedHouseWeight.get() : COMMON.furnishedHouseWeight.getDefault();
+    }
+
+    public static int furnitureStoreWeight() {
+        return COMMON_SPEC.isLoaded() ? COMMON.furnitureStoreWeight.get() : COMMON.furnitureStoreWeight.getDefault();
+    }
+
+    public static boolean furnishVanillaHouses() {
+        return COMMON_SPEC.isLoaded() ? COMMON.furnishVanillaHouses.get() : COMMON.furnishVanillaHouses.getDefault();
+    }
 
     public static boolean placementPreview() {
         return CLIENT_SPEC.isLoaded() ? CLIENT.placementPreview.get() : CLIENT.placementPreview.getDefault();

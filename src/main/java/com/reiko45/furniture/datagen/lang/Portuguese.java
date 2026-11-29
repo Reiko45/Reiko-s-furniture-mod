@@ -352,6 +352,9 @@ public class Portuguese extends RomanceGrammar {
         text(config + "modded_woods.styles", "Estilos em Madeiras de Outros Mods");
         text(config + "safe_owner_only", "Cofres Só Abrem para o Dono");
         text(config + "village_workshop_weight", "Frequência de Oficinas nas Vilas");
+        text(config + "furnished_house_weight", "Frequência de Casas Mobiliadas");
+        text(config + "furniture_store_weight", "Frequência de Lojas de Móveis");
+        text(config + "furnish_vanilla_houses", "Mobiliar as Casas das Vilas");
         text(config + "world", "Mundo");
         text(config + "display", "Exibição");
         text(config + "placement_preview", "Prévia de Colocação");

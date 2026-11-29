@@ -354,6 +354,9 @@ public class Spanish extends RomanceGrammar {
         text(config + "modded_woods.styles", "Estilos en maderas de otros mods");
         text(config + "safe_owner_only", "Las cajas fuertes solo se abren para su dueño");
         text(config + "village_workshop_weight", "Frecuencia de talleres en las aldeas");
+        text(config + "furnished_house_weight", "Frecuencia de casas amuebladas");
+        text(config + "furniture_store_weight", "Frecuencia de tiendas de muebles");
+        text(config + "furnish_vanilla_houses", "Amueblar las casas de las aldeas");
         text(config + "world", "Mundo");
         text(config + "display", "Visualización");
         text(config + "placement_preview", "Vista previa de colocación");

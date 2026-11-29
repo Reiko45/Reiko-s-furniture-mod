@@ -132,6 +132,8 @@ public class ReikosFurniture {
         modBus.addListener(ModNetwork::register);
         FurnitureMaker.POI_TYPES.register(modBus);
         FurnitureMaker.PROFESSIONS.register(modBus);
+        com.reiko45.furniture.villager.FurnishedVillages.PROCESSORS.register(modBus);
+        modBus.addListener(com.reiko45.furniture.villager.FurnishedVillages::onExtendPoiTypes);
 
         modBus.addListener(this::commonSetup);
         modBus.addListener(ReikosFurniture::registerCapabilities);
