@@ -6,6 +6,7 @@ import com.reiko45.furniture.ReikosFurniture;
 import io.netty.buffer.ByteBuf;
 import java.util.List;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.GlobalPos;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.nbt.CompoundTag;
@@ -58,6 +59,16 @@ public final class ModDataComponents {
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<CarriedFurniture>> CARRIED_FURNITURE =
             COMPONENTS.registerComponentType("carried_furniture",
                     builder -> builder.persistent(CarriedFurniture.CODEC).networkSynchronized(CarriedFurniture.STREAM_CODEC));
+
+    /** The furniture copied onto a room blueprint. */
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<com.reiko45.furniture.core.blueprint.Blueprint>> BLUEPRINT =
+            COMPONENTS.registerComponentType("blueprint", builder -> builder.persistent(com.reiko45.furniture.core.blueprint.Blueprint.CODEC)
+                    .networkSynchronized(com.reiko45.furniture.core.blueprint.Blueprint.STREAM_CODEC));
+
+    /** The first corner chosen with an empty room blueprint. */
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<GlobalPos>> BLUEPRINT_CORNER =
+            COMPONENTS.registerComponentType("blueprint_corner",
+                    builder -> builder.persistent(GlobalPos.CODEC).networkSynchronized(GlobalPos.STREAM_CODEC));
 
     private ModDataComponents() {
     }

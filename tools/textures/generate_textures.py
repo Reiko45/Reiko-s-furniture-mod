@@ -653,6 +653,49 @@ def watering_can():
     save(img, "item/watering_can.png")
 
 
+def room_blueprint():
+    """A sheet of blueprint paper with rolled ends: blank with a faint grid, or with a white room plan."""
+    blue, blue_dark, blue_light = (0x2A, 0x5D, 0xB0), (0x1B, 0x3F, 0x7E), (0x4E, 0x80, 0xCC)
+    grid, line = (0x3A, 0x6E, 0xC0), (0xEE, 0xF4, 0xFF)
+
+    def sheet(filled):
+        img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+        px = img.load()
+
+        def put(x, y, c):
+            if 0 <= x < 16 and 0 <= y < 16:
+                px[x, y] = c + (255,)
+
+        for y in range(3, 13):  # the flat part of the sheet
+            for x in range(2, 14):
+                put(x, y, grid if (x % 3 == 0 or y % 3 == 0) and not filled else blue)
+        for x in range(1, 15):  # rolled ends, top and bottom
+            put(x, 1, blue_light)
+            put(x, 2, blue_dark)
+            put(x, 13, blue_light)
+            put(x, 14, blue_dark)
+        for y in (1, 2, 13, 14):
+            put(0, y, blue_dark)
+            put(15, y, blue_dark)
+        if filled:
+            for x in range(3, 13):  # the walls of a room
+                put(x, 4, line)
+                put(x, 11, line)
+            for y in range(4, 12):
+                put(3, y, line)
+                put(12, y, line)
+            put(3, 7, blue)  # a door
+            put(3, 8, blue)
+            for x, y in ((5, 6), (6, 6), (5, 7), (6, 7)):  # a table
+                put(x, y, line)
+            for x, y in ((9, 6), (10, 6), (9, 9), (10, 9), (9, 7), (9, 8)):  # a bed
+                put(x, y, line)
+        return img
+
+    save(sheet(False), "item/room_blueprint.png")
+    save(sheet(True), "item/room_blueprint_filled.png")
+
+
 # ---- Paintings ---------------------------------------------------------------------------------
 
 PAINTINGS = {  # name: (width, height) in blocks
@@ -1315,6 +1358,7 @@ if __name__ == "__main__":
     paintings()
     tool_items()
     watering_can()
+    room_blueprint()
     theater()
     canvas_linen()
     holiday_lights()

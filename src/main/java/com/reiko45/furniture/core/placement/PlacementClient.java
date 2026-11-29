@@ -3,7 +3,16 @@ package com.reiko45.furniture.core.placement;
 import com.mojang.blaze3d.platform.InputConstants;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
+import com.reiko45.furniture.core.blueprint.Blueprint;
+import com.reiko45.furniture.core.blueprint.BlueprintItem;
+import com.reiko45.furniture.core.blueprint.Blueprints;
 import com.reiko45.furniture.core.config.FurnitureConfig;
+import com.reiko45.furniture.core.registry.ModDataComponents;
+import java.util.ArrayList;
+import net.minecraft.client.renderer.LevelRenderer;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.GlobalPos;
+import net.minecraft.world.phys.AABB;
 import com.reiko45.furniture.core.item.FurnitureBlockItem;
 import com.reiko45.furniture.core.network.ModNetwork;
 import java.util.List;
@@ -63,7 +72,7 @@ public final class PlacementClient {
             return;
         }
         while (TURN_KEY.consumeClick()) {
-            if (placingHand(player) != null || Placement.turn(player) != 0) {
+            if (placingHand(player) != null || player.getMainHandItem().has(ModDataComponents.BLUEPRINT.get()) || Placement.turn(player) != 0) {
                 turns = (turns + (player.isShiftKeyDown() ? 3 : 1)) & 3;
                 player.displayClientMessage(Component.translatable("message.reikos_furniture.turned", turns * 90), true);
             }
@@ -95,6 +104,11 @@ public final class PlacementClient {
                 || !(minecraft.hitResult instanceof BlockHitResult hit) || hit.getType() != HitResult.Type.BLOCK) {
             return;
         }
+        ItemStack held = player.getMainHandItem();
+        if (held.getItem() instanceof BlueprintItem) {
+            renderBlueprint(event, player, held, hit);
+            return;
+        }
         InteractionHand hand = placingHand(player);
         if (hand == null) {
             return;
@@ -103,6 +117,35 @@ public final class PlacementClient {
         FurnitureBlockItem.Preview preview = ((FurnitureBlockItem) stack.getItem()).preview(new BlockPlaceContext(player, hand, stack, hit));
         if (preview != null) {
             render(event.getPoseStack(), event.getCamera().getPosition(), preview.parts(), preview.blocked());
+        }
+    }
+
+    /** A filled blueprint shows all its furniture where it would be built; an empty one the box being copied. */
+    private static void renderBlueprint(RenderLevelStageEvent event, LocalPlayer player, ItemStack stack, BlockHitResult hit) {
+        Vec3 camera = event.getCamera().getPosition();
+        Blueprint blueprint = stack.get(ModDataComponents.BLUEPRINT.get());
+        if (blueprint != null) {
+            BlockPos anchor = new BlockPlaceContext(player, InteractionHand.MAIN_HAND, stack, hit).getClickedPos();
+            List<PieceLayout.Part> fits = new ArrayList<>();
+            List<PieceLayout.Part> blocked = new ArrayList<>();
+            for (Blueprint.Piece piece : blueprint.layout(anchor, blueprint.rotationFor(player.getDirection(), Placement.turn(player)))) {
+                if (player.level().getBlockState(piece.pos()).is(piece.state().getBlock())) {
+                    continue; // already built there
+                }
+                (Blueprints.fits(player.level(), player, piece) ? fits : blocked).addAll(PieceLayout.parts(piece.pos(), piece.state()));
+            }
+            render(event.getPoseStack(), camera, fits, false);
+            render(event.getPoseStack(), camera, blocked, true);
+            return;
+        }
+        GlobalPos corner = stack.get(ModDataComponents.BLUEPRINT_CORNER.get());
+        if (corner != null && corner.dimension().equals(player.level().dimension())) {
+            boolean fitsOnBlueprint = Blueprint.fits(corner.pos(), hit.getBlockPos());
+            AABB box = AABB.encapsulatingFullBlocks(corner.pos(), hit.getBlockPos()).inflate(0.002).move(-camera.x, -camera.y, -camera.z);
+            MultiBufferSource.BufferSource buffers = Minecraft.getInstance().renderBuffers().bufferSource();
+            LevelRenderer.renderLineBox(event.getPoseStack(), buffers.getBuffer(RenderType.lines()), box,
+                    fitsOnBlueprint ? 0.3F : 1.0F, fitsOnBlueprint ? 0.6F : 0.2F, fitsOnBlueprint ? 1.0F : 0.2F, 1.0F);
+            buffers.endBatch(RenderType.lines());
         }
     }
 

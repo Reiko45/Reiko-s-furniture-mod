@@ -356,6 +356,22 @@ public class French extends RomanceGrammar {
         text(item + "moving_dolly", "Diable de déménagement");
         text(item + "moving_dolly.tooltip", "Clic droit sur un meuble de rangement pour le déplacer avec son contenu");
         text(item + "moving_dolly.carrying", "Transporte : %s");
+        text("item.reikos_furniture.room_blueprint", "Plan de pièce");
+        text("item.reikos_furniture.room_blueprint.empty", "Clic droit sur deux coins pour copier les meubles entre eux");
+        text("item.reikos_furniture.room_blueprint.corner", "Premier coin : %s, %s, %s");
+        text("item.reikos_furniture.room_blueprint.pieces", "%s meubles, %s sur %s blocs et %s de haut");
+        text("item.reikos_furniture.room_blueprint.count", "%s× %s");
+        text("item.reikos_furniture.room_blueprint.have", "(vous en avez %s)");
+        text("item.reikos_furniture.room_blueprint.more", "…et %s de plus");
+        text("item.reikos_furniture.room_blueprint.build", "Clic droit pour le construire (R le tourne) ; accroupi, clic droit dans le vide pour l'effacer");
+        text("message.reikos_furniture.blueprint_corner", "Premier coin choisi : faites un clic droit sur le coin opposé");
+        text("message.reikos_furniture.blueprint_too_big", "Trop grand : un plan contient au plus %s blocs dans chaque sens");
+        text("message.reikos_furniture.blueprint_empty", "Il n'y a aucun meuble dans cette zone");
+        text("message.reikos_furniture.blueprint_copied", "%s meubles copiés");
+        text("message.reikos_furniture.blueprint_cleared", "Plan effacé");
+        text("message.reikos_furniture.blueprint_built", "%s meubles construits sur %s.");
+        text("message.reikos_furniture.blueprint_blocked", "%s n'avaient pas la place.");
+        text("message.reikos_furniture.blueprint_missing", "Il manque : %s");
         text("itemGroup.reikos_furniture", "Reiko's Furniture");
         text("itemGroup.reikos_furniture.styles", "Reiko's Furniture : styles");
 

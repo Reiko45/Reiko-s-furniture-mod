@@ -2,6 +2,8 @@ package com.reiko45.furniture;
 
 import com.reiko45.furniture.bar.ChalkboardBlock;
 import com.reiko45.furniture.bathroom.BathroomFurniture;
+import com.reiko45.furniture.core.blueprint.BlueprintItem;
+import com.reiko45.furniture.core.blueprint.Blueprints;
 import com.reiko45.furniture.core.display.DisplayRenderer;
 import com.reiko45.furniture.core.mail.Mail;
 import com.reiko45.furniture.core.mail.MailboxScreen;
@@ -64,6 +66,10 @@ public class ReikosFurnitureClient {
         modBus.addListener(PlacementClient::registerKeys);
         NeoForge.EVENT_BUS.addListener(PlacementClient::onClientTick);
         NeoForge.EVENT_BUS.addListener(PlacementClient::onRenderLevel);
+        BlueprintItem.inventoryCount = item -> {
+            var player = net.minecraft.client.Minecraft.getInstance().player;
+            return player == null ? -1 : player.getInventory().countItem(item);
+        };
     }
 
     private static void registerBlockColors(RegisterColorHandlersEvent.Block event) {
@@ -111,6 +117,8 @@ public class ReikosFurnitureClient {
         event.enqueueWork(() -> {
             ItemProperties.register(Tools.MOVING_DOLLY.get(), ReikosFurniture.id("loaded"),
                     (stack, level, entity, seed) -> stack.has(ModDataComponents.CARRIED_FURNITURE.get()) ? 1.0F : 0.0F);
+            ItemProperties.register(Blueprints.ROOM_BLUEPRINT.get(), ReikosFurniture.id("filled"),
+                    (stack, level, entity, seed) -> stack.has(ModDataComponents.BLUEPRINT.get()) ? 1.0F : 0.0F);
             // The chalkboard's sign texture.
             Sheets.addWoodType(ChalkboardBlock.TYPE);
         });

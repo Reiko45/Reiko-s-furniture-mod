@@ -367,6 +367,22 @@ public class German extends Grammar {
         text(item + "moving_dolly", "Sackkarre");
         text(item + "moving_dolly.tooltip", "Rechtsklick auf ein Aufbewahrungsmöbel bewegt es samt Inhalt");
         text(item + "moving_dolly.carrying", "Trägt: %s");
+        text("item.reikos_furniture.room_blueprint", "Raumbauplan");
+        text("item.reikos_furniture.room_blueprint.empty", "Rechtsklick auf zwei Ecken kopiert die Möbel dazwischen");
+        text("item.reikos_furniture.room_blueprint.corner", "Erste Ecke: %s, %s, %s");
+        text("item.reikos_furniture.room_blueprint.pieces", "%s Möbelstücke, %s mal %s Blöcke und %s hoch");
+        text("item.reikos_furniture.room_blueprint.count", "%s× %s");
+        text("item.reikos_furniture.room_blueprint.have", "(du hast %s)");
+        text("item.reikos_furniture.room_blueprint.more", "…und %s weitere");
+        text("item.reikos_furniture.room_blueprint.build", "Rechtsklick baut es auf (R dreht es); schleichend Rechtsklick in die Luft leert den Plan");
+        text("message.reikos_furniture.blueprint_corner", "Erste Ecke gesetzt: jetzt Rechtsklick auf die gegenüberliegende Ecke");
+        text("message.reikos_furniture.blueprint_too_big", "Zu groß: ein Bauplan fasst bis zu %s Blöcke in jede Richtung");
+        text("message.reikos_furniture.blueprint_empty", "In diesem Bereich sind keine Möbel");
+        text("message.reikos_furniture.blueprint_copied", "%s Möbelstücke kopiert");
+        text("message.reikos_furniture.blueprint_cleared", "Bauplan geleert");
+        text("message.reikos_furniture.blueprint_built", "%s von %s Möbelstücken gebaut.");
+        text("message.reikos_furniture.blueprint_blocked", "%s hatten keinen Platz.");
+        text("message.reikos_furniture.blueprint_missing", "Es fehlen: %s");
         text("itemGroup.reikos_furniture", "Reiko's Furniture");
         text("itemGroup.reikos_furniture.styles", "Reiko's Furniture: Stile");
 

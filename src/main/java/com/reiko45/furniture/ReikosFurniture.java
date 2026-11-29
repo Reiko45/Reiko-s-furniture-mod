@@ -106,6 +106,7 @@ public class ReikosFurniture {
         StyleFurniture.init();
         Workbench.init();
         Tools.init();
+        com.reiko45.furniture.core.blueprint.Blueprints.init();
         Catalog.init();
         Lighting.init();
         Mail.init();
