@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "reikos_furniture:block/magenta_pool_float",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "reikos_furniture:block/magenta_pool_float"
+    },
+    "facing=south": {
+      "model": "reikos_furniture:block/magenta_pool_float",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "reikos_furniture:block/magenta_pool_float",
+      "y": 270
+    }
+  }
+}

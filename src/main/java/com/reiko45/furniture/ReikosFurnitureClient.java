@@ -75,7 +75,8 @@ public class ReikosFurnitureClient {
     private static void registerBlockColors(RegisterColorHandlersEvent.Block event) {
         // Bathtub water takes the biome's water color, like a cauldron.
         event.register((state, level, pos, tintIndex) -> level != null && pos != null
-                ? BiomeColors.getAverageWaterColor(level, pos) : 0x3F76E4, BathroomFurniture.BATHTUB.get());
+                ? BiomeColors.getAverageWaterColor(level, pos) : 0x3F76E4, BathroomFurniture.BATHTUB.get(),
+                com.reiko45.furniture.spa.SpaFurniture.HOT_TUB.get());
     }
 
     /** The canvas item draws its painting. */

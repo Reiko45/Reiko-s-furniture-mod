@@ -89,6 +89,12 @@ public class FurnitureBlockItem extends BlockItem {
         return new Preview(PieceLayout.parts(turned.getClickedPos(), state), blocked);
     }
 
+    /** Where the preview should show the piece for a player looking at {@code hit} (pieces placed on water look further). */
+    public net.minecraft.world.phys.BlockHitResult previewTarget(net.minecraft.world.entity.player.Player player,
+                                                                 net.minecraft.world.phys.BlockHitResult hit) {
+        return hit;
+    }
+
     /** A stained item stains the piece it places; an unstained one clears any stain left at that spot. */
     @Override
     public InteractionResult place(BlockPlaceContext context) {

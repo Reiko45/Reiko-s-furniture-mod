@@ -1,0 +1,109 @@
+{
+  "variants": {
+    "facing=east,steam=0": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 90
+    },
+    "facing=east,steam=1": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 90
+    },
+    "facing=east,steam=2": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 90
+    },
+    "facing=east,steam=3": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 90
+    },
+    "facing=east,steam=4": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 90
+    },
+    "facing=east,steam=5": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 90
+    },
+    "facing=east,steam=6": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 90
+    },
+    "facing=north,steam=0": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater"
+    },
+    "facing=north,steam=1": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater"
+    },
+    "facing=north,steam=2": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater"
+    },
+    "facing=north,steam=3": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater"
+    },
+    "facing=north,steam=4": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater"
+    },
+    "facing=north,steam=5": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater"
+    },
+    "facing=north,steam=6": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater"
+    },
+    "facing=south,steam=0": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 180
+    },
+    "facing=south,steam=1": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 180
+    },
+    "facing=south,steam=2": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 180
+    },
+    "facing=south,steam=3": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 180
+    },
+    "facing=south,steam=4": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 180
+    },
+    "facing=south,steam=5": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 180
+    },
+    "facing=south,steam=6": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 180
+    },
+    "facing=west,steam=0": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 270
+    },
+    "facing=west,steam=1": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 270
+    },
+    "facing=west,steam=2": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 270
+    },
+    "facing=west,steam=3": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 270
+    },
+    "facing=west,steam=4": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 270
+    },
+    "facing=west,steam=5": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 270
+    },
+    "facing=west,steam=6": {
+      "model": "reikos_furniture:block/template/spa/sauna_heater",
+      "y": 270
+    }
+  }
+}

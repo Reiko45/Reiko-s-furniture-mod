@@ -1,0 +1,52 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/spa/hot_tub_base"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/spa/hot_tub_wall"
+      },
+      "when": {
+        "north": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/spa/hot_tub_wall",
+        "y": 90
+      },
+      "when": {
+        "east": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/spa/hot_tub_wall",
+        "y": 180
+      },
+      "when": {
+        "south": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/spa/hot_tub_wall",
+        "y": 270
+      },
+      "when": {
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/spa/hot_tub_water"
+      },
+      "when": {
+        "filled": "true"
+      }
+    }
+  ]
+}

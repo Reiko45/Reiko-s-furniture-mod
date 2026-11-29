@@ -99,9 +99,17 @@ public final class FurnitureRegistry {
 
     /** Like {@link #colorSet(String, Room, Function)}; painted metal pieces pass {@code flammable = false}. */
     public static <B extends Block> ColorSet<B> colorSet(String piece, Room room, Function<DyeColor, B> factory, boolean flammable) {
+        return colorSet(piece, room, factory, flammable, null);
+    }
+
+    /** Like {@link #colorSet(String, Room, Function, boolean)}, with a custom item for each color (or null for the usual one). */
+    public static <B extends Block> ColorSet<B> colorSet(String piece, Room room, Function<DyeColor, B> factory, boolean flammable,
+                                                         @Nullable java.util.function.BiFunction<Block, Room, Item> item) {
         Map<DyeColor, DeferredBlock<B>> blocks = new EnumMap<>(DyeColor.class);
         for (DyeColor color : DyeColor.values()) {
-            DeferredBlock<B> block = register(color.getName() + "_" + piece, room, Style.of(piece), () -> factory.apply(color));
+            String name = color.getName() + "_" + piece;
+            DeferredBlock<B> block = item == null ? register(name, room, Style.of(piece), () -> factory.apply(color))
+                    : registerWithItem(name, room, () -> factory.apply(color), item);
             blocks.put(color, block);
             if (flammable) {
                 FLAMMABLE.put(block, new int[] {30, 60});
@@ -121,6 +129,14 @@ public final class FurnitureRegistry {
                                                                Supplier<B> factory) {
         DeferredBlock<B> block = ModBlocks.BLOCKS.register(name, factory);
         ModItems.ITEMS.register(name, () -> new FurnitureBlockItem(block.get(), new Item.Properties(), room, style));
+        ROOMS.put(block, room);
+        return block;
+    }
+
+    private static <B extends Block> DeferredBlock<B> registerWithItem(String name, Room room, Supplier<B> factory,
+                                                                       java.util.function.BiFunction<Block, Room, Item> item) {
+        DeferredBlock<B> block = ModBlocks.BLOCKS.register(name, factory);
+        ModItems.ITEMS.register(name, () -> item.apply(block.get(), room));
         ROOMS.put(block, room);
         return block;
     }

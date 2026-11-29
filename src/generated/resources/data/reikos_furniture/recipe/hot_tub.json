@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "Q": {
+      "item": "minecraft:quartz_block"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    }
+  },
+  "pattern": [
+    "Q Q",
+    "QWQ",
+    "QRQ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:hot_tub"
+  }
+}

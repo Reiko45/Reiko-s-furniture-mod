@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:cobblestone"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "M": {
+      "item": "minecraft:magma_block"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "IMI",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:sauna_heater"
+  }
+}

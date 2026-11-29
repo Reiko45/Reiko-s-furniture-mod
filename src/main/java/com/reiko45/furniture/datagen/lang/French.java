@@ -114,6 +114,11 @@ public class French extends RomanceGrammar {
         noun("bistro_table", "Table bistrot", F);
         noun("bistro_chair", "Chaise bistrot", F);
         noun("stand_mixer", "Robot pâtissier", M);
+        noun("sauna_bench", "Banc de sauna", M);
+        noun("massage_table", "Table de massage", F);
+        noun("sun_lounger", "Transat", M);
+        noun("parasol", "Parasol", M);
+        noun("pool_float", "Bouée", F);
         noun("armchair", "Fauteuil", M);
         noun("baby_mobile", "Mobile pour bébé", M);
         noun("bar_stool", "Tabouret de bar", M);
@@ -172,6 +177,10 @@ public class French extends RomanceGrammar {
         single("ice_cream_maker", "Machine à glace");
         single("cash_register", "Caisse enregistreuse");
         single("cake_stand", "Présentoir à gâteaux");
+        single("hot_tub", "Jacuzzi");
+        single("sauna_heater", "Poêle de sauna");
+        single("pool_ladder", "Échelle de piscine");
+        single("diving_board", "Plongeoir");
         single("projector_screen", "Écran de projection");
         single("projector", "Projecteur");
         single("popcorn_machine", "Machine à pop-corn");
@@ -456,6 +465,8 @@ public class French extends RomanceGrammar {
         text(room + "stone", "Pierre et béton");
         text(room + "metal", "Cuivre et fer");
         text(room + "cafe", "Café et boulangerie");
+        text(room + "spa", "Spa et piscine");
+        text("message.reikos_furniture.hot_tub_empty", "Remplissez d'abord le jacuzzi avec un seau d'eau");
         text("item.reikos_furniture.croissant", "Croissant");
         text("item.reikos_furniture.cupcake", "Cupcake");
         text("item.reikos_furniture.berry_muffin", "Muffin aux baies");

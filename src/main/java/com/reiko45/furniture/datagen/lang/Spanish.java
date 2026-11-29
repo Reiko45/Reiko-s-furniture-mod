@@ -116,6 +116,11 @@ public class Spanish extends RomanceGrammar {
         noun("bistro_table", "Mesa de bistró", F);
         noun("bistro_chair", "Silla de bistró", F);
         noun("stand_mixer", "Batidora de pie", F);
+        noun("sauna_bench", "Banco de sauna", M);
+        noun("massage_table", "Camilla de masaje", F);
+        noun("sun_lounger", "Tumbona", F);
+        noun("parasol", "Sombrilla", F);
+        noun("pool_float", "Flotador", M);
         noun("armchair", "Sillón", M);
         noun("baby_mobile", "Móvil de cuna", M);
         noun("bar_stool", "Taburete de bar", M);
@@ -174,6 +179,10 @@ public class Spanish extends RomanceGrammar {
         single("ice_cream_maker", "Máquina de helados");
         single("cash_register", "Caja registradora");
         single("cake_stand", "Soporte para tartas");
+        single("hot_tub", "Jacuzzi");
+        single("sauna_heater", "Estufa de sauna");
+        single("pool_ladder", "Escalera de piscina");
+        single("diving_board", "Trampolín");
         single("projector_screen", "Pantalla de proyección");
         single("projector", "Proyector");
         single("popcorn_machine", "Máquina de palomitas");
@@ -458,6 +467,8 @@ public class Spanish extends RomanceGrammar {
         text(room + "stone", "Piedra y hormigón");
         text(room + "metal", "Cobre y hierro");
         text(room + "cafe", "Cafetería y panadería");
+        text(room + "spa", "Spa y piscina");
+        text("message.reikos_furniture.hot_tub_empty", "Llena primero el jacuzzi con un cubo de agua");
         text("item.reikos_furniture.croissant", "Cruasán");
         text("item.reikos_furniture.cupcake", "Cupcake");
         text("item.reikos_furniture.berry_muffin", "Magdalena de bayas");

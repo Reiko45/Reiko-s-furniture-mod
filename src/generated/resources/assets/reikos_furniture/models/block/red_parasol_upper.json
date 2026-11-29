@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/spa/parasol_upper",
+  "textures": {
+    "wool": "reikos_furniture:block/fabric/red"
+  }
+}

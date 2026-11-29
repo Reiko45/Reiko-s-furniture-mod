@@ -39,6 +39,19 @@ public class SeatEntity extends Entity {
      * @param height seat height in blocks above the bottom of the block
      * @return true if the player is now sitting
      */
+    /** The players sitting on the seat at {@code pos}. */
+    public static java.util.List<Player> sitters(Level level, BlockPos pos) {
+        java.util.List<Player> players = new java.util.ArrayList<>();
+        for (SeatEntity seat : level.getEntitiesOfClass(SeatEntity.class, new AABB(pos))) {
+            for (net.minecraft.world.entity.Entity passenger : seat.getPassengers()) {
+                if (passenger instanceof Player player) {
+                    players.add(player);
+                }
+            }
+        }
+        return players;
+    }
+
     public static boolean sit(Level level, BlockPos pos, double height, Player player) {
         if (!level.getEntitiesOfClass(SeatEntity.class, new AABB(pos)).isEmpty()) {
             return false; // somebody is already sitting here

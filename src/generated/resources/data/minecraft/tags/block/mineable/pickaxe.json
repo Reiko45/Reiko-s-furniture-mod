@@ -300,6 +300,9 @@
     "reikos_furniture:green_stand_mixer",
     "reikos_furniture:red_stand_mixer",
     "reikos_furniture:black_stand_mixer",
+    "reikos_furniture:hot_tub",
+    "reikos_furniture:sauna_heater",
+    "reikos_furniture:pool_ladder",
     "reikos_furniture:light_switch"
   ]
 }

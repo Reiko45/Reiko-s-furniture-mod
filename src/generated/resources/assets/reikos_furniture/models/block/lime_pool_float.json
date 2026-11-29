@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/spa/pool_float",
+  "textures": {
+    "color": "minecraft:block/lime_concrete"
+  }
+}

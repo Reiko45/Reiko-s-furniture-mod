@@ -123,6 +123,11 @@ public class German extends Grammar {
         noun("bistro_table", "Bistrotisch", M);
         noun("bistro_chair", "Bistrostuhl", M);
         noun("stand_mixer", "Küchenmaschine", F);
+        noun("sauna_bench", "Saunabank", F);
+        noun("massage_table", "Massageliege", F);
+        noun("sun_lounger", "Sonnenliege", F);
+        noun("parasol", "Sonnenschirm", M);
+        noun("pool_float", "Schwimmring", M);
         noun("armchair", "Sessel", M);
         noun("baby_mobile", "Mobile", N);
         noun("bar_stool", "Barhocker", M);
@@ -183,6 +188,10 @@ public class German extends Grammar {
         single("ice_cream_maker", "Eismaschine");
         single("cash_register", "Registrierkasse");
         single("cake_stand", "Tortenständer");
+        single("hot_tub", "Whirlpool");
+        single("sauna_heater", "Saunaofen");
+        single("pool_ladder", "Poolleiter");
+        single("diving_board", "Sprungbrett");
         single("projector_screen", "Projektionsleinwand");
         single("projector", "Projektor");
         single("popcorn_machine", "Popcornmaschine");
@@ -467,6 +476,8 @@ public class German extends Grammar {
         text(room + "stone", "Stein & Beton");
         text(room + "metal", "Kupfer & Eisen");
         text(room + "cafe", "Café & Bäckerei");
+        text(room + "spa", "Spa & Pool");
+        text("message.reikos_furniture.hot_tub_empty", "Füll den Whirlpool zuerst mit einem Wassereimer");
         text("item.reikos_furniture.croissant", "Croissant");
         text("item.reikos_furniture.cupcake", "Cupcake");
         text("item.reikos_furniture.berry_muffin", "Beerenmuffin");

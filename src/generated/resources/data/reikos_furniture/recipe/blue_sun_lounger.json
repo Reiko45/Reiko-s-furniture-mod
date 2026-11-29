@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "W": {
+      "item": "minecraft:blue_wool"
+    }
+  },
+  "pattern": [
+    "  W",
+    "WWW",
+    "N N"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:blue_sun_lounger"
+  }
+}

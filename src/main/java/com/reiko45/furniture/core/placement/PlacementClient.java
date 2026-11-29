@@ -114,7 +114,8 @@ public final class PlacementClient {
             return;
         }
         ItemStack stack = player.getItemInHand(hand);
-        FurnitureBlockItem.Preview preview = ((FurnitureBlockItem) stack.getItem()).preview(new BlockPlaceContext(player, hand, stack, hit));
+        FurnitureBlockItem item = (FurnitureBlockItem) stack.getItem();
+        FurnitureBlockItem.Preview preview = item.preview(new BlockPlaceContext(player, hand, stack, item.previewTarget(player, hit)));
         if (preview != null) {
             render(event.getPoseStack(), event.getCamera().getPosition(), preview.parts(), preview.blocked());
         }

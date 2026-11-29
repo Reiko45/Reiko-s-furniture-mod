@@ -114,6 +114,11 @@ public class Portuguese extends RomanceGrammar {
         noun("bistro_table", "Mesa de Bistrô", F);
         noun("bistro_chair", "Cadeira de Bistrô", F);
         noun("stand_mixer", "Batedeira", F);
+        noun("sauna_bench", "Banco de Sauna", M);
+        noun("massage_table", "Maca de Massagem", F);
+        noun("sun_lounger", "Espreguiçadeira", F);
+        noun("parasol", "Guarda-Sol", M);
+        noun("pool_float", "Boia", F);
         noun("armchair", "Poltrona", F);
         noun("baby_mobile", "Móbile", M);
         noun("bar_stool", "Banqueta de Bar", F);
@@ -172,6 +177,10 @@ public class Portuguese extends RomanceGrammar {
         single("ice_cream_maker", "Máquina de Sorvete");
         single("cash_register", "Caixa Registradora");
         single("cake_stand", "Suporte de Bolo");
+        single("hot_tub", "Banheira de Hidromassagem");
+        single("sauna_heater", "Aquecedor de Sauna");
+        single("pool_ladder", "Escada de Piscina");
+        single("diving_board", "Trampolim");
         single("projector_screen", "Tela de Projeção");
         single("projector", "Projetor");
         single("popcorn_machine", "Máquina de Pipoca");
@@ -456,6 +465,8 @@ public class Portuguese extends RomanceGrammar {
         text(room + "stone", "Pedra e Concreto");
         text(room + "metal", "Cobre e Ferro");
         text(room + "cafe", "Café & Padaria");
+        text(room + "spa", "Spa & Piscina");
+        text("message.reikos_furniture.hot_tub_empty", "Encha a banheira de hidromassagem com um balde de água primeiro");
         text("item.reikos_furniture.croissant", "Croissant");
         text("item.reikos_furniture.cupcake", "Cupcake");
         text("item.reikos_furniture.berry_muffin", "Muffin de Frutas Vermelhas");

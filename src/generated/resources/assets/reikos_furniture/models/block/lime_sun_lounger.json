@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/spa/sun_lounger",
+  "textures": {
+    "wool": "reikos_furniture:block/fabric/lime"
+  }
+}
