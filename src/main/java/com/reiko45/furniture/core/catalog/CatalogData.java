@@ -41,6 +41,25 @@ public class CatalogData implements RoomData {
         add.accept("catalog.reikos_furniture.craft", "Craft");
         add.accept("catalog.reikos_furniture.craft_all", "Craft all");
         add.accept("catalog.reikos_furniture.missing", "You don't have the materials for this");
+        add.accept("catalog.reikos_furniture.search", "Search…");
+        add.accept("catalog.reikos_furniture.search_results", "Search: %s");
+        add.accept("catalog.reikos_furniture.favorites", "★ Favorites");
+        add.accept("catalog.reikos_furniture.shopping_list", "Shopping List");
+        add.accept("catalog.reikos_furniture.favorite_add", "Add to favorites");
+        add.accept("catalog.reikos_furniture.favorite_remove", "Remove from favorites");
+        add.accept("catalog.reikos_furniture.list_add", "+ List");
+        add.accept("catalog.reikos_furniture.list_add_tip", "Put one on the shopping list (shift: four)");
+        add.accept("catalog.reikos_furniture.list_remove", "− List");
+        add.accept("catalog.reikos_furniture.list_remove_tip", "Take one off the shopping list (shift: all of them)");
+        add.accept("catalog.reikos_furniture.materials", "Materials needed");
+        add.accept("catalog.reikos_furniture.have", "You have %s of %s");
+        add.accept("catalog.reikos_furniture.more_materials", "…%s more");
+        add.accept("catalog.reikos_furniture.list_empty", "The shopping list is empty. Choose a piece and click + List, or hold a room blueprint and click + Blueprint.");
+        add.accept("catalog.reikos_furniture.no_favorites", "No favorites yet. Choose a piece and click the star.");
+        add.accept("catalog.reikos_furniture.no_results", "Nothing found.");
+        add.accept("catalog.reikos_furniture.craft_list", "Craft What I Can");
+        add.accept("catalog.reikos_furniture.clear_list", "Clear");
+        add.accept("catalog.reikos_furniture.add_blueprint", "+ Blueprint");
         // Block tooltips from Jade or WTHIT.
         add.accept("tooltip.reikos_furniture.progress", "Progress: %s%%");
         add.accept("tooltip.reikos_furniture.done_in", "Done in %s s");

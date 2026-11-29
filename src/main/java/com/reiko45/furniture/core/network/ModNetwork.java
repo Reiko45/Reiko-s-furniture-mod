@@ -2,6 +2,7 @@ package com.reiko45.furniture.core.network;
 
 import com.reiko45.furniture.ReikosFurniture;
 import com.reiko45.furniture.core.catalog.CatalogCrafting;
+import com.reiko45.furniture.core.catalog.CatalogShopping;
 import com.reiko45.furniture.core.mail.MailboxMenu;
 import com.reiko45.furniture.core.placement.Placement;
 import com.reiko45.furniture.studio.EaselBlock;
@@ -95,6 +96,28 @@ public final class ModNetwork {
         }
     }
 
+    /** Client to server: change the favorites or the shopping list of the catalog in hand. */
+    public record CatalogListEdit(CatalogShopping.Action action, ResourceLocation item, int amount) implements CustomPacketPayload {
+        public static final Type<CatalogListEdit> TYPE = new Type<>(ReikosFurniture.id("catalog_list_edit"));
+        public static final StreamCodec<RegistryFriendlyByteBuf, CatalogListEdit> STREAM_CODEC = StreamCodec.composite(
+                ByteBufCodecs.idMapper(i -> CatalogShopping.Action.values()[Math.floorMod(i, CatalogShopping.Action.values().length)],
+                        CatalogShopping.Action::ordinal), CatalogListEdit::action,
+                ResourceLocation.STREAM_CODEC, CatalogListEdit::item,
+                ByteBufCodecs.VAR_INT, CatalogListEdit::amount,
+                CatalogListEdit::new);
+
+        @Override
+        public Type<CatalogListEdit> type() {
+            return TYPE;
+        }
+
+        static void handle(CatalogListEdit message, IPayloadContext context) {
+            if (context.player() instanceof ServerPlayer player) {
+                CatalogShopping.edit(player, message.action(), message.item(), message.amount());
+            }
+        }
+    }
+
     /** Mod bus listener. */
     public static void register(RegisterPayloadHandlersEvent event) {
         PayloadRegistrar registrar = event.registrar("1");
@@ -102,5 +125,6 @@ public final class ModNetwork {
         registrar.playToServer(CatalogCraft.TYPE, CatalogCraft.STREAM_CODEC, CatalogCraft::handle);
         registrar.playToServer(PaintCanvas.TYPE, PaintCanvas.STREAM_CODEC, PaintCanvas::handle);
         registrar.playToServer(SetPlacementTurn.TYPE, SetPlacementTurn.STREAM_CODEC, SetPlacementTurn::handle);
+        registrar.playToServer(CatalogListEdit.TYPE, CatalogListEdit.STREAM_CODEC, CatalogListEdit::handle);
     }
 }

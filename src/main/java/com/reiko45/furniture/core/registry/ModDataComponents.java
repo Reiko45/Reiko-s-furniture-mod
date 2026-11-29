@@ -70,6 +70,11 @@ public final class ModDataComponents {
             COMPONENTS.registerComponentType("blueprint_corner",
                     builder -> builder.persistent(GlobalPos.CODEC).networkSynchronized(GlobalPos.STREAM_CODEC));
 
+    /** A furniture catalog's favorites and shopping list. */
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<com.reiko45.furniture.core.catalog.CatalogLists>> CATALOG_LISTS =
+            COMPONENTS.registerComponentType("catalog_lists", builder -> builder.persistent(com.reiko45.furniture.core.catalog.CatalogLists.CODEC)
+                    .networkSynchronized(com.reiko45.furniture.core.catalog.CatalogLists.STREAM_CODEC));
+
     private ModDataComponents() {
     }
 }

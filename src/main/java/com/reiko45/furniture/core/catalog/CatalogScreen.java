@@ -1,6 +1,15 @@
 package com.reiko45.furniture.core.catalog;
 
 import com.reiko45.furniture.ReikosFurniture;
+import java.util.HashMap;
+import java.util.LinkedHashSet;
+import java.util.Locale;
+import java.util.Map;
+import java.util.Set;
+import net.minecraft.ChatFormatting;
+import net.minecraft.client.gui.components.EditBox;
+import net.minecraft.client.gui.components.Tooltip;
+import net.minecraft.world.item.Item;
 import com.reiko45.furniture.core.item.FurnitureBlockItem;
 import com.reiko45.furniture.core.registry.ModRecipes;
 import com.reiko45.furniture.core.workbench.CarpentryRecipe;
@@ -31,8 +40,9 @@ import net.minecraft.world.level.block.Blocks;
 import org.jetbrains.annotations.Nullable;
 
 /**
- * The furniture catalog. Sections (rooms, styles, extras) on the left; the pieces of the chosen
- * section in the middle, cycling through their woods and colors; the chosen piece's recipe on the right.
+ * The furniture catalog. Sections on the left: search results, favorites, the shopping list, then rooms,
+ * styles and extras; the pieces of the chosen section in the middle, cycling through their woods and
+ * colors; the chosen piece's recipe on the right (or, for the shopping list, the materials it needs).
  * Scroll the lists with the mouse wheel; scroll over the recipe to step through a piece's variants.
  */
 public class CatalogScreen extends Screen {
@@ -51,7 +61,30 @@ public class CatalogScreen extends Screen {
     private static final int INK_LIGHT = 0xFF7A6248;
     private static final int HIGHLIGHT = 0xFFD9C08F;
 
-    private final List<CatalogEntries.Section> sections = CatalogEntries.sections();
+    private static final int GOOD = 0xFF2E7D32;
+    private static final int BAD = 0xFFB3261E;
+
+    private final List<CatalogEntries.Section> base = CatalogEntries.sections();
+    /** What the section list shows: [search results], favorites, shopping list, then {@link #base}. */
+    private List<CatalogEntries.Section> sections = List.of();
+    @Nullable
+    private Map<Item, CatalogEntries.Entry> entryByItem;
+    @Nullable
+    private List<Map.Entry<CatalogEntries.Entry, String>> searchText;
+    private String query = "";
+    private List<CatalogEntries.Entry> searchResults = List.of();
+    @Nullable
+    private CatalogLists materialsFor;
+    private List<CatalogShopping.Material> materials = List.of();
+    private EditBox search;
+    /** A tooltip to draw on top of everything this frame. */
+    @Nullable
+    private List<Component> tooltip;
+    private Button favoriteButton;
+    private Button listButton;
+    private Button clearButton;
+    private Button blueprintButton;
+    private Button craftListButton;
     private int section;
     private int listScroll;
     private int gridScroll;
@@ -93,9 +126,198 @@ public class CatalogScreen extends Screen {
     @Override
     protected void init() {
         super.init();
+        int w = detailWidth();
         craftButton = addRenderableWidget(Button.builder(Component.translatable("catalog.reikos_furniture.craft"), button -> craft())
-                .bounds(detailX(), top() + HEIGHT - 24, left() + WIDTH - 6 - detailX(), 18).build());
+                .bounds(detailX(), top() + HEIGHT - 24, w, 18).build());
         craftButton.visible = false;
+        favoriteButton = addRenderableWidget(Button.builder(Component.literal("☆"), button -> toggleFavorite())
+                .bounds(detailX(), top() + HEIGHT - 44, 20, 18).build());
+        listButton = addRenderableWidget(Button.builder(Component.empty(), button -> changeList())
+                .bounds(detailX() + 22, top() + HEIGHT - 44, w - 22, 18).build());
+        clearButton = addRenderableWidget(Button.builder(Component.translatable("catalog.reikos_furniture.clear_list"),
+                button -> edit(CatalogShopping.Action.CLEAR, ReikosFurniture.id("none"), 0))
+                .bounds(detailX(), top() + HEIGHT - 44, w, 18).build());
+        blueprintButton = addRenderableWidget(Button.builder(Component.translatable("catalog.reikos_furniture.add_blueprint"),
+                button -> edit(CatalogShopping.Action.ADD_BLUEPRINT, ReikosFurniture.id("none"), 0))
+                .bounds(detailX(), top() + HEIGHT - 64, w, 18).build());
+        craftListButton = addRenderableWidget(Button.builder(Component.translatable("catalog.reikos_furniture.craft_list"),
+                button -> edit(CatalogShopping.Action.CRAFT, ReikosFurniture.id("none"), 0))
+                .bounds(detailX(), top() + HEIGHT - 24, w, 18).build());
+        String text = search == null ? "" : search.getValue();
+        search = addRenderableWidget(new EditBox(font, left() + 6, top() + 4, LIST_W - 8, 12, Component.translatable("catalog.reikos_furniture.search")));
+        search.setHint(Component.translatable("catalog.reikos_furniture.search"));
+        search.setValue(text);
+        search.setResponder(this::search);
+        refreshSections();
+    }
+
+    /** Crafting and the lists are done by the server, so a single-player game must keep running to show them. */
+    @Override
+    public boolean isPauseScreen() {
+        return false;
+    }
+
+    private int detailWidth() {
+        return left() + WIDTH - 6 - detailX();
+    }
+
+    // ---- Sections: search, favorites, shopping list ----------------------------------------------
+
+    private ItemStack catalog() {
+        return minecraft == null || minecraft.player == null ? ItemStack.EMPTY : CatalogShopping.heldCatalog(minecraft.player);
+    }
+
+    private CatalogLists lists() {
+        return CatalogShopping.lists(catalog());
+    }
+
+    private int favoritesIndex() {
+        return query.isEmpty() ? 0 : 1;
+    }
+
+    private int listIndex() {
+        return favoritesIndex() + 1;
+    }
+
+    private boolean inList() {
+        return section == listIndex();
+    }
+
+    /** Every piece by any of its items (woods and colors). */
+    private Map<Item, CatalogEntries.Entry> entryByItem() {
+        if (entryByItem == null) {
+            entryByItem = new HashMap<>();
+            for (CatalogEntries.Section part : base) {
+                for (CatalogEntries.Entry entry : part.entries()) {
+                    entry.variants().forEach(stack -> entryByItem.putIfAbsent(stack.getItem(), entry));
+                }
+            }
+        }
+        return entryByItem;
+    }
+
+    private void refreshSections() {
+        CatalogLists lists = lists();
+        List<CatalogEntries.Section> out = new ArrayList<>();
+        if (!query.isEmpty()) {
+            out.add(new CatalogEntries.Section(Component.translatable("catalog.reikos_furniture.search_results", query), searchResults));
+        }
+        List<CatalogEntries.Entry> favorites = new ArrayList<>();
+        for (ResourceLocation id : lists.favorites()) {
+            CatalogEntries.Entry entry = entryByItem().get(BuiltInRegistries.ITEM.get(id));
+            if (entry != null) {
+                favorites.add(entry);
+            }
+        }
+        out.add(new CatalogEntries.Section(Component.translatable("catalog.reikos_furniture.favorites"), favorites));
+        List<CatalogEntries.Entry> wanted = new ArrayList<>();
+        for (CatalogLists.Wanted entry : lists.wanted()) {
+            wanted.add(new CatalogEntries.Entry(List.of(new ItemStack(BuiltInRegistries.ITEM.get(entry.item()), entry.count()))));
+        }
+        out.add(new CatalogEntries.Section(Component.translatable("catalog.reikos_furniture.shopping_list"), wanted));
+        out.addAll(base);
+        sections = out;
+        section = Mth.clamp(section, 0, sections.size() - 1);
+        if (!lists.equals(materialsFor) && minecraft != null && minecraft.level != null) {
+            materialsFor = lists;
+            materials = CatalogShopping.materials(minecraft.level.getRecipeManager(), minecraft.level.registryAccess(), lists.wanted());
+        }
+    }
+
+    /** Called as the search text changes: lists the pieces whose name, room or style matches. */
+    private void search(String text) {
+        boolean searching = !query.isEmpty();
+        query = text.trim().toLowerCase(Locale.ROOT);
+        if (searchText == null) {
+            searchText = new ArrayList<>();
+            for (CatalogEntries.Section part : base) {
+                String title = part.title().getString().toLowerCase(Locale.ROOT);
+                for (CatalogEntries.Entry entry : part.entries()) {
+                    StringBuilder words = new StringBuilder(title);
+                    entry.variants().forEach(stack -> words.append('\n').append(stack.getHoverName().getString().toLowerCase(Locale.ROOT)));
+                    searchText.add(Map.entry(entry, words.toString()));
+                }
+            }
+        }
+        Set<CatalogEntries.Entry> found = new LinkedHashSet<>();
+        if (!query.isEmpty()) {
+            for (Map.Entry<CatalogEntries.Entry, String> candidate : searchText) {
+                if (candidate.getValue().contains(query)) {
+                    found.add(candidate.getKey());
+                }
+            }
+        }
+        searchResults = List.copyOf(found);
+        if (!searching && !query.isEmpty()) {
+            section = 0;
+            listScroll = 0;
+        } else if (searching && query.isEmpty()) {
+            section = Math.max(0, section - 1);
+        }
+        gridScroll = 0;
+        refreshSections();
+    }
+
+    /** Whether two entries are the same piece (shopping list entries are made anew each time). */
+    private static boolean same(@Nullable CatalogEntries.Entry a, @Nullable CatalogEntries.Entry b) {
+        return a == b || a != null && b != null && a.variants().size() == 1 && b.variants().size() == 1
+                && a.first().getItem() == b.first().getItem();
+    }
+
+    private ItemStack shown() {
+        return selected == null ? ItemStack.EMPTY : selected.variants().get(variant % selected.variants().size());
+    }
+
+    /** Changes the lists here at once, and on the server. */
+    private void edit(CatalogShopping.Action action, ResourceLocation item, int amount) {
+        if (minecraft != null && minecraft.player != null && !catalog().isEmpty()) {
+            CatalogShopping.edit(minecraft.player, action, item, amount);
+            PacketDistributor.sendToServer(new ModNetwork.CatalogListEdit(action, item, amount));
+            refreshSections();
+        }
+    }
+
+    private void toggleFavorite() {
+        if (selected != null) {
+            edit(CatalogShopping.Action.FAVORITE, BuiltInRegistries.ITEM.getKey(selected.first().getItem()), 0);
+        }
+    }
+
+    private void changeList() {
+        if (selected != null) {
+            ResourceLocation id = BuiltInRegistries.ITEM.getKey(shown().getItem());
+            if (inList()) {
+                edit(CatalogShopping.Action.ADD, id, hasShiftDown() ? -CatalogLists.MAX_COUNT : -1);
+                if (lists().count(id) == 0) {
+                    selected = null;
+                }
+            } else {
+                edit(CatalogShopping.Action.ADD, id, hasShiftDown() ? 4 : 1);
+            }
+        }
+    }
+
+    /** Which buttons show: the piece's (favorite, list, craft) or the shopping list's (clear, blueprint, craft all). */
+    private void updateButtons() {
+        boolean summary = inList() && selected == null;
+        boolean hasCatalog = !catalog().isEmpty();
+        favoriteButton.visible = selected != null && hasCatalog;
+        listButton.visible = selected != null && hasCatalog;
+        if (selected != null) {
+            boolean favorite = lists().isFavorite(BuiltInRegistries.ITEM.getKey(selected.first().getItem()));
+            favoriteButton.setMessage(Component.literal(favorite ? "★" : "☆"));
+            favoriteButton.setTooltip(Tooltip.create(Component.translatable(favorite
+                    ? "catalog.reikos_furniture.favorite_remove" : "catalog.reikos_furniture.favorite_add")));
+            listButton.setMessage(Component.translatable(inList() ? "catalog.reikos_furniture.list_remove" : "catalog.reikos_furniture.list_add"));
+            listButton.setTooltip(Tooltip.create(Component.translatable(inList()
+                    ? "catalog.reikos_furniture.list_remove_tip" : "catalog.reikos_furniture.list_add_tip")));
+        }
+        clearButton.visible = summary && hasCatalog;
+        clearButton.active = !lists().wanted().isEmpty();
+        blueprintButton.visible = summary && hasCatalog && minecraft != null && minecraft.player != null
+                && CatalogShopping.heldBlueprint(minecraft.player) != null;
+        craftListButton.visible = summary && hasCatalog;
+        craftListButton.active = !lists().wanted().isEmpty();
     }
 
     /** The book itself is drawn as the background, so the craft button shows on top of it. */
@@ -113,15 +335,20 @@ public class CatalogScreen extends Screen {
 
     @Override
     public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        refreshSections();
+        updateButtons();
         updateCraftButton();
         super.render(g, mouseX, mouseY, partialTick);
         renderSections(g, mouseX, mouseY);
         ItemStack hoveredItem = renderGrid(g, mouseX, mouseY);
-        ItemStack hoveredRecipe = renderDetail(g, mouseX, mouseY);
+        tooltip = null;
+        ItemStack hoveredRecipe = inList() && selected == null ? renderMaterials(g, mouseX, mouseY) : renderDetail(g, mouseX, mouseY);
         if (hoveredItem != null) {
             g.renderTooltip(font, hoveredItem, mouseX, mouseY);
         } else if (hoveredRecipe != null) {
             g.renderTooltip(font, hoveredRecipe, mouseX, mouseY);
+        } else if (tooltip != null) {
+            g.renderComponentTooltip(font, tooltip, mouseX, mouseY);
         } else if (craftButton.visible && !craftButton.active && craftButton.isHovered()) {
             g.renderTooltip(font, Component.translatable("catalog.reikos_furniture.missing"), mouseX, mouseY);
         }
@@ -200,6 +427,14 @@ public class CatalogScreen extends Screen {
         int x = gridX();
         int y = top() + 20;
         ItemStack hovered = null;
+        if (entries.isEmpty()) {
+            String hint = !query.isEmpty() && section == 0 ? "catalog.reikos_furniture.no_results"
+                    : section == favoritesIndex() ? "catalog.reikos_furniture.no_favorites"
+                    : inList() ? "catalog.reikos_furniture.list_empty" : null;
+            if (hint != null) {
+                lines(g, Component.translatable(hint), x, y + 2, COLS * SLOT - 2, INK_LIGHT);
+            }
+        }
         for (int i = 0; i < GRID_ROWS * COLS; i++) {
             int index = gridScroll * COLS + i;
             if (index >= entries.size()) {
@@ -209,9 +444,12 @@ public class CatalogScreen extends Screen {
             int sx = x + (i % COLS) * SLOT;
             int sy = y + (i / COLS) * SLOT;
             boolean over = mouseX >= sx && mouseX < sx + SLOT && mouseY >= sy && mouseY < sy + SLOT;
-            g.fill(sx, sy, sx + SLOT - 1, sy + SLOT - 1, entry == selected ? HIGHLIGHT : over ? PAPER_DARK : 0xFFEADFC4);
+            g.fill(sx, sy, sx + SLOT - 1, sy + SLOT - 1, same(entry, selected) ? HIGHLIGHT : over ? PAPER_DARK : 0xFFEADFC4);
             ItemStack stack = entry.variants().get(cycle(entry.variants().size()));
             g.renderItem(stack, sx + 1, sy + 1);
+            if (inList()) {
+                g.renderItemDecorations(font, stack, sx + 1, sy + 1);
+            }
             if (over) {
                 hovered = stack;
             }
@@ -288,6 +526,39 @@ public class CatalogScreen extends Screen {
             lines(g, Component.translatable("catalog.reikos_furniture.workbench", cost), x, y, w, INK);
         }
         return hovered;
+    }
+
+    /** For the shopping list: everything it needs, with how much of each the player has. */
+    @Nullable
+    private ItemStack renderMaterials(GuiGraphics g, int mouseX, int mouseY) {
+        int x = detailX();
+        int y = lines(g, Component.translatable("catalog.reikos_furniture.materials"), x, top() + 20, detailWidth(), INK) + 2;
+        if (minecraft == null || minecraft.player == null) {
+            return null;
+        }
+        // Three to a row: each material with how many are needed, green when the inventory has enough.
+        int columns = 3;
+        int rows = (top() + HEIGHT - 68 - y) / SLOT;
+        for (int i = 0; i < materials.size() && i < rows * columns; i++) {
+            int sx = x + (i % columns) * 29;
+            int sy = y + (i / columns) * SLOT;
+            if (i == rows * columns - 1 && materials.size() > rows * columns) {
+                g.drawString(font, Component.translatable("catalog.reikos_furniture.more_materials", materials.size() - i),
+                        sx, sy + 5, INK_LIGHT, false);
+                break;
+            }
+            CatalogShopping.Material material = materials.get(i);
+            ItemStack[] options = material.ingredient().getItems();
+            ItemStack icon = options.length > 0 ? options[cycle(options.length)] : material.icon();
+            g.renderItem(icon, sx, sy);
+            int have = material.have(minecraft.player.getInventory());
+            g.drawString(font, String.valueOf(material.need()), sx + 17, sy + 5, have >= material.need() ? GOOD : BAD, false);
+            if (mouseX >= sx && mouseX < sx + 28 && mouseY >= sy && mouseY < sy + 16) {
+                tooltip = List.of(icon.getHoverName(), Component.translatable("catalog.reikos_furniture.have", have, material.need())
+                        .withStyle(have >= material.need() ? ChatFormatting.GREEN : ChatFormatting.RED));
+            }
+        }
+        return null;
     }
 
     /** Draws text wrapped to {@code width}; returns the y below it. */
@@ -388,6 +659,10 @@ public class CatalogScreen extends Screen {
             if (index < sections.size()) {
                 section = index;
                 gridScroll = 0;
+                if (inList()) {
+                    selected = null; // show what the list needs
+                }
+                search.setFocused(false);
                 return true;
             }
         }
@@ -398,6 +673,7 @@ public class CatalogScreen extends Screen {
             if (index < entries.size()) {
                 selected = entries.get(index);
                 variant = cycle(selected.variants().size());
+                search.setFocused(false);
                 return true;
             }
         }
