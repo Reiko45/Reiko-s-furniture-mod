@@ -662,6 +662,15 @@ public class German extends Grammar {
         noun("elevator", "Aufzug", M);
         text("subtitles.reikos_furniture.elevator", "Aufzug klingelt");
         text("config.reikos_furniture.pets_use_furniture", "Haustiere nutzen Möbel");
+        noun("hive_box", "Bienenbeute", F);
+        noun("flower_cart", "Blumenkarren", M);
+        noun("honey_shelf", "Honigregal", N);
+        single("honey_extractor", "Honigschleuder");
+        single("candle_maker", "Kerzenmacher");
+        single("candelabra", "Kerzenleuchter");
+        single("bee_smoker", "Bienensmoker");
+        text("room.reikos_furniture.apiary", "Imkerei & Kerzenladen");
+        text("subtitles.reikos_furniture.extractor", "Honigschleuder surrt");
     }
 
     private void painting(String id, String title) {

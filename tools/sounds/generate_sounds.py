@@ -324,6 +324,15 @@ def elevator():
     return bell(1046.5, 1.1, 3.5)
 
 
+def extractor(rnd):
+    """A honey extractor: the drum whirring round as the crank turns, a rattle on every turn."""
+    n = int(RATE * 2.0)
+    tt = t(2.0)
+    hum = np.sin(2 * np.pi * (140 + 20 * np.sin(2 * np.pi * 2 * tt)) * tt) * 0.3
+    swish = lowpass(rnd.standard_normal(n), 1200) * (0.4 + 0.3 * np.sin(2 * np.pi * 2 * tt) ** 2)
+    return (hum + swish) * env(n, 0.15, 0.3)
+
+
 def toolbox_latch():
     tt = t(0.25)
     click = np.zeros(len(tt))
@@ -363,4 +372,5 @@ if __name__ == "__main__":
     write("slide", slide(rnd), 0.6)
     write("churn", churn(rnd), 0.6)
     write("elevator", elevator(), 0.5)
+    write("extractor", extractor(rnd), 0.5)
     print("sounds written to", os.path.normpath(OUT))

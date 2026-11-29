@@ -1,6 +1,16 @@
 {
   "parent": "reikos_furniture:take_a_seat",
   "criteria": {
+    "apiary": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#reikos_furniture:rooms/apiary"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "bar": {
       "conditions": {
         "items": [
@@ -405,6 +415,9 @@
     ],
     [
       "lab"
+    ],
+    [
+      "apiary"
     ]
   ],
   "rewards": {

@@ -677,6 +677,15 @@ public class Japanese extends CjkGrammar {
         noun("elevator", "エレベーター", N);
         text("subtitles.reikos_furniture.elevator", "エレベーターのチャイム");
         text("config.reikos_furniture.pets_use_furniture", "ペットが家具を使う");
+        noun("hive_box", "巣箱", N);
+        noun("flower_cart", "花のカート", N);
+        noun("honey_shelf", "はちみつ棚", N);
+        single("honey_extractor", "はちみつ分離機");
+        single("candle_maker", "キャンドルメーカー");
+        single("candelabra", "燭台");
+        single("bee_smoker", "燻煙器");
+        text("room.reikos_furniture.apiary", "養蜂場とキャンドル店");
+        text("subtitles.reikos_furniture.extractor", "はちみつ分離機が回る");
     }
 
     private void painting(String id, String title) {

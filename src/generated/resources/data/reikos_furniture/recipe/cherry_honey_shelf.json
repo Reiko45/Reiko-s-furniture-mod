@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": {
+      "item": "minecraft:honeycomb"
+    },
+    "S": {
+      "item": "minecraft:cherry_slab"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "H H",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:cherry_honey_shelf"
+  }
+}

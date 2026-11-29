@@ -53,6 +53,12 @@
     ],
     "subtitle": "subtitles.reikos_furniture.elevator"
   },
+  "extractor": {
+    "sounds": [
+      "reikos_furniture:extractor"
+    ],
+    "subtitle": "subtitles.reikos_furniture.extractor"
+  },
   "globe_spin": {
     "sounds": [
       "reikos_furniture:globe_spin"

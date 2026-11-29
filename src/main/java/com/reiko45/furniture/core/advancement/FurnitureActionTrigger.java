@@ -56,6 +56,7 @@ public class FurnitureActionTrigger extends SimpleCriterionTrigger<FurnitureActi
     public static final String MAD_SCIENTIST = "mad_scientist";
     public static final String GOING_UP = "going_up";
     public static final String PET_NAP = "pet_nap";
+    public static final String BUSY_BEE = "busy_bee";
 
     @Override
     public Codec<TriggerInstance> codec() {

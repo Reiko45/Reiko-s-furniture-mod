@@ -651,6 +651,15 @@ public class Portuguese extends RomanceGrammar {
         noun("elevator", "Elevador", M);
         text("subtitles.reikos_furniture.elevator", "Elevador toca");
         text("config.reikos_furniture.pets_use_furniture", "Animais usam os móveis");
+        noun("hive_box", "Caixa de Colmeia", F);
+        noun("flower_cart", "Carrinho de Flores", M);
+        noun("honey_shelf", "Prateleira de Mel", F);
+        single("honey_extractor", "Centrífuga de Mel");
+        single("candle_maker", "Máquina de Velas");
+        single("candelabra", "Candelabro");
+        single("bee_smoker", "Fumigador");
+        text("room.reikos_furniture.apiary", "Apiário e Loja de Velas");
+        text("subtitles.reikos_furniture.extractor", "Centrífuga de mel zumbe");
     }
 
     private void painting(String id, String title) {

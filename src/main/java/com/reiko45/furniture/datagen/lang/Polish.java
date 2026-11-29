@@ -715,6 +715,15 @@ public class Polish extends SlavicGrammar {
         noun("elevator", "Winda", F);
         text("subtitles.reikos_furniture.elevator", "Winda dzwoni");
         text("config.reikos_furniture.pets_use_furniture", "Zwierzęta korzystają z mebli");
+        noun("hive_box", "Ul", M);
+        noun("flower_cart", "Wózek z kwiatami", M);
+        noun("honey_shelf", "Półka na miód", F);
+        single("honey_extractor", "Miodarka");
+        single("candle_maker", "Maszyna do świec");
+        single("candelabra", "Kandelabr");
+        single("bee_smoker", "Podkurzacz");
+        text("room.reikos_furniture.apiary", "Pasieka i sklep ze świecami");
+        text("subtitles.reikos_furniture.extractor", "Miodarka szumi");
     }
 
     private void painting(String id, String title) {

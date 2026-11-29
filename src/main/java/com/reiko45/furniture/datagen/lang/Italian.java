@@ -690,6 +690,15 @@ public class Italian extends RomanceGrammar {
         noun("elevator", "Ascensore", M);
         text("subtitles.reikos_furniture.elevator", "L'ascensore suona");
         text("config.reikos_furniture.pets_use_furniture", "Gli animali usano i mobili");
+        noun("hive_box", "Arnia", F);
+        noun("flower_cart", "Carretto dei fiori", M);
+        noun("honey_shelf", "Mensola del miele", F);
+        single("honey_extractor", "Smielatore");
+        single("candle_maker", "Macchina per candele");
+        single("candelabra", "Candelabro");
+        single("bee_smoker", "Affumicatore");
+        text("room.reikos_furniture.apiary", "Apiario e negozio di candele");
+        text("subtitles.reikos_furniture.extractor", "Lo smielatore ronza");
     }
 
     private void painting(String id, String title) {

@@ -652,6 +652,15 @@ public class Spanish extends RomanceGrammar {
         noun("elevator", "Ascensor", M);
         text("subtitles.reikos_furniture.elevator", "Suena el ascensor");
         text("config.reikos_furniture.pets_use_furniture", "Las mascotas usan los muebles");
+        noun("hive_box", "Caja de colmena", F);
+        noun("flower_cart", "Carrito de flores", M);
+        noun("honey_shelf", "Estante de miel", M);
+        single("honey_extractor", "Extractor de miel");
+        single("candle_maker", "Máquina de velas");
+        single("candelabra", "Candelabro");
+        single("bee_smoker", "Ahumador");
+        text("room.reikos_furniture.apiary", "Colmenar y velería");
+        text("subtitles.reikos_furniture.extractor", "El extractor de miel zumba");
     }
 
     private void painting(String id, String title) {

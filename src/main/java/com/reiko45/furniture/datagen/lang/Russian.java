@@ -714,6 +714,15 @@ public class Russian extends SlavicGrammar {
         noun("elevator", "Лифт", M);
         text("subtitles.reikos_furniture.elevator", "Звонит лифт");
         text("config.reikos_furniture.pets_use_furniture", "Питомцы пользуются мебелью");
+        noun("hive_box", "Улей", M);
+        noun("flower_cart", "Цветочная тележка", F);
+        noun("honey_shelf", "Полка для мёда", F);
+        single("honey_extractor", "Медогонка");
+        single("candle_maker", "Свечной станок");
+        single("candelabra", "Канделябр");
+        single("bee_smoker", "Дымарь");
+        text("room.reikos_furniture.apiary", "Пасека и свечная лавка");
+        text("subtitles.reikos_furniture.extractor", "Медогонка жужжит");
     }
 
     private void painting(String id, String title) {

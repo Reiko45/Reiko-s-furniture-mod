@@ -650,6 +650,15 @@ public class French extends RomanceGrammar {
         noun("elevator", "Ascenseur", M);
         text("subtitles.reikos_furniture.elevator", "L'ascenseur sonne");
         text("config.reikos_furniture.pets_use_furniture", "Les animaux utilisent les meubles");
+        noun("hive_box", "Ruche à cadres", F);
+        noun("flower_cart", "Charrette à fleurs", F);
+        noun("honey_shelf", "Étagère à miel", F);
+        single("honey_extractor", "Extracteur de miel");
+        single("candle_maker", "Fabrique de bougies");
+        single("candelabra", "Candélabre");
+        single("bee_smoker", "Enfumoir");
+        text("room.reikos_furniture.apiary", "Rucher et chandellerie");
+        text("subtitles.reikos_furniture.extractor", "Un extracteur de miel tourne");
     }
 
     private void painting(String id, String title) {

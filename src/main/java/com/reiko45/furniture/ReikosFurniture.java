@@ -110,6 +110,7 @@ public class ReikosFurniture {
         com.reiko45.furniture.playground.PlaygroundFurniture.init();
         com.reiko45.furniture.farm.FarmFurniture.init();
         com.reiko45.furniture.lab.LabFurniture.init();
+        com.reiko45.furniture.apiary.ApiaryFurniture.init();
         StyleFurniture.init();
         Workbench.init();
         Tools.init();
@@ -140,6 +141,7 @@ public class ReikosFurniture {
         FurnitureMaker.PROFESSIONS.register(modBus);
         com.reiko45.furniture.villager.FurnishedVillages.PROCESSORS.register(modBus);
         modBus.addListener(com.reiko45.furniture.villager.FurnishedVillages::onExtendPoiTypes);
+        modBus.addListener(com.reiko45.furniture.apiary.ApiaryFurniture::onExtendPoiTypes);
 
         modBus.addListener(this::commonSetup);
         modBus.addListener(ReikosFurniture::registerCapabilities);
@@ -171,6 +173,9 @@ public class ReikosFurniture {
         event.modify(BlockEntityType.SIGN, BarFurniture.CHALKBOARD.get());
         // The alembic is a brewing stand with its own look.
         event.modify(BlockEntityType.BREWING_STAND, com.reiko45.furniture.lab.LabFurniture.ALEMBIC.get());
+        // Hive boxes are beehives with their own look (other mods' woods join through ModdedWoods).
+        event.modify(BlockEntityType.BEEHIVE, com.reiko45.furniture.apiary.ApiaryFurniture.HIVE_BOX.all().stream()
+                .map(block -> (Block) block.get()).toArray(Block[]::new));
     }
 
     /** Lets hoppers and pipes from other mods move items in and out of storage furniture (not the safe). */

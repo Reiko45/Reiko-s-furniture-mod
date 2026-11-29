@@ -1,0 +1,20 @@
+{
+  "type": "reikos_furniture:appliance",
+  "appliance": "honey_extractor",
+  "ingredients": [
+    {
+      "item": "minecraft:honeycomb"
+    },
+    {
+      "item": "minecraft:honeycomb"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:honey_bottle"
+  },
+  "time": 120
+}
