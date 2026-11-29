@@ -20,7 +20,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.AABB;
 
-/** Client only: draws the text on neon signs, doormats, house number plates and shop signs. */
+/** Client only: draws the text on neon signs, doormats, house number plates, shop signs and school boards. */
 public class TextRenderer implements BlockEntityRenderer<TextBlockEntity> {
     /** Bright tube colors for each dye; black glows like a blacklight. */
     private static final int[] NEON = {0xFFFFFF, 0xFFA040, 0xFF50F0, 0x60E0FF, 0xFFF060, 0xA0FF40, 0xFF90C8, 0xB8C0C8, 0xE8E8E8,
@@ -48,6 +48,7 @@ public class TextRenderer implements BlockEntityRenderer<TextBlockEntity> {
         CanvasRenderer.facingNorth(pose, state.getValue(FurnitureBlock.FACING));
         switch (furniture.textStyle()) {
             case NEON -> neon(entity, state, level, pose, buffers, light);
+            case CHALK -> chalk(entity, state, level, furniture, pose, buffers, light);
             case PLATE -> {
                 pose.translate(0.5F, 0.5F, 14.9F / 16);
                 pose.mulPose(Axis.YP.rotationDegrees(180));
@@ -110,6 +111,23 @@ public class TextRenderer implements BlockEntityRenderer<TextBlockEntity> {
         int color = neonColor(((NeonSignBlock) state.getBlock()).color());
         draw(lines, pose, buffers, lit ? LightTexture.FULL_BRIGHT : light, lit ? color : shade(color, 0.35F), lit ? shade(color, 0.45F) : null,
                 count - 0.15F, 1F / 32, lit);
+    }
+
+    /** The first board of a row draws the row's text across all its boards, in chalk or marker, without glowing. */
+    private void chalk(TextBlockEntity entity, BlockState state, Level level, TextFurniture furniture, PoseStack pose,
+                       MultiBufferSource buffers, int light) {
+        if (state.getValue(RowText.LEFT)) {
+            return; // not the first board of its row
+        }
+        List<BlockPos> row = RowText.row(level, entity.getBlockPos(), RowText.MAX_ROW);
+        List<String> lines = RowText.text(level, row);
+        if (lines.isEmpty()) {
+            return;
+        }
+        int count = row.size();
+        pose.translate(1 - count / 2F, 8.5F / 16, 14.9F / 16); // above the chalk tray
+        pose.mulPose(Axis.YP.rotationDegrees(180));
+        draw(lines, pose, buffers, light, furniture.textColor(), null, count - 0.3F, 1F / 48, false);
     }
 
     private static int shade(int rgb, float factor) {

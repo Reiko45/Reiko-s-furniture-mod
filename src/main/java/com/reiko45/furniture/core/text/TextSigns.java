@@ -49,7 +49,7 @@ public final class TextSigns {
     public static void init() {
     }
 
-    /** Server side: a player wrote on a piece. The text of a neon sign row goes on its first sign. */
+    /** Server side: a player wrote on a piece. The text of a row (neon signs, boards) goes on its first piece. */
     public static void edit(ServerPlayer player, BlockPos pos, List<String> lines) {
         Level level = player.level();
         if (!level.isLoaded(pos) || !player.canInteractWithBlock(pos, 4.0) || !level.mayInteract(player, pos)) {
@@ -60,15 +60,16 @@ public final class TextSigns {
             return;
         }
         List<String> clean = TextBlockEntity.clean(lines, furniture.textLines(), furniture.maxLength());
-        if (state.getBlock() instanceof NeonSignBlock) {
-            BlockPos owner = NeonSignBlock.owner(level, pos);
-            for (BlockPos sign : NeonSignBlock.row(level, owner, NeonSignBlock.MAX_ROW)) {
-                if (level.getBlockEntity(sign) instanceof TextBlockEntity text) {
-                    text.setLines(sign.equals(owner) ? clean : List.of());
+        if (state.getBlock() instanceof RowText) {
+            BlockPos owner = RowText.owner(level, pos);
+            for (BlockPos piece : RowText.row(level, owner, RowText.MAX_ROW)) {
+                if (level.getBlockEntity(piece) instanceof TextBlockEntity text) {
+                    text.setLines(piece.equals(owner) ? clean : List.of());
                 }
             }
             if (!clean.isEmpty()) {
-                FurnitureActionTrigger.award(player, FurnitureActionTrigger.BRIGHT_LIGHTS);
+                FurnitureActionTrigger.award(player, state.getBlock() instanceof NeonSignBlock
+                        ? FurnitureActionTrigger.BRIGHT_LIGHTS : FurnitureActionTrigger.TEACHERS_PET);
             }
         } else if (level.getBlockEntity(pos) instanceof TextBlockEntity text) {
             text.setLines(clean);

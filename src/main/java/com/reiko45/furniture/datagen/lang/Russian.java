@@ -723,6 +723,17 @@ public class Russian extends SlavicGrammar {
         single("bee_smoker", "Дымарь");
         text("room.reikos_furniture.apiary", "Пасека и свечная лавка");
         text("subtitles.reikos_furniture.extractor", "Медогонка жужжит");
+        noun("school_desk", "Школьная парта", F);
+        noun("teachers_desk", "Учительский стол", M);
+        noun("cubby_shelf", "Стеллаж с ящиками", M);
+        single("blackboard", "Доска");
+        single("whiteboard", "Маркерная доска");
+        single("abacus", "Счёты");
+        single("school_bell", "Школьный звонок");
+        single("pencil_cup", "Стакан для карандашей");
+        single("abc_poster", "Плакат с алфавитом");
+        text("room.reikos_furniture.school", "Класс и школа");
+        text("subtitles.reikos_furniture.school_bell", "Звенит школьный звонок");
     }
 
     private void painting(String id, String title) {

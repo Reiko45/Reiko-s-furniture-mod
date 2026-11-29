@@ -101,6 +101,12 @@
     ],
     "subtitle": "subtitles.reikos_furniture.punch_thud"
   },
+  "school_bell": {
+    "sounds": [
+      "reikos_furniture:school_bell"
+    ],
+    "subtitle": "subtitles.reikos_furniture.school_bell"
+  },
   "sewing_machine": {
     "sounds": [
       "reikos_furniture:sewing_machine"

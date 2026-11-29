@@ -333,6 +333,14 @@ def extractor(rnd):
     return (hum + swish) * env(n, 0.15, 0.3)
 
 
+def school_bell():
+    """An electric school bell: a fast hammer on a bright gong, for a second and a half."""
+    tt = t(1.5)
+    gong = np.sin(2 * np.pi * 1320 * tt) + 0.5 * np.sin(2 * np.pi * 2650 * tt) + 0.25 * np.sin(2 * np.pi * 3960 * tt)
+    hammer = 0.55 + 0.45 * np.sign(np.sin(2 * np.pi * 22 * tt))
+    return gong * hammer * env(len(tt), 0.01, 0.25) * 0.5
+
+
 def toolbox_latch():
     tt = t(0.25)
     click = np.zeros(len(tt))
@@ -373,4 +381,5 @@ if __name__ == "__main__":
     write("churn", churn(rnd), 0.6)
     write("elevator", elevator(), 0.5)
     write("extractor", extractor(rnd), 0.5)
+    write("school_bell", school_bell(), 0.5)
     print("sounds written to", os.path.normpath(OUT))

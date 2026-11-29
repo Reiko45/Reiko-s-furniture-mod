@@ -699,6 +699,17 @@ public class Italian extends RomanceGrammar {
         single("bee_smoker", "Affumicatore");
         text("room.reikos_furniture.apiary", "Apiario e negozio di candele");
         text("subtitles.reikos_furniture.extractor", "Lo smielatore ronza");
+        noun("school_desk", "Banco di scuola", M);
+        noun("teachers_desk", "Cattedra", F);
+        noun("cubby_shelf", "Scaffale a scomparti", M);
+        single("blackboard", "Lavagna");
+        single("whiteboard", "Lavagna bianca");
+        single("abacus", "Abaco");
+        single("school_bell", "Campanella della scuola");
+        single("pencil_cup", "Portapenne");
+        single("abc_poster", "Poster dell'alfabeto");
+        text("room.reikos_furniture.school", "Aula e scuola");
+        text("subtitles.reikos_furniture.school_bell", "Suona la campanella");
     }
 
     private void painting(String id, String title) {

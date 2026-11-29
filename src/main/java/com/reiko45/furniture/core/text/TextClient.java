@@ -18,8 +18,8 @@ final class TextClient {
             return;
         }
         List<String> current;
-        if (state.getBlock() instanceof NeonSignBlock) {
-            current = NeonSignBlock.text(level, NeonSignBlock.row(level, NeonSignBlock.owner(level, pos), NeonSignBlock.MAX_ROW));
+        if (state.getBlock() instanceof RowText) {
+            current = RowText.text(level, RowText.row(level, RowText.owner(level, pos), RowText.MAX_ROW));
         } else {
             current = level.getBlockEntity(pos) instanceof TextBlockEntity text ? text.lines() : List.of();
         }

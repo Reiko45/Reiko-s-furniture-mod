@@ -659,6 +659,17 @@ public class French extends RomanceGrammar {
         single("bee_smoker", "Enfumoir");
         text("room.reikos_furniture.apiary", "Rucher et chandellerie");
         text("subtitles.reikos_furniture.extractor", "Un extracteur de miel tourne");
+        noun("school_desk", "Pupitre", M);
+        noun("teachers_desk", "Bureau du professeur", M);
+        noun("cubby_shelf", "Étagère à casiers", F);
+        single("blackboard", "Tableau noir");
+        single("whiteboard", "Tableau blanc");
+        single("abacus", "Boulier");
+        single("school_bell", "Sonnerie d'école");
+        single("pencil_cup", "Pot à crayons");
+        single("abc_poster", "Affiche de l'alphabet");
+        text("room.reikos_furniture.school", "Classe et école");
+        text("subtitles.reikos_furniture.school_bell", "La sonnerie de l'école retentit");
     }
 
     private void painting(String id, String title) {

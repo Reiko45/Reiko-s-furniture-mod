@@ -271,6 +271,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "school": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#reikos_furniture:rooms/school"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "spa": {
       "conditions": {
         "items": [
@@ -418,6 +428,9 @@
     ],
     [
       "apiary"
+    ],
+    [
+      "school"
     ]
   ],
   "rewards": {

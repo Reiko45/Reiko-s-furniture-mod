@@ -1,7 +1,6 @@
 package com.reiko45.furniture.core.text;
 
 import com.reiko45.furniture.core.block.SwitchableFurnitureBlock;
-import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -31,12 +30,12 @@ import org.jetbrains.annotations.Nullable;
  * viewer's left). Right-click to write on it; sneak and right-click, redstone or a light switch turn
  * the whole row on and off.
  */
-public class NeonSignBlock extends SwitchableFurnitureBlock implements EntityBlock, TextFurniture {
+public class NeonSignBlock extends SwitchableFurnitureBlock implements EntityBlock, RowText {
     /** Whether the row goes on to the viewer's left or right. */
-    public static final BooleanProperty LEFT = BooleanProperty.create("left");
-    public static final BooleanProperty RIGHT = BooleanProperty.create("right");
+    public static final BooleanProperty LEFT = RowText.LEFT;
+    public static final BooleanProperty RIGHT = RowText.RIGHT;
     /** Text is spread over at most this many signs; longer rows just glow. */
-    public static final int MAX_ROW = 16;
+    public static final int MAX_ROW = RowText.MAX_ROW;
     public static final int LINES = 2;
     public static final int MAX_LENGTH = 32;
 
@@ -75,20 +74,19 @@ public class NeonSignBlock extends SwitchableFurnitureBlock implements EntityBlo
 
     /** The viewer's left, where the text starts. */
     public static Direction leftOf(BlockState state) {
-        return state.getValue(FACING).getClockWise();
+        return RowText.leftOf(state);
     }
 
     public static Direction rightOf(BlockState state) {
-        return state.getValue(FACING).getCounterClockWise();
+        return RowText.rightOf(state);
     }
 
-    private boolean joins(BlockState state, BlockState other) {
-        return other.is(this) && other.getValue(FACING) == state.getValue(FACING);
+    private static boolean joins(BlockState state, BlockState other) {
+        return RowText.joins(state, other);
     }
 
-    private BlockState connect(BlockState state, BlockGetter level, BlockPos pos) {
-        return state.setValue(LEFT, joins(state, level.getBlockState(pos.relative(leftOf(state)))))
-                .setValue(RIGHT, joins(state, level.getBlockState(pos.relative(rightOf(state)))));
+    private static BlockState connect(BlockState state, BlockGetter level, BlockPos pos) {
+        return RowText.connect(state, level, pos);
     }
 
     @Override
@@ -123,44 +121,17 @@ public class NeonSignBlock extends SwitchableFurnitureBlock implements EntityBlo
 
     /** The first sign of the row {@code pos} is in. */
     public static BlockPos owner(BlockGetter level, BlockPos pos) {
-        BlockPos at = pos;
-        BlockState state = level.getBlockState(at);
-        for (int i = 0; i < 64 && state.getBlock() instanceof NeonSignBlock && state.getValue(LEFT); i++) {
-            BlockPos next = at.relative(leftOf(state));
-            BlockState nextState = level.getBlockState(next);
-            if (!(nextState.getBlock() instanceof NeonSignBlock)) {
-                break;
-            }
-            at = next;
-            state = nextState;
-        }
-        return at;
+        return RowText.owner(level, pos);
     }
 
     /** The signs of a row from its first one, up to {@code max}. */
     public static List<BlockPos> row(BlockGetter level, BlockPos owner, int max) {
-        List<BlockPos> row = new ArrayList<>();
-        BlockPos at = owner;
-        BlockState state = level.getBlockState(at);
-        while (state.getBlock() instanceof NeonSignBlock && row.size() < max) {
-            row.add(at);
-            if (!state.getValue(RIGHT)) {
-                break;
-            }
-            at = at.relative(rightOf(state));
-            state = level.getBlockState(at);
-        }
-        return row;
+        return RowText.row(level, owner, max);
     }
 
     /** The row's text: the first text found along it (it is normally on the first sign). */
     public static List<String> text(BlockGetter level, List<BlockPos> row) {
-        for (BlockPos pos : row) {
-            if (level.getBlockEntity(pos) instanceof TextBlockEntity text && text.hasText()) {
-                return text.lines();
-            }
-        }
-        return List.of();
+        return RowText.text(level, row);
     }
 
     /** The whole row switches together; each sign keeps its own redstone power. */
@@ -198,13 +169,7 @@ public class NeonSignBlock extends SwitchableFurnitureBlock implements EntityBlo
     /** When the first sign of a row is broken, its text moves to the next one. */
     @Override
     protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState newState, boolean movedByPiston) {
-        if (!level.isClientSide && !state.is(newState.getBlock()) && state.getValue(RIGHT)
-                && level.getBlockEntity(pos) instanceof TextBlockEntity text && text.hasText()) {
-            BlockPos next = pos.relative(rightOf(state));
-            if (level.getBlockEntity(next) instanceof TextBlockEntity nextText && !nextText.hasText()) {
-                nextText.setLines(text.lines());
-            }
-        }
+        RowText.handOnText(state, level, pos, newState);
         super.onRemove(state, level, pos, newState, movedByPiston);
     }
 

@@ -724,6 +724,17 @@ public class Polish extends SlavicGrammar {
         single("bee_smoker", "Podkurzacz");
         text("room.reikos_furniture.apiary", "Pasieka i sklep ze świecami");
         text("subtitles.reikos_furniture.extractor", "Miodarka szumi");
+        noun("school_desk", "Ławka szkolna", F);
+        noun("teachers_desk", "Biurko nauczyciela", N);
+        noun("cubby_shelf", "Regał z koszykami", M);
+        single("blackboard", "Tablica");
+        single("whiteboard", "Biała tablica");
+        single("abacus", "Liczydło");
+        single("school_bell", "Dzwonek szkolny");
+        single("pencil_cup", "Kubek na ołówki");
+        single("abc_poster", "Plakat z alfabetem");
+        text("room.reikos_furniture.school", "Klasa i szkoła");
+        text("subtitles.reikos_furniture.school_bell", "Dzwoni dzwonek szkolny");
     }
 
     private void painting(String id, String title) {

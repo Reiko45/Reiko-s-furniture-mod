@@ -1590,6 +1590,34 @@ def elevator_plate():
     save(img, "block/decor/elevator_plate.png")
 
 
+def abc_poster():
+    """An ABC poster: A, B and C in bright colors on cream paper, with rows of little letters below."""
+    img = new(color=(0xF4, 0xEC, 0xD6))
+    px = img.load()
+    letters = {
+        "A": ["0110", "1001", "1111", "1001", "1001"],
+        "B": ["1110", "1001", "1110", "1001", "1110"],
+        "C": ["0111", "1000", "1000", "1000", "0111"],
+    }
+    colors = [(0xD8, 0x3A, 0x3A), (0x3A, 0x6E, 0xD8), (0x3A, 0xA8, 0x48)]
+    for n, (letter, rows) in enumerate(letters.items()):
+        x0 = 1 + n * 5
+        for y, row in enumerate(rows):
+            for x, bit in enumerate(row):
+                if bit == "1":
+                    px[x0 + x, 2 + y] = colors[n] + (255,)
+    rnd = random.Random("abc")
+    palette = [(0xE8, 0x8A, 0x2A), (0x8A, 0x4A, 0xC8), (0xD8, 0x3A, 0x8A), (0x2A, 0xA8, 0xB8), (0x5A, 0x5A, 0x5A)]
+    for y in (9, 12):
+        for x in range(1, 15, 2):
+            px[x, y] = rnd.choice(palette) + (255,)
+            px[x, y + 1] = rnd.choice(palette) + (255,)
+    for i in range(16):  # a thin border
+        for x, y in ((i, 0), (i, 15), (0, i), (15, i)):
+            px[x, y] = (0xE0, 0xC8, 0x8A, 255)
+    save(img, "block/school/abc_poster.png")
+
+
 if __name__ == "__main__":
     catalog_item()
     style_textures()
@@ -1623,4 +1651,5 @@ if __name__ == "__main__":
     smart_home()
     lab_textures()
     elevator_plate()
+    abc_poster()
     print("textures written to", os.path.normpath(ROOT))

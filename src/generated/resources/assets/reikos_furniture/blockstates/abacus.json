@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=east,step=0": {
+      "model": "reikos_furniture:block/template/school/abacus_0",
+      "y": 90
+    },
+    "facing=east,step=1": {
+      "model": "reikos_furniture:block/template/school/abacus_1",
+      "y": 90
+    },
+    "facing=east,step=2": {
+      "model": "reikos_furniture:block/template/school/abacus_2",
+      "y": 90
+    },
+    "facing=east,step=3": {
+      "model": "reikos_furniture:block/template/school/abacus_3",
+      "y": 90
+    },
+    "facing=north,step=0": {
+      "model": "reikos_furniture:block/template/school/abacus_0"
+    },
+    "facing=north,step=1": {
+      "model": "reikos_furniture:block/template/school/abacus_1"
+    },
+    "facing=north,step=2": {
+      "model": "reikos_furniture:block/template/school/abacus_2"
+    },
+    "facing=north,step=3": {
+      "model": "reikos_furniture:block/template/school/abacus_3"
+    },
+    "facing=south,step=0": {
+      "model": "reikos_furniture:block/template/school/abacus_0",
+      "y": 180
+    },
+    "facing=south,step=1": {
+      "model": "reikos_furniture:block/template/school/abacus_1",
+      "y": 180
+    },
+    "facing=south,step=2": {
+      "model": "reikos_furniture:block/template/school/abacus_2",
+      "y": 180
+    },
+    "facing=south,step=3": {
+      "model": "reikos_furniture:block/template/school/abacus_3",
+      "y": 180
+    },
+    "facing=west,step=0": {
+      "model": "reikos_furniture:block/template/school/abacus_0",
+      "y": 270
+    },
+    "facing=west,step=1": {
+      "model": "reikos_furniture:block/template/school/abacus_1",
+      "y": 270
+    },
+    "facing=west,step=2": {
+      "model": "reikos_furniture:block/template/school/abacus_2",
+      "y": 270
+    },
+    "facing=west,step=3": {
+      "model": "reikos_furniture:block/template/school/abacus_3",
+      "y": 270
+    }
+  }
+}

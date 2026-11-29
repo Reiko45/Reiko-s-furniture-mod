@@ -660,6 +660,17 @@ public class Portuguese extends RomanceGrammar {
         single("bee_smoker", "Fumigador");
         text("room.reikos_furniture.apiary", "Apiário e Loja de Velas");
         text("subtitles.reikos_furniture.extractor", "Centrífuga de mel zumbe");
+        noun("school_desk", "Carteira Escolar", F);
+        noun("teachers_desk", "Mesa do Professor", F);
+        noun("cubby_shelf", "Estante de Nichos", F);
+        single("blackboard", "Quadro-Negro");
+        single("whiteboard", "Quadro Branco");
+        single("abacus", "Ábaco");
+        single("school_bell", "Sino Escolar");
+        single("pencil_cup", "Porta-Lápis");
+        single("abc_poster", "Pôster do Alfabeto");
+        text("room.reikos_furniture.school", "Sala de Aula e Escola");
+        text("subtitles.reikos_furniture.school_bell", "Sino da escola toca");
     }
 
     private void painting(String id, String title) {

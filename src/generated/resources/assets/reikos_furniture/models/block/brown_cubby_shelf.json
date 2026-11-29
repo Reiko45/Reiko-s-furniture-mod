@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/school/cubby_shelf",
+  "textures": {
+    "wool": "reikos_furniture:block/fabric/brown"
+  }
+}

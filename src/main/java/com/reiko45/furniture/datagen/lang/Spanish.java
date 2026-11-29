@@ -661,6 +661,17 @@ public class Spanish extends RomanceGrammar {
         single("bee_smoker", "Ahumador");
         text("room.reikos_furniture.apiary", "Colmenar y velería");
         text("subtitles.reikos_furniture.extractor", "El extractor de miel zumba");
+        noun("school_desk", "Pupitre", M);
+        noun("teachers_desk", "Escritorio del maestro", M);
+        noun("cubby_shelf", "Estantería con cestas", F);
+        single("blackboard", "Pizarra");
+        single("whiteboard", "Pizarra blanca");
+        single("abacus", "Ábaco");
+        single("school_bell", "Campana escolar");
+        single("pencil_cup", "Lapicero");
+        single("abc_poster", "Póster del abecedario");
+        text("room.reikos_furniture.school", "Aula y escuela");
+        text("subtitles.reikos_furniture.school_bell", "Suena el timbre de la escuela");
     }
 
     private void painting(String id, String title) {

@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/school/board_right",
+  "textures": {
+    "frame": "minecraft:block/light_gray_concrete"
+  }
+}

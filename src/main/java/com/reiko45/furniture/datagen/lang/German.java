@@ -671,6 +671,17 @@ public class German extends Grammar {
         single("bee_smoker", "Bienensmoker");
         text("room.reikos_furniture.apiary", "Imkerei & Kerzenladen");
         text("subtitles.reikos_furniture.extractor", "Honigschleuder surrt");
+        noun("school_desk", "Schulbank", F);
+        noun("teachers_desk", "Lehrerpult", N);
+        noun("cubby_shelf", "Fächerregal", N);
+        single("blackboard", "Tafel");
+        single("whiteboard", "Whiteboard");
+        single("abacus", "Abakus");
+        single("school_bell", "Schulglocke");
+        single("pencil_cup", "Stiftebecher");
+        single("abc_poster", "ABC-Poster");
+        text("room.reikos_furniture.school", "Klassenzimmer & Schule");
+        text("subtitles.reikos_furniture.school_bell", "Schulglocke läutet");
     }
 
     private void painting(String id, String title) {

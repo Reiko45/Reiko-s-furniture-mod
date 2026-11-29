@@ -1,0 +1,7 @@
+{
+  "parent": "reikos_furniture:block/template/school/board_item",
+  "textures": {
+    "board": "minecraft:block/white_concrete",
+    "frame": "minecraft:block/light_gray_concrete"
+  }
+}

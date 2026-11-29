@@ -111,6 +111,7 @@ public class ReikosFurniture {
         com.reiko45.furniture.farm.FarmFurniture.init();
         com.reiko45.furniture.lab.LabFurniture.init();
         com.reiko45.furniture.apiary.ApiaryFurniture.init();
+        com.reiko45.furniture.school.SchoolFurniture.init();
         StyleFurniture.init();
         Workbench.init();
         Tools.init();
