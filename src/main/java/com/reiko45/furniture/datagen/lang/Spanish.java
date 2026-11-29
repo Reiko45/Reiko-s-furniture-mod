@@ -588,6 +588,7 @@ public class Spanish extends RomanceGrammar {
         noun("doormat", "Felpudo", M);
         noun("shop_sign", "Letrero colgante", M);
         single("house_number_plate", "Placa de número de casa");
+        text("config.reikos_furniture.villagers_use_furniture", "Los aldeanos usan los muebles");
     }
 
     private void painting(String id, String title) {

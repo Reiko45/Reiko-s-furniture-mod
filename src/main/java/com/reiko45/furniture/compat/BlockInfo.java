@@ -1,12 +1,12 @@
 package com.reiko45.furniture.compat;
 
-import com.reiko45.furniture.core.smarthome.MotionSensorBlock;
-import com.reiko45.furniture.core.smarthome.LinkedDevicesBlockEntity;
-import com.reiko45.furniture.core.smarthome.LampTimerBlockEntity;
 import com.reiko45.furniture.ReikosFurniture;
 import com.reiko45.furniture.core.lighting.LightSwitchBlockEntity;
 import com.reiko45.furniture.core.mail.MailboxBlockEntity;
 import com.reiko45.furniture.core.mail.PostOffice;
+import com.reiko45.furniture.core.smarthome.LampTimerBlockEntity;
+import com.reiko45.furniture.core.smarthome.LinkedDevicesBlockEntity;
+import com.reiko45.furniture.core.smarthome.MotionSensorBlock;
 import com.reiko45.furniture.core.stain.Stains;
 import com.reiko45.furniture.greenhouse.GrowingPotBlock;
 import com.reiko45.furniture.kitchen.appliance.ApplianceBlockEntity;

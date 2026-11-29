@@ -651,6 +651,7 @@ public class Polish extends SlavicGrammar {
         noun("doormat", "Wycieraczka", F);
         noun("shop_sign", "Szyld", M);
         single("house_number_plate", "Tabliczka z numerem domu");
+        text("config.reikos_furniture.villagers_use_furniture", "Osadnicy korzystają z mebli");
     }
 
     private void painting(String id, String title) {

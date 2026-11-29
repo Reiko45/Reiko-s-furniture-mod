@@ -203,4 +203,10 @@ public class HotTubBlock extends SeatBlock {
             }
         }
     }
+
+    /** Villagers don't sit here. */
+    @Override
+    public boolean villagersSit() {
+        return false;
+    }
 }

@@ -586,6 +586,7 @@ public class French extends RomanceGrammar {
         noun("doormat", "Paillasson", M);
         noun("shop_sign", "Enseigne suspendue", F);
         single("house_number_plate", "Plaque de numéro de maison");
+        text("config.reikos_furniture.villagers_use_furniture", "Les villageois utilisent les meubles");
     }
 
     private void painting(String id, String title) {

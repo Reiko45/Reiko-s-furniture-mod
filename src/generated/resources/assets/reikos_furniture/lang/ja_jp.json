@@ -3399,6 +3399,7 @@
   "config.reikos_furniture.preview_opacity": "プレビューの不透明度",
   "config.reikos_furniture.safe_owner_only": "金庫を持ち主だけが開けられるようにする",
   "config.reikos_furniture.village_workshop_weight": "村の工房の生成重み",
+  "config.reikos_furniture.villagers_use_furniture": "村人が家具を使う",
   "config.reikos_furniture.world": "ワールド",
   "config.waila.plugin_reikos_furniture.furniture": "Reiko's Furniture",
   "container.reikos_furniture.easel": "絵画",

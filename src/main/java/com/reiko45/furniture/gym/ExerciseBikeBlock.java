@@ -8,4 +8,10 @@ public class ExerciseBikeBlock extends SeatBlock {
     public ExerciseBikeBlock(Properties properties) {
         super(properties, ShapeUtil.boxes(ShapeUtil.box(4, 0, 1, 12, 10, 15), ShapeUtil.box(5, 10, 1, 11, 15, 4)), 10);
     }
+
+    /** Villagers don't sit here. */
+    @Override
+    public boolean villagersSit() {
+        return false;
+    }
 }

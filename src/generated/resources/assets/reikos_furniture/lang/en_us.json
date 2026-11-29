@@ -3399,6 +3399,7 @@
   "config.reikos_furniture.preview_opacity": "Preview Opacity",
   "config.reikos_furniture.safe_owner_only": "Safes Only Open for Their Owner",
   "config.reikos_furniture.village_workshop_weight": "Village Workshop Weight",
+  "config.reikos_furniture.villagers_use_furniture": "Villagers Use Furniture",
   "config.reikos_furniture.world": "World",
   "config.waila.plugin_reikos_furniture.furniture": "Reiko's Furniture",
   "container.reikos_furniture.easel": "Painting",

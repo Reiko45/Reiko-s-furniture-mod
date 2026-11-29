@@ -32,4 +32,10 @@ public class ToiletBlock extends SeatBlock {
         }
         return super.useWithoutItem(state, level, pos, player, hit);
     }
+
+    /** Villagers don't sit here. */
+    @Override
+    public boolean villagersSit() {
+        return false;
+    }
 }

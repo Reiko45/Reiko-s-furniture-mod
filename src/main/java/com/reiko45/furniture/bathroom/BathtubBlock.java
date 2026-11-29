@@ -144,4 +144,10 @@ public class BathtubBlock extends SeatBlock {
             return name;
         }
     }
+
+    /** Villagers don't sit here. */
+    @Override
+    public boolean villagersSit() {
+        return false;
+    }
 }

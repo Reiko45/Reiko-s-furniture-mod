@@ -650,6 +650,7 @@ public class Russian extends SlavicGrammar {
         noun("doormat", "Придверный коврик", M);
         noun("shop_sign", "Подвесная вывеска", F);
         single("house_number_plate", "Табличка с номером дома");
+        text("config.reikos_furniture.villagers_use_furniture", "Жители пользуются мебелью");
     }
 
     private void painting(String id, String title) {

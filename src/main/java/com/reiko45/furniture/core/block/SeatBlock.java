@@ -12,13 +12,25 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 /** Furniture you can sit on by right-clicking it with an empty hand. */
 public class SeatBlock extends FurnitureBlock {
     private final double seatHeight;
+    private final boolean villagersSit;
 
     /**
      * @param seatHeight height of the seat surface in pixels (0-16)
      */
     public SeatBlock(Properties properties, VoxelShape northShape, double seatHeight) {
+        this(properties, northShape, seatHeight, true);
+    }
+
+    /** @param villagersSit whether villagers sit on it (not on yoga mats, massage tables or kids' chairs) */
+    public SeatBlock(Properties properties, VoxelShape northShape, double seatHeight, boolean villagersSit) {
         super(properties, northShape);
         this.seatHeight = seatHeight;
+        this.villagersSit = villagersSit;
+    }
+
+    /** Whether villagers sit down on this seat when they have time (see VillagerSeating). */
+    public boolean villagersSit() {
+        return villagersSit;
     }
 
     /** Height of the seat surface in blocks. */

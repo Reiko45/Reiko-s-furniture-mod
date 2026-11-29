@@ -613,6 +613,7 @@ public class Chinese extends CjkGrammar {
         noun("doormat", "门垫", N);
         noun("shop_sign", "吊挂招牌", N);
         single("house_number_plate", "门牌");
+        text("config.reikos_furniture.villagers_use_furniture", "村民使用家具");
     }
 
     private void painting(String id, String title) {

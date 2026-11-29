@@ -34,10 +34,10 @@ public final class KidsFurniture {
             wood -> new ConnectingTableBlock(wood.properties(), TABLE_TOP, TABLE_LEG));
 
     public static final WoodSet<SeatBlock> KIDS_CHAIR = FurnitureRegistry.woodSet("kids_chair", ROOM,
-            wood -> new SeatBlock(wood.properties(), CHAIR_SHAPE, 6.5));
+            wood -> new SeatBlock(wood.properties(), CHAIR_SHAPE, 6.5, false));
 
     public static final WoodSet<SeatBlock> ROCKING_HORSE = FurnitureRegistry.woodSet("rocking_horse", ROOM,
-            wood -> new SeatBlock(wood.properties(), HORSE_SHAPE, 10.5));
+            wood -> new SeatBlock(wood.properties(), HORSE_SHAPE, 10.5, false));
 
     /** Bunk bed: sleep in the bottom bunk; right-click with dye to change both blankets. */
     public static final WoodSet<BunkBedBlock> BUNK_BED = FurnitureRegistry.woodSet("bunk_bed", ROOM, wood -> new BunkBedBlock(

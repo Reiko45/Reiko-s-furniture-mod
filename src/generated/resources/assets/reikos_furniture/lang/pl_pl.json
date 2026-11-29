@@ -3399,6 +3399,7 @@
   "config.reikos_furniture.preview_opacity": "Nieprzezroczystość podglądu",
   "config.reikos_furniture.safe_owner_only": "Sejfy otwiera tylko właściciel",
   "config.reikos_furniture.village_workshop_weight": "Częstość warsztatów w wioskach",
+  "config.reikos_furniture.villagers_use_furniture": "Osadnicy korzystają z mebli",
   "config.reikos_furniture.world": "Świat",
   "config.waila.plugin_reikos_furniture.furniture": "Reiko's Furniture",
   "container.reikos_furniture.easel": "Obraz",

@@ -58,6 +58,7 @@ public final class FurnitureConfig {
             java.util.Map.entry("appliance_speed", "Appliance Speed"),
             java.util.Map.entry("safe_owner_only", "Safes Only Open for Their Owner"),
             java.util.Map.entry("dolly_carries_full_storage", "Dolly Carries Full Storage"),
+            java.util.Map.entry("villagers_use_furniture", "Villagers Use Furniture"),
             java.util.Map.entry("world", "World"),
             java.util.Map.entry("village_workshop_weight", "Village Workshop Weight"),
             java.util.Map.entry("furnished_house_weight", "Furnished House Weight"),
@@ -99,6 +100,7 @@ public final class FurnitureConfig {
         public final ModConfigSpec.DoubleValue applianceSpeed;
         public final ModConfigSpec.BooleanValue safeOwnerOnly;
         public final ModConfigSpec.BooleanValue dollyCarriesFullStorage;
+        public final ModConfigSpec.BooleanValue villagersUseFurniture;
 
         Server(ModConfigSpec.Builder builder) {
             builder.translation(key("gameplay")).push("gameplay");
@@ -118,6 +120,10 @@ public final class FurnitureConfig {
                     .comment("The moving dolly can pick up storage furniture that still has items inside.")
                     .translation(key("dolly_carries_full_storage"))
                     .define("dolly_carries_full_storage", true);
+            villagersUseFurniture = builder
+                    .comment("Villagers sit on chairs, benches and sofas when they have time, gather at tables and watch TV.")
+                    .translation(key("villagers_use_furniture"))
+                    .define("villagers_use_furniture", true);
             builder.pop();
         }
     }
@@ -210,6 +216,10 @@ public final class FurnitureConfig {
 
     public static boolean safeOwnerOnly() {
         return SERVER_SPEC.isLoaded() ? SERVER.safeOwnerOnly.get() : SERVER.safeOwnerOnly.getDefault();
+    }
+
+    public static boolean villagersUseFurniture() {
+        return SERVER_SPEC.isLoaded() ? SERVER.villagersUseFurniture.get() : SERVER.villagersUseFurniture.getDefault();
     }
 
     public static boolean dollyCarriesFullStorage() {

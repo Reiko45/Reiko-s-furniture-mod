@@ -587,6 +587,7 @@ public class Portuguese extends RomanceGrammar {
         noun("doormat", "Capacho", M);
         noun("shop_sign", "Placa Suspensa", F);
         single("house_number_plate", "Placa de Número da Casa");
+        text("config.reikos_furniture.villagers_use_furniture", "Aldeões Usam os Móveis");
     }
 
     private void painting(String id, String title) {

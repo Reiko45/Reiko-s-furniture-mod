@@ -146,6 +146,7 @@ public class ReikosFurniture {
         modBus.addListener(ModdedWoods::onAddBlockEntityBlocks);
         modBus.addListener(ModdedWoodPack::onAddPackFinders);
         NeoForge.EVENT_BUS.addListener(PetFurniture::onEntityJoin);
+        NeoForge.EVENT_BUS.addListener(com.reiko45.furniture.villager.VillagerSeating::onEntityTick);
         NeoForge.EVENT_BUS.addListener(FurnitureMaker::addTrades);
         NeoForge.EVENT_BUS.addListener(VillageWorkshops::onServerAboutToStart);
         NeoForge.EVENT_BUS.addListener(Repaint::onRightClickBlock);

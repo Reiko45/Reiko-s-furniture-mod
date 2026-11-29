@@ -598,6 +598,7 @@ public class German extends Grammar {
         noun("doormat", "Fußmatte", F);
         noun("shop_sign", "Ladenschild", N);
         single("house_number_plate", "Hausnummernschild");
+        text("config.reikos_furniture.villagers_use_furniture", "Dorfbewohner benutzen Möbel");
     }
 
     private void painting(String id, String title) {

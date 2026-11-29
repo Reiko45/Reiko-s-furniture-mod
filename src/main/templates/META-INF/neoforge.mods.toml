@@ -12,6 +12,10 @@ authors="${mod_authors}"
 logoFile="logo.png"
 description='''${mod_description}'''
 
+# Seated villagers bend their legs (client only).
+[[mixins]]
+config="${mod_id}.mixins.json"
+
 [[dependencies.${mod_id}]]
     modId="neoforge"
     type="required"

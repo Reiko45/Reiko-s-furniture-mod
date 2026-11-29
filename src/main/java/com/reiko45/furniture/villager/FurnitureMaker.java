@@ -52,6 +52,9 @@ public final class FurnitureMaker {
     public static final DeferredHolder<PoiType, PoiType> WORKBENCH_POI = POI_TYPES.register("furniture_workbench",
             () -> new PoiType(ImmutableSet.copyOf(Workbench.BLOCK.get().getStateDefinition().getPossibleStates()), 1, 1));
 
+    /** Seats villagers sit on (only used to find them; nobody claims them). See {@link VillagerSeating}. */
+    public static final DeferredHolder<PoiType, PoiType> SEAT_POI = POI_TYPES.register("furniture_seat",
+            () -> new PoiType(VillagerSeating.seatStates(), 1, 1));
     public static final DeferredHolder<VillagerProfession, VillagerProfession> FURNITURE_MAKER = PROFESSIONS.register("furniture_maker",
             () -> new VillagerProfession("furniture_maker", poi -> poi.is(WORKBENCH_POI.getKey()), poi -> poi.is(WORKBENCH_POI.getKey()),
                     ImmutableSet.of(), ImmutableSet.of(), ModSounds.WORKBENCH_SAW.get()));

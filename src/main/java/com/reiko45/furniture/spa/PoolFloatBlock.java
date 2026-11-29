@@ -71,4 +71,10 @@ public class PoolFloatBlock extends SeatBlock {
             return water.getType() == HitResult.Type.MISS ? hit : water.withPosition(water.getBlockPos().above());
         }
     }
+
+    /** Villagers don't sit here. */
+    @Override
+    public boolean villagersSit() {
+        return false;
+    }
 }

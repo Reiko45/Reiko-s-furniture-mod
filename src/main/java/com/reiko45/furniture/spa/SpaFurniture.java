@@ -35,7 +35,7 @@ public final class SpaFurniture {
 
     public static final ColorSet<SeatBlock> MASSAGE_TABLE = FurnitureRegistry.colorSet("massage_table", ROOM,
             color -> new SeatBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).mapColor(color.getMapColor()).strength(0.8F)
-                    .noOcclusion(), boxes(box(1, 0, 0, 15, 11, 16)), 11));
+                    .noOcclusion(), boxes(box(1, 0, 0, 15, 11, 16)), 11, false));
 
     public static final DeferredBlock<PoolLadderBlock> POOL_LADDER = FurnitureRegistry.register("pool_ladder", ROOM,
             () -> new PoolLadderBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.5F)

@@ -3399,6 +3399,7 @@
   "config.reikos_furniture.preview_opacity": "Непрозрачность предпросмотра",
   "config.reikos_furniture.safe_owner_only": "Сейфы открывает только владелец",
   "config.reikos_furniture.village_workshop_weight": "Вес деревенской мастерской",
+  "config.reikos_furniture.villagers_use_furniture": "Жители пользуются мебелью",
   "config.reikos_furniture.world": "Мир",
   "config.waila.plugin_reikos_furniture.furniture": "Reiko's Furniture",
   "container.reikos_furniture.easel": "Картина",

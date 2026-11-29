@@ -3399,6 +3399,7 @@
   "config.reikos_furniture.preview_opacity": "Opacité de l'aperçu",
   "config.reikos_furniture.safe_owner_only": "Les coffres-forts ne s'ouvrent que pour leur propriétaire",
   "config.reikos_furniture.village_workshop_weight": "Fréquence des ateliers dans les villages",
+  "config.reikos_furniture.villagers_use_furniture": "Les villageois utilisent les meubles",
   "config.reikos_furniture.world": "Monde",
   "config.waila.plugin_reikos_furniture.furniture": "Reiko's Furniture",
   "container.reikos_furniture.easel": "Peinture",

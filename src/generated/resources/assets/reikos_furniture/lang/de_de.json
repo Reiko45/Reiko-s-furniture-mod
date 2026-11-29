@@ -3399,6 +3399,7 @@
   "config.reikos_furniture.preview_opacity": "Deckkraft der Vorschau",
   "config.reikos_furniture.safe_owner_only": "Tresore öffnen sich nur für ihren Besitzer",
   "config.reikos_furniture.village_workshop_weight": "Häufigkeit von Werkstätten in Dörfern",
+  "config.reikos_furniture.villagers_use_furniture": "Dorfbewohner benutzen Möbel",
   "config.reikos_furniture.world": "Welt",
   "config.waila.plugin_reikos_furniture.furniture": "Reiko's Furniture",
   "container.reikos_furniture.easel": "Gemälde",

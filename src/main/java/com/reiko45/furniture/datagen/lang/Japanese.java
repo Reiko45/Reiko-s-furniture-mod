@@ -614,6 +614,7 @@ public class Japanese extends CjkGrammar {
         noun("doormat", "玄関マット", N);
         noun("shop_sign", "吊り看板", N);
         single("house_number_plate", "番地プレート");
+        text("config.reikos_furniture.villagers_use_furniture", "村人が家具を使う");
     }
 
     private void painting(String id, String title) {

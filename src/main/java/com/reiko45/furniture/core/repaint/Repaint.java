@@ -1,6 +1,5 @@
 package com.reiko45.furniture.core.repaint;
 
-import com.reiko45.furniture.core.text.NeonSignBlock;
 import com.reiko45.furniture.core.ColorSet;
 import com.reiko45.furniture.core.FurnitureRegistry;
 import com.reiko45.furniture.core.FurnitureWood;
@@ -9,6 +8,7 @@ import com.reiko45.furniture.core.WoodSet;
 import com.reiko45.furniture.core.advancement.FurnitureActionTrigger;
 import com.reiko45.furniture.core.block.FurnitureBedBlock;
 import com.reiko45.furniture.core.stain.Stains;
+import com.reiko45.furniture.core.text.NeonSignBlock;
 import com.reiko45.furniture.kids.BunkBedBlock;
 import com.reiko45.furniture.kids.BunkTopBlock;
 import java.util.ArrayList;

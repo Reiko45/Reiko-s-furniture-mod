@@ -626,6 +626,7 @@ public class Italian extends RomanceGrammar {
         noun("doormat", "Zerbino", M);
         noun("shop_sign", "Insegna appesa", F);
         single("house_number_plate", "Targa del numero civico");
+        text("config.reikos_furniture.villagers_use_furniture", "Gli abitanti usano i mobili");
     }
 
     private void painting(String id, String title) {

@@ -41,7 +41,7 @@ public final class GymFurniture {
                     .strength(1.5F).noOcclusion()));
     public static final ColorSet<SeatBlock> YOGA_MAT = FurnitureRegistry.colorSet("yoga_mat", ROOM,
             color -> new SeatBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).mapColor(color.getMapColor())
-                    .strength(0.2F).noOcclusion(), boxes(box(1, 0, 0, 15, 1, 16)), 1));
+                    .strength(0.2F).noOcclusion(), boxes(box(1, 0, 0, 15, 1, 16)), 1, false));
     public static final DeferredBlock<FurnitureBlock> DUMBBELL_RACK = FurnitureRegistry.register("dumbbell_rack", ROOM,
             () -> new FurnitureBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).strength(2.0F).sound(SoundType.METAL)
                     .noOcclusion(), boxes(box(1, 0, 4, 15, 10, 12))));

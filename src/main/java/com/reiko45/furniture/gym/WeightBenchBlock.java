@@ -8,4 +8,10 @@ public class WeightBenchBlock extends SeatBlock {
     public WeightBenchBlock(Properties properties) {
         super(properties, ShapeUtil.boxes(ShapeUtil.box(4, 0, 0, 12, 7, 16), ShapeUtil.box(0, 7, 12, 16, 15, 16)), 7);
     }
+
+    /** Villagers don't sit here. */
+    @Override
+    public boolean villagersSit() {
+        return false;
+    }
 }

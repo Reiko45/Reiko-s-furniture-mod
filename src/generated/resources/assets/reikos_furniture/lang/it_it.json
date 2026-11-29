@@ -3399,6 +3399,7 @@
   "config.reikos_furniture.preview_opacity": "Opacità dell'anteprima",
   "config.reikos_furniture.safe_owner_only": "Casseforti apribili solo dal proprietario",
   "config.reikos_furniture.village_workshop_weight": "Peso delle botteghe nei villaggi",
+  "config.reikos_furniture.villagers_use_furniture": "Gli abitanti usano i mobili",
   "config.reikos_furniture.world": "Mondo",
   "config.waila.plugin_reikos_furniture.furniture": "Reiko's Furniture",
   "container.reikos_furniture.easel": "Pittura",
