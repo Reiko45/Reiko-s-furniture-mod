@@ -613,6 +613,39 @@ public class Russian extends SlavicGrammar {
         painting("shapes", "Фигуры");
         painting("still_life", "Натюрморт");
         painting("sunset", "Закат");
+        single("control_panel", "Панель управления");
+        single("lamp_timer", "Таймер освещения");
+        single("motion_sensor", "Датчик движения");
+        text("item.reikos_furniture.control_panel.tooltip",
+                "Крадучись нажмите ПКМ по лампам, телевизорам, проекторам, шторам, жалюзи и выключателям, чтобы подключить их (подключено: %s)");
+        text("item.reikos_furniture.lamp_timer.tooltip",
+                "Крадучись нажмите ПКМ по лампам, шторам и жалюзи, чтобы подключить их (подключено: %s)");
+        text("item.reikos_furniture.motion_sensor.tooltip", "Крадучись нажмите ПКМ по лампам, чтобы подключить их (подключено: %s)");
+        text("message.reikos_furniture.device_linked", "Подключено (%s из %s)");
+        text("message.reikos_furniture.device_unlinked", "Отключено (%s из %s)");
+        text("message.reikos_furniture.device_full", "Уже управляет устройствами: %s из %s");
+        text("message.reikos_furniture.devices_too_far", "Устройств пропущено: %s (дальше %s блоков)");
+        text("message.reikos_furniture.panel_empty", "К этой панели пока ничего не подключено");
+        text("message.reikos_furniture.sensor_range", "Радиус датчика движения: %s бл.");
+        text("smarthome.reikos_furniture.lights", "Свет (%s)");
+        text("smarthome.reikos_furniture.screens", "Телевизор и проектор (%s)");
+        text("smarthome.reikos_furniture.coverings", "Шторы и жалюзи (%s)");
+        text("smarthome.reikos_furniture.on", "Вкл.");
+        text("smarthome.reikos_furniture.off", "Выкл.");
+        text("smarthome.reikos_furniture.open", "Открыть");
+        text("smarthome.reikos_furniture.close", "Закрыть");
+        text("smarthome.reikos_furniture.scenes", "Сценарии");
+        text("smarthome.reikos_furniture.movie_night", "Вечер кино");
+        text("smarthome.reikos_furniture.good_morning", "Доброе утро");
+        text("smarthome.reikos_furniture.good_night", "Спокойной ночи");
+        text("smarthome.reikos_furniture.all_off", "Всё выкл.");
+        text("smarthome.reikos_furniture.on_at", "Свет включается в %s");
+        text("smarthome.reikos_furniture.off_at", "Свет выключается в %s");
+        text("smarthome.reikos_furniture.timer_hint",
+                "Подключённые шторы и жалюзи закрываются, когда включается свет, и открываются, когда он выключается.");
+        text("tooltip.reikos_furniture.devices", "Подключено устройств: %s");
+        text("tooltip.reikos_furniture.timer", "Включено с %s до %s");
+        text("tooltip.reikos_furniture.sensor_range", "Радиус: %s бл.");
     }
 
     private void painting(String id, String title) {

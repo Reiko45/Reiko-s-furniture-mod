@@ -579,6 +579,36 @@ public class Chinese extends CjkGrammar {
         painting("shapes", "几何图形");
         painting("still_life", "静物");
         painting("sunset", "日落");
+        single("control_panel", "控制面板");
+        single("lamp_timer", "灯具定时器");
+        single("motion_sensor", "人体感应器");
+        text("item.reikos_furniture.control_panel.tooltip", "潜行并右键点击灯具、电视、投影仪、窗帘、百叶帘和电灯开关进行连接（已连接%s个）");
+        text("item.reikos_furniture.lamp_timer.tooltip", "潜行并右键点击灯具、窗帘和百叶帘进行连接（已连接%s个）");
+        text("item.reikos_furniture.motion_sensor.tooltip", "潜行并右键点击灯具进行连接（已连接%s盏）");
+        text("message.reikos_furniture.device_linked", "已连接（%s/%s）");
+        text("message.reikos_furniture.device_unlinked", "已断开（%s/%s）");
+        text("message.reikos_furniture.device_full", "已控制%s/%s个设备");
+        text("message.reikos_furniture.devices_too_far", "有%s个已连接的设备超过%s格远，已被移除");
+        text("message.reikos_furniture.panel_empty", "这个面板还没有连接任何设备");
+        text("message.reikos_furniture.sensor_range", "人体感应器范围：%s格");
+        text("smarthome.reikos_furniture.lights", "灯光（%s）");
+        text("smarthome.reikos_furniture.screens", "电视和投影仪（%s）");
+        text("smarthome.reikos_furniture.coverings", "窗帘和百叶帘（%s）");
+        text("smarthome.reikos_furniture.on", "开");
+        text("smarthome.reikos_furniture.off", "关");
+        text("smarthome.reikos_furniture.open", "打开");
+        text("smarthome.reikos_furniture.close", "关闭");
+        text("smarthome.reikos_furniture.scenes", "场景");
+        text("smarthome.reikos_furniture.movie_night", "电影之夜");
+        text("smarthome.reikos_furniture.good_morning", "早安");
+        text("smarthome.reikos_furniture.good_night", "晚安");
+        text("smarthome.reikos_furniture.all_off", "全部关闭");
+        text("smarthome.reikos_furniture.on_at", "开灯时间：%s");
+        text("smarthome.reikos_furniture.off_at", "关灯时间：%s");
+        text("smarthome.reikos_furniture.timer_hint", "已连接的窗帘和百叶帘会在开灯时关闭，在关灯时打开。");
+        text("tooltip.reikos_furniture.devices", "已连接设备：%s");
+        text("tooltip.reikos_furniture.timer", "%s至%s开启");
+        text("tooltip.reikos_furniture.sensor_range", "范围：%s格");
     }
 
     private void painting(String id, String title) {

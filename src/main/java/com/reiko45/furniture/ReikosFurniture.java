@@ -113,6 +113,7 @@ public class ReikosFurniture {
         com.reiko45.furniture.core.blueprint.Blueprints.init();
         Catalog.init();
         Lighting.init();
+        com.reiko45.furniture.core.smarthome.SmartHome.init();
         Mail.init();
 
         ModBlocks.BLOCKS.register(modBus);

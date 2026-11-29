@@ -560,6 +560,40 @@ public class German extends Grammar {
         text(sub + "tv_static", "Fernseher rauscht");
         text(sub + "washer_running", "Waschmaschine läuft");
         text(sub + "workbench_saw", "Säge sägt");
+        single("control_panel", "Steuerpanel");
+        single("lamp_timer", "Lampen-Zeitschaltuhr");
+        single("motion_sensor", "Bewegungsmelder");
+        text("item.reikos_furniture.control_panel.tooltip",
+                "Beim Schleichen verbindet ein Rechtsklick Lampen, Fernseher, Projektoren, Vorhänge, Jalousien und Lichtschalter (%s verbunden)");
+        text("item.reikos_furniture.lamp_timer.tooltip",
+                "Beim Schleichen verbindet ein Rechtsklick Lampen, Vorhänge und Jalousien (%s verbunden)");
+        text("item.reikos_furniture.motion_sensor.tooltip", "Beim Schleichen verbindet ein Rechtsklick Lampen (%s verbunden)");
+        text("message.reikos_furniture.device_linked", "Verbunden (%s von %s)");
+        text("message.reikos_furniture.device_unlinked", "Getrennt (%s von %s)");
+        text("message.reikos_furniture.device_full", "Steuert bereits %s von %s Geräten");
+        text("message.reikos_furniture.devices_too_far",
+                "%s der verbundenen Geräte sind mehr als %s Blöcke entfernt und wurden weggelassen");
+        text("message.reikos_furniture.panel_empty", "Mit diesem Panel ist noch nichts verbunden");
+        text("message.reikos_furniture.sensor_range", "Reichweite des Bewegungsmelders: %s Blöcke");
+        text("smarthome.reikos_furniture.lights", "Licht (%s)");
+        text("smarthome.reikos_furniture.screens", "Fernseher & Projektor (%s)");
+        text("smarthome.reikos_furniture.coverings", "Vorhänge & Jalousien (%s)");
+        text("smarthome.reikos_furniture.on", "An");
+        text("smarthome.reikos_furniture.off", "Aus");
+        text("smarthome.reikos_furniture.open", "Öffnen");
+        text("smarthome.reikos_furniture.close", "Schließen");
+        text("smarthome.reikos_furniture.scenes", "Szenen");
+        text("smarthome.reikos_furniture.movie_night", "Filmabend");
+        text("smarthome.reikos_furniture.good_morning", "Guten Morgen");
+        text("smarthome.reikos_furniture.good_night", "Gute Nacht");
+        text("smarthome.reikos_furniture.all_off", "Alles aus");
+        text("smarthome.reikos_furniture.on_at", "Licht an um %s");
+        text("smarthome.reikos_furniture.off_at", "Licht aus um %s");
+        text("smarthome.reikos_furniture.timer_hint",
+                "Verbundene Vorhänge und Jalousien schließen sich, wenn das Licht angeht, und öffnen sich, wenn es ausgeht.");
+        text("tooltip.reikos_furniture.devices", "Verbundene Geräte: %s");
+        text("tooltip.reikos_furniture.timer", "An von %s bis %s");
+        text("tooltip.reikos_furniture.sensor_range", "Reichweite: %s Blöcke");
     }
 
     private void painting(String id, String title) {

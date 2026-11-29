@@ -61,9 +61,16 @@ public class WindowCoveringBlock extends FurnitureBlock {
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player,
                                                BlockHitResult hit) {
         if (!level.isClientSide) {
-            level.setBlock(pos, state.cycle(OPEN), Block.UPDATE_ALL);
-            level.playSound(null, pos, sound, SoundSource.BLOCKS, 0.7F, state.getValue(OPEN) ? 0.9F : 1.1F);
+            setOpen(level, pos, state, !state.getValue(OPEN));
         }
         return InteractionResult.sidedSuccess(level.isClientSide);
+    }
+
+    /** Opens or closes the blinds or shutters (also from a control panel or a timer). */
+    public void setOpen(Level level, BlockPos pos, BlockState state, boolean open) {
+        if (state.getValue(OPEN) != open) {
+            level.setBlock(pos, state.setValue(OPEN, open), Block.UPDATE_ALL);
+            level.playSound(null, pos, sound, SoundSource.BLOCKS, 0.7F, open ? 1.1F : 0.9F);
+        }
     }
 }

@@ -549,6 +549,39 @@ public class French extends RomanceGrammar {
         text(sub + "tv_static", "Télévision grésille");
         text(sub + "washer_running", "Lave-linge tourne");
         text(sub + "workbench_saw", "Scie coupe");
+        single("control_panel", "Panneau de commande");
+        single("lamp_timer", "Minuterie d'éclairage");
+        single("motion_sensor", "Détecteur de mouvement");
+        text("item.reikos_furniture.control_panel.tooltip",
+                "Accroupi, clic droit sur des lampes, télés, projecteurs, rideaux, stores et interrupteurs pour les relier (%s reliés)");
+        text("item.reikos_furniture.lamp_timer.tooltip",
+                "Accroupi, clic droit sur des lampes, rideaux et stores pour les relier (%s reliés)");
+        text("item.reikos_furniture.motion_sensor.tooltip", "Accroupi, clic droit sur des lampes pour les relier (%s reliées)");
+        text("message.reikos_furniture.device_linked", "Relié (%s sur %s)");
+        text("message.reikos_furniture.device_unlinked", "Détaché (%s sur %s)");
+        text("message.reikos_furniture.device_full", "Commande déjà %s appareils sur %s");
+        text("message.reikos_furniture.devices_too_far", "%s des appareils reliés sont à plus de %s blocs et ont été retirés");
+        text("message.reikos_furniture.panel_empty", "Rien n'est encore relié à ce panneau");
+        text("message.reikos_furniture.sensor_range", "Portée du détecteur : %s blocs");
+        text("smarthome.reikos_furniture.lights", "Lumières (%s)");
+        text("smarthome.reikos_furniture.screens", "Télé et projecteur (%s)");
+        text("smarthome.reikos_furniture.coverings", "Rideaux et stores (%s)");
+        text("smarthome.reikos_furniture.on", "Allumer");
+        text("smarthome.reikos_furniture.off", "Éteindre");
+        text("smarthome.reikos_furniture.open", "Ouvrir");
+        text("smarthome.reikos_furniture.close", "Fermer");
+        text("smarthome.reikos_furniture.scenes", "Ambiances");
+        text("smarthome.reikos_furniture.movie_night", "Soirée cinéma");
+        text("smarthome.reikos_furniture.good_morning", "Bonjour");
+        text("smarthome.reikos_furniture.good_night", "Bonne nuit");
+        text("smarthome.reikos_furniture.all_off", "Tout éteindre");
+        text("smarthome.reikos_furniture.on_at", "Lumières allumées à %s");
+        text("smarthome.reikos_furniture.off_at", "Lumières éteintes à %s");
+        text("smarthome.reikos_furniture.timer_hint",
+                "Les rideaux et stores reliés se ferment quand les lumières s'allument et s'ouvrent quand elles s'éteignent.");
+        text("tooltip.reikos_furniture.devices", "Appareils reliés : %s");
+        text("tooltip.reikos_furniture.timer", "Allumé de %s à %s");
+        text("tooltip.reikos_furniture.sensor_range", "Portée : %s blocs");
     }
 
     private void painting(String id, String title) {

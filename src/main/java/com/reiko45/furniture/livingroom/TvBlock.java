@@ -41,6 +41,11 @@ public class TvBlock extends SwitchableFurnitureBlock {
     }
 
     @Override
+    protected BlockState switchedState(BlockState state, boolean on) {
+        return state.setValue(LIT, on).setValue(CHANNEL, 1);
+    }
+
+    @Override
     protected BlockState nextState(BlockState state) {
         if (!state.getValue(LIT)) {
             return state.setValue(LIT, true).setValue(CHANNEL, 1);

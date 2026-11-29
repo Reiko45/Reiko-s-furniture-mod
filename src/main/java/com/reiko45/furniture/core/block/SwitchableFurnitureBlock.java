@@ -68,6 +68,24 @@ public class SwitchableFurnitureBlock extends FurnitureBlock {
         return state.cycle(LIT);
     }
 
+    /**
+     * The state when switched on or off from elsewhere (a control panel, a timer, a motion sensor), not
+     * by a right-click: the TV and projector start at channel or film 1.
+     */
+    protected BlockState switchedState(BlockState state, boolean on) {
+        return state.setValue(LIT, on);
+    }
+
+    /** Switches the piece on or off from elsewhere; does nothing if it already is. */
+    public void switchTo(Level level, BlockPos pos, BlockState state, boolean on) {
+        if (state.getValue(LIT) == on) {
+            return;
+        }
+        BlockState switched = switchedState(state, on);
+        setSwitched(level, pos, state, switched);
+        playSwitchSound(level, pos, state, switched);
+    }
+
     /** Applies a new state. Two-block-tall pieces override this to update the other half too. */
     protected void setSwitched(Level level, BlockPos pos, BlockState oldState, BlockState newState) {
         level.setBlock(pos, newState, Block.UPDATE_ALL);

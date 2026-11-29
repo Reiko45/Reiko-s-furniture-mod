@@ -8,8 +8,8 @@ import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
-import com.reiko45.furniture.core.lighting.LightSwitchBlock;
 import com.reiko45.furniture.core.registry.ModDataComponents;
+import com.reiko45.furniture.core.smarthome.LinkedDevicesBlock;
 import com.reiko45.furniture.holiday.PresentBlock;
 import com.reiko45.furniture.studio.CanvasBlock;
 import net.minecraft.core.component.DataComponents;
@@ -35,8 +35,8 @@ public class FurnitureBlockLoot extends BlockLootSubProvider {
         for (Block block : getKnownBlocks()) {
             if (block.asItem() == Items.AIR) {
                 add(block, noDrop()); // parts without an item, like the top of a bunk bed
-            } else if (block instanceof LightSwitchBlock) {
-                // The switch keeps the lamps it controls.
+            } else if (block instanceof LinkedDevicesBlock) {
+                // Switches, control panels, timers and sensors keep the devices they control.
                 add(block, LootTable.lootTable().withPool(applyExplosionCondition(block, LootPool.lootPool()
                         .setRolls(ConstantValue.exactly(1.0F))
                         .add(LootItem.lootTableItem(block).apply(CopyComponentsFunction.copyComponents(

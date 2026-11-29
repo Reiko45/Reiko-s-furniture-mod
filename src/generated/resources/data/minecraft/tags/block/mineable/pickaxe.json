@@ -345,6 +345,9 @@
     "reikos_furniture:silver_trophy",
     "reikos_furniture:bronze_trophy",
     "reikos_furniture:basketball_hoop",
-    "reikos_furniture:light_switch"
+    "reikos_furniture:light_switch",
+    "reikos_furniture:control_panel",
+    "reikos_furniture:lamp_timer",
+    "reikos_furniture:motion_sensor"
   ]
 }

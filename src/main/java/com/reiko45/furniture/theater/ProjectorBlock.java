@@ -59,6 +59,11 @@ public class ProjectorBlock extends SwitchableFurnitureBlock {
     }
 
     @Override
+    protected BlockState switchedState(BlockState state, boolean on) {
+        return state.setValue(LIT, on).setValue(FILM, 1);
+    }
+
+    @Override
     protected BlockState nextState(BlockState state) {
         if (!state.getValue(LIT)) {
             return state.setValue(LIT, true).setValue(FILM, 1);

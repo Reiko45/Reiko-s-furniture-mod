@@ -1,8 +1,8 @@
 package com.reiko45.furniture.compat.jade;
 
+import com.reiko45.furniture.core.smarthome.LinkedDevicesBlockEntity;
 import com.reiko45.furniture.ReikosFurniture;
 import com.reiko45.furniture.compat.BlockInfo;
-import com.reiko45.furniture.core.lighting.LightSwitchBlockEntity;
 import com.reiko45.furniture.core.mail.MailboxBlockEntity;
 import com.reiko45.furniture.kitchen.appliance.ApplianceBlockEntity;
 import com.reiko45.furniture.laundry.LaundryMachineBlockEntity;
@@ -28,7 +28,7 @@ public class FurnitureJadePlugin implements IWailaPlugin {
     @Override
     public void register(IWailaCommonRegistration registration) {
         for (Class<?> type : new Class<?>[] {ApplianceBlockEntity.class, LaundryMachineBlockEntity.class, SafeBlockEntity.class,
-                MailboxBlockEntity.class, LightSwitchBlockEntity.class}) {
+                MailboxBlockEntity.class, LinkedDevicesBlockEntity.class}) {
             registration.registerBlockDataProvider(Data.INSTANCE, type);
         }
     }

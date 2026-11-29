@@ -613,6 +613,40 @@ public class Polish extends SlavicGrammar {
         painting("shapes", "Kształty");
         painting("still_life", "Martwa natura");
         painting("sunset", "Zachód słońca");
+        single("control_panel", "Panel sterowania");
+        single("lamp_timer", "Wyłącznik czasowy lamp");
+        single("motion_sensor", "Czujnik ruchu");
+        text("item.reikos_furniture.control_panel.tooltip",
+                "Skradając się, kliknij prawym przyciskiem lampy, telewizory, projektory, zasłony, żaluzje i włączniki, aby je połączyć (połączone: %s)");
+        text("item.reikos_furniture.lamp_timer.tooltip",
+                "Skradając się, kliknij prawym przyciskiem lampy, zasłony i żaluzje, aby je połączyć (połączone: %s)");
+        text("item.reikos_furniture.motion_sensor.tooltip",
+                "Skradając się, kliknij lampy prawym przyciskiem, aby je połączyć (połączone: %s)");
+        text("message.reikos_furniture.device_linked", "Połączono (%s z %s)");
+        text("message.reikos_furniture.device_unlinked", "Odłączono (%s z %s)");
+        text("message.reikos_furniture.device_full", "Steruje już urządzeniami: %s z %s");
+        text("message.reikos_furniture.devices_too_far", "Pominięto połączone urządzenia: %s (dalej niż %s bloków)");
+        text("message.reikos_furniture.panel_empty", "Z tym panelem nic jeszcze nie połączono");
+        text("message.reikos_furniture.sensor_range", "Zasięg czujnika ruchu: %s bloków");
+        text("smarthome.reikos_furniture.lights", "Światła (%s)");
+        text("smarthome.reikos_furniture.screens", "Telewizor i projektor (%s)");
+        text("smarthome.reikos_furniture.coverings", "Zasłony i żaluzje (%s)");
+        text("smarthome.reikos_furniture.on", "Włącz");
+        text("smarthome.reikos_furniture.off", "Wyłącz");
+        text("smarthome.reikos_furniture.open", "Otwórz");
+        text("smarthome.reikos_furniture.close", "Zamknij");
+        text("smarthome.reikos_furniture.scenes", "Sceny");
+        text("smarthome.reikos_furniture.movie_night", "Wieczór filmowy");
+        text("smarthome.reikos_furniture.good_morning", "Dzień dobry");
+        text("smarthome.reikos_furniture.good_night", "Dobranoc");
+        text("smarthome.reikos_furniture.all_off", "Wszystko wył.");
+        text("smarthome.reikos_furniture.on_at", "Światła włączają się o %s");
+        text("smarthome.reikos_furniture.off_at", "Światła wyłączają się o %s");
+        text("smarthome.reikos_furniture.timer_hint",
+                "Połączone zasłony i żaluzje zamykają się, gdy światła się włączają, i otwierają, gdy się wyłączają.");
+        text("tooltip.reikos_furniture.devices", "Połączone urządzenia: %s");
+        text("tooltip.reikos_furniture.timer", "Włączone od %s do %s");
+        text("tooltip.reikos_furniture.sensor_range", "Zasięg: %s bloków");
     }
 
     private void painting(String id, String title) {

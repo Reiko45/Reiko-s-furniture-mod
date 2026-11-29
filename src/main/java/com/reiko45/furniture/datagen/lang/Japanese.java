@@ -580,6 +580,36 @@ public class Japanese extends CjkGrammar {
         painting("shapes", "かたち");
         painting("still_life", "静物画");
         painting("sunset", "夕焼け");
+        single("control_panel", "コントロールパネル");
+        single("lamp_timer", "照明タイマー");
+        single("motion_sensor", "人感センサー");
+        text("item.reikos_furniture.control_panel.tooltip", "スニークしながらランプ、テレビ、プロジェクター、カーテン、ブラインド、照明スイッチを右クリックで接続（接続数：%s）");
+        text("item.reikos_furniture.lamp_timer.tooltip", "スニークしながらランプ、カーテン、ブラインドを右クリックで接続（接続数：%s）");
+        text("item.reikos_furniture.motion_sensor.tooltip", "スニークしながらランプを右クリックで接続（接続数：%s）");
+        text("message.reikos_furniture.device_linked", "接続しました（%s/%s）");
+        text("message.reikos_furniture.device_unlinked", "接続を解除しました（%s/%s）");
+        text("message.reikos_furniture.device_full", "すでに%s/%s台の機器を制御しています");
+        text("message.reikos_furniture.devices_too_far", "接続した機器のうち%s台は%sブロックより遠いため外されました");
+        text("message.reikos_furniture.panel_empty", "このパネルにはまだ何も接続されていません");
+        text("message.reikos_furniture.sensor_range", "人感センサーの範囲：%sブロック");
+        text("smarthome.reikos_furniture.lights", "照明（%s）");
+        text("smarthome.reikos_furniture.screens", "テレビとプロジェクター（%s）");
+        text("smarthome.reikos_furniture.coverings", "カーテンとブラインド（%s）");
+        text("smarthome.reikos_furniture.on", "オン");
+        text("smarthome.reikos_furniture.off", "オフ");
+        text("smarthome.reikos_furniture.open", "開く");
+        text("smarthome.reikos_furniture.close", "閉じる");
+        text("smarthome.reikos_furniture.scenes", "シーン");
+        text("smarthome.reikos_furniture.movie_night", "映画の夜");
+        text("smarthome.reikos_furniture.good_morning", "おはよう");
+        text("smarthome.reikos_furniture.good_night", "おやすみ");
+        text("smarthome.reikos_furniture.all_off", "すべてオフ");
+        text("smarthome.reikos_furniture.on_at", "点灯時刻：%s");
+        text("smarthome.reikos_furniture.off_at", "消灯時刻：%s");
+        text("smarthome.reikos_furniture.timer_hint", "接続したカーテンとブラインドは、点灯時に閉まり、消灯時に開きます。");
+        text("tooltip.reikos_furniture.devices", "接続した機器：%s");
+        text("tooltip.reikos_furniture.timer", "%sから%sまでオン");
+        text("tooltip.reikos_furniture.sensor_range", "範囲：%sブロック");
     }
 
     private void painting(String id, String title) {

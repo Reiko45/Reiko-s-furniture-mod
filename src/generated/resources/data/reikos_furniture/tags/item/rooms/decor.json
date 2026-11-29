@@ -112,6 +112,9 @@
     "reikos_furniture:bamboo_picture_frame",
     "reikos_furniture:crimson_picture_frame",
     "reikos_furniture:warped_picture_frame",
-    "reikos_furniture:light_switch"
+    "reikos_furniture:light_switch",
+    "reikos_furniture:control_panel",
+    "reikos_furniture:lamp_timer",
+    "reikos_furniture:motion_sensor"
   ]
 }

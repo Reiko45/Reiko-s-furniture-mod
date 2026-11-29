@@ -1,8 +1,8 @@
 package com.reiko45.furniture.compat.wthit;
 
+import com.reiko45.furniture.core.smarthome.LinkedDevicesBlockEntity;
 import com.reiko45.furniture.ReikosFurniture;
 import com.reiko45.furniture.compat.BlockInfo;
-import com.reiko45.furniture.core.lighting.LightSwitchBlockEntity;
 import com.reiko45.furniture.core.mail.MailboxBlockEntity;
 import com.reiko45.furniture.kitchen.appliance.ApplianceBlockEntity;
 import com.reiko45.furniture.laundry.LaundryMachineBlockEntity;
@@ -29,7 +29,7 @@ public class FurnitureWthitPlugin implements IWailaPlugin {
     public void register(IRegistrar registrar) {
         registrar.addFeatureConfig(ReikosFurniture.id("furniture"), true);
         for (Class<?> type : new Class<?>[] {ApplianceBlockEntity.class, LaundryMachineBlockEntity.class, SafeBlockEntity.class,
-                MailboxBlockEntity.class, LightSwitchBlockEntity.class}) {
+                MailboxBlockEntity.class, LinkedDevicesBlockEntity.class}) {
             registrar.addBlockData(Data.INSTANCE, type);
         }
         registrar.addComponent(Lines.INSTANCE, TooltipPosition.BODY, Block.class);

@@ -75,9 +75,14 @@ public final class Lighting {
         return !anyOn;
     }
 
-    private static void setLit(Level level, BlockPos pos, boolean lit) {
+    /** Switches one lamp on or off (both halves of a tall lamp). Does nothing if it isn't a lamp. */
+    public static void setLit(Level level, BlockPos pos, boolean lit) {
         BlockState state = level.getBlockState(pos);
         if (!isLamp(state) || state.getValue(SwitchableFurnitureBlock.LIT) == lit) {
+            return;
+        }
+        if (state.getBlock() instanceof SwitchableFurnitureBlock switchable) {
+            switchable.switchTo(level, pos, state, lit);
             return;
         }
         level.setBlock(pos, state.setValue(SwitchableFurnitureBlock.LIT, lit), Block.UPDATE_ALL);

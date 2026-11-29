@@ -1,5 +1,8 @@
 package com.reiko45.furniture.compat;
 
+import com.reiko45.furniture.core.smarthome.MotionSensorBlock;
+import com.reiko45.furniture.core.smarthome.LinkedDevicesBlockEntity;
+import com.reiko45.furniture.core.smarthome.LampTimerBlockEntity;
 import com.reiko45.furniture.ReikosFurniture;
 import com.reiko45.furniture.core.lighting.LightSwitchBlockEntity;
 import com.reiko45.furniture.core.mail.MailboxBlockEntity;
@@ -58,6 +61,11 @@ public final class BlockInfo {
         }
         if (blockEntity instanceof LightSwitchBlockEntity lightSwitch) {
             tag.putInt("Lamps", lightSwitch.lamps().size());
+        } else if (blockEntity instanceof LinkedDevicesBlockEntity linked) {
+            tag.putInt("Devices", linked.devices().size());
+        }
+        if (blockEntity instanceof LampTimerBlockEntity timer) {
+            tag.putString("TimerHours", LampTimerBlockEntity.time(timer.onHour()) + "|" + LampTimerBlockEntity.time(timer.offHour()));
         }
     }
 
@@ -75,6 +83,18 @@ public final class BlockInfo {
         }
         if (data.contains("Mail")) {
             lines.add(Component.translatable("tooltip.reikos_furniture.mail", data.getInt("Mail")));
+        }
+        if (data.contains("Devices")) {
+            lines.add(Component.translatable("tooltip.reikos_furniture.devices", data.getInt("Devices")));
+        }
+        if (data.contains("TimerHours")) {
+            String[] hours = data.getString("TimerHours").split("\\|");
+            if (hours.length == 2) {
+                lines.add(Component.translatable("tooltip.reikos_furniture.timer", hours[0], hours[1]));
+            }
+        }
+        if (state.getBlock() instanceof MotionSensorBlock) {
+            lines.add(Component.translatable("tooltip.reikos_furniture.sensor_range", state.getValue(MotionSensorBlock.RANGE)));
         }
         if (data.contains("Lamps")) {
             lines.add(Component.translatable("tooltip.reikos_furniture.lamps", data.getInt("Lamps")));

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_light_switch": {
+      "conditions": {
+        "items": [
+          {
+            "items": "reikos_furniture:light_switch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "reikos_furniture:lamp_timer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_light_switch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "reikos_furniture:lamp_timer"
+    ]
+  }
+}

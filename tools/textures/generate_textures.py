@@ -1425,6 +1425,43 @@ def marble():
         save(img, f"block/{name}.png")
 
 
+def smart_home():
+    """The control panel's touch screen, the lamp timer's clock display and the motion sensor's lens."""
+    img = new(color=(0x10, 0x16, 0x24))
+    px = img.load()
+    icons = [((0xF8, 0xD8, 0x4A), 2, 2), ((0x56, 0xC8, 0xE8), 9, 2), ((0xC0, 0x7A, 0xE0), 2, 9), ((0x7C, 0xD8, 0x6A), 9, 9)]
+    for color, x0, y0 in icons:
+        for y in range(y0, y0 + 5):
+            for x in range(x0, x0 + 5):
+                corner = (x in (x0, x0 + 4)) and (y in (y0, y0 + 4))
+                if not corner:
+                    px[x, y] = color + (255,)
+        px[x0 + 2, y0 + 2] = shade(color, 0.55) + (255,)
+    for x in range(1, 15):
+        px[x, 15] = (0x24, 0x30, 0x48, 255)
+    save(img, "block/decor/control_panel_screen.png")
+
+    digits = {"6": ["111", "100", "111", "101", "111"], "0": ["111", "101", "101", "101", "111"]}
+    img = new(color=(0x08, 0x0A, 0x08))
+    px = img.load()
+    green = (0x6A, 0xF0, 0x7A, 255)
+    for ch, x in (("6", 2), ("0", 8), ("0", 12)):
+        for row, bits in enumerate(digits[ch]):
+            for col, bit in enumerate(bits):
+                if bit == "1":
+                    px[x + col, 5 + row] = green
+    px[6, 6] = px[6, 8] = green
+    save(img, "block/decor/timer_display.png")
+
+    img = new(color=(0xE8, 0xE8, 0xE4))
+    px = img.load()
+    for y in range(16):
+        for x in range(16):
+            facet = ((x // 3) + (y // 3)) % 2
+            px[x, y] = shade((0xEC, 0xEC, 0xE8), 0.92 if facet else 1.0) + (255,)
+    save(img, "block/decor/sensor_lens.png")
+
+
 if __name__ == "__main__":
     catalog_item()
     style_textures()
@@ -1455,4 +1492,5 @@ if __name__ == "__main__":
     tv_channels()
     computer_screen()
     arcade_screen()
+    smart_home()
     print("textures written to", os.path.normpath(ROOT))

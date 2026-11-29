@@ -549,6 +549,40 @@ public class Portuguese extends RomanceGrammar {
         text(sub + "tv_static", "TV chia");
         text(sub + "washer_running", "Máquina de lavar funciona");
         text(sub + "workbench_saw", "Serra corta");
+        single("control_panel", "Painel de Controle");
+        single("lamp_timer", "Temporizador de Luminárias");
+        single("motion_sensor", "Sensor de Movimento");
+        text("item.reikos_furniture.control_panel.tooltip",
+                "Agache e clique com o botão direito em luminárias, TVs, projetores, cortinas, persianas e interruptores para conectá-los (%s conectados)");
+        text("item.reikos_furniture.lamp_timer.tooltip",
+                "Agache e clique com o botão direito em luminárias, cortinas e persianas para conectá-las (%s conectadas)");
+        text("item.reikos_furniture.motion_sensor.tooltip",
+                "Agache e clique com o botão direito em luminárias para conectá-las (%s conectadas)");
+        text("message.reikos_furniture.device_linked", "Conectado (%s de %s)");
+        text("message.reikos_furniture.device_unlinked", "Desconectado (%s de %s)");
+        text("message.reikos_furniture.device_full", "Já controla %s de %s aparelhos");
+        text("message.reikos_furniture.devices_too_far", "%s dos aparelhos conectados estão a mais de %s blocos e ficaram de fora");
+        text("message.reikos_furniture.panel_empty", "Nada está conectado a este painel ainda");
+        text("message.reikos_furniture.sensor_range", "Alcance do sensor de movimento: %s blocos");
+        text("smarthome.reikos_furniture.lights", "Luzes (%s)");
+        text("smarthome.reikos_furniture.screens", "TV e projetor (%s)");
+        text("smarthome.reikos_furniture.coverings", "Cortinas e persianas (%s)");
+        text("smarthome.reikos_furniture.on", "Ligar");
+        text("smarthome.reikos_furniture.off", "Desligar");
+        text("smarthome.reikos_furniture.open", "Abrir");
+        text("smarthome.reikos_furniture.close", "Fechar");
+        text("smarthome.reikos_furniture.scenes", "Cenas");
+        text("smarthome.reikos_furniture.movie_night", "Noite de Cinema");
+        text("smarthome.reikos_furniture.good_morning", "Bom Dia");
+        text("smarthome.reikos_furniture.good_night", "Boa Noite");
+        text("smarthome.reikos_furniture.all_off", "Tudo Desligado");
+        text("smarthome.reikos_furniture.on_at", "Luzes acesas às %s");
+        text("smarthome.reikos_furniture.off_at", "Luzes apagadas às %s");
+        text("smarthome.reikos_furniture.timer_hint",
+                "Cortinas e persianas conectadas fecham quando as luzes acendem e abrem quando elas apagam.");
+        text("tooltip.reikos_furniture.devices", "Aparelhos conectados: %s");
+        text("tooltip.reikos_furniture.timer", "Ligado das %s às %s");
+        text("tooltip.reikos_furniture.sensor_range", "Alcance: %s blocos");
     }
 
     private void painting(String id, String title) {

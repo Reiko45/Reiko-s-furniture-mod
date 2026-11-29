@@ -42,13 +42,13 @@ public class LightSwitchGameTests {
         helper.setBlock(pendant, KitchenFurniture.PENDANT_LAMP.get(DyeColor.YELLOW).get());
 
         ItemStack item = new ItemStack(Lighting.LIGHT_SWITCH.get());
-        LightSwitchItem.link(item, helper.absolutePos(table), null);
+        LightSwitchItem.linkLamp(item, helper.absolutePos(table), null);
         // Clicking the upper half of the floor lamp links the lamp by its lower half.
         BlockPos upper = helper.absolutePos(floor.above());
-        LightSwitchItem.link(item, Lighting.lampPos(helper.getLevel().getBlockState(upper), upper), null);
-        LightSwitchItem.link(item, helper.absolutePos(pendant), null);
-        LightSwitchItem.link(item, helper.absolutePos(pendant), null); // a second click unlinks it again
-        LightSwitchItem.link(item, helper.absolutePos(pendant), null);
+        LightSwitchItem.linkLamp(item, Lighting.lampPos(helper.getLevel().getBlockState(upper), upper), null);
+        LightSwitchItem.linkLamp(item, helper.absolutePos(pendant), null);
+        LightSwitchItem.linkLamp(item, helper.absolutePos(pendant), null); // a second click unlinks it again
+        LightSwitchItem.linkLamp(item, helper.absolutePos(pendant), null);
         helper.assertValueEqual(item.get(ModDataComponents.LINKED_LAMPS.get()).size(), 3, "linked lamps");
 
         BlockPos switchPos = new BlockPos(3, 1, 4);
