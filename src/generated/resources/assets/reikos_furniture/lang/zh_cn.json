@@ -3610,6 +3610,7 @@
   "config.reikos_furniture.modded_woods": "其他模组的木材",
   "config.reikos_furniture.modded_woods.enabled": "使用其他模组木材的家具",
   "config.reikos_furniture.modded_woods.styles": "使用其他模组木材的风格家具",
+  "config.reikos_furniture.pets_use_furniture": "宠物使用家具",
   "config.reikos_furniture.placement_preview": "放置预览",
   "config.reikos_furniture.preview_opacity": "预览不透明度",
   "config.reikos_furniture.safe_owner_only": "保险箱仅限主人打开",

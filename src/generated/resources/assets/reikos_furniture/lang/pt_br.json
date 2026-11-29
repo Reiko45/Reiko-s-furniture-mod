@@ -3610,6 +3610,7 @@
   "config.reikos_furniture.modded_woods": "Madeiras de Outros Mods",
   "config.reikos_furniture.modded_woods.enabled": "Móveis em Madeiras de Outros Mods",
   "config.reikos_furniture.modded_woods.styles": "Estilos em Madeiras de Outros Mods",
+  "config.reikos_furniture.pets_use_furniture": "Animais usam os móveis",
   "config.reikos_furniture.placement_preview": "Prévia de Colocação",
   "config.reikos_furniture.preview_opacity": "Opacidade da Prévia",
   "config.reikos_furniture.safe_owner_only": "Cofres Só Abrem para o Dono",

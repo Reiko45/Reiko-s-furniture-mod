@@ -650,6 +650,7 @@ public class Portuguese extends RomanceGrammar {
         text("advancements.reikos_furniture.mad_scientist.description", "Prepare uma poção em um alambique");
         noun("elevator", "Elevador", M);
         text("subtitles.reikos_furniture.elevator", "Elevador toca");
+        text("config.reikos_furniture.pets_use_furniture", "Animais usam os móveis");
     }
 
     private void painting(String id, String title) {

@@ -40,8 +40,14 @@ public final class PetFurniture {
 
     /** Gives tamed wolves the "rest on a pet bed" goal. Registered on the game event bus. */
     public static void onEntityJoin(EntityJoinLevelEvent event) {
-        if (!event.getLevel().isClientSide() && event.getEntity() instanceof Wolf wolf) {
-            wolf.goalSelector.addGoal(7, new RestOnPetBedGoal(wolf));
+        if (event.getLevel().isClientSide()) {
+            return;
+        }
+        // Wolves below following their owner, so they still come along; cats as keen as on a bed.
+        if (event.getEntity() instanceof Wolf wolf) {
+            wolf.goalSelector.addGoal(7, new NapOnFurnitureGoal(wolf));
+        } else if (event.getEntity() instanceof net.minecraft.world.entity.animal.Cat cat) {
+            cat.goalSelector.addGoal(5, new NapOnFurnitureGoal(cat));
         }
     }
 }

@@ -3610,6 +3610,7 @@
   "config.reikos_furniture.modded_woods": "他のModの木材",
   "config.reikos_furniture.modded_woods.enabled": "他のModの木材の家具",
   "config.reikos_furniture.modded_woods.styles": "他のModの木材のスタイル",
+  "config.reikos_furniture.pets_use_furniture": "ペットが家具を使う",
   "config.reikos_furniture.placement_preview": "設置プレビュー",
   "config.reikos_furniture.preview_opacity": "プレビューの不透明度",
   "config.reikos_furniture.safe_owner_only": "金庫を持ち主だけが開けられるようにする",

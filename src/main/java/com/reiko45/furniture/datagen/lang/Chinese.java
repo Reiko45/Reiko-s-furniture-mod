@@ -675,6 +675,7 @@ public class Chinese extends CjkGrammar {
         text("advancements.reikos_furniture.mad_scientist.description", "用蒸馏器酿造药水");
         noun("elevator", "电梯", N);
         text("subtitles.reikos_furniture.elevator", "电梯：叮");
+        text("config.reikos_furniture.pets_use_furniture", "宠物使用家具");
     }
 
     private void painting(String id, String title) {

@@ -7,7 +7,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 
 /**
  * A cushioned pet bed. Cats sit on it like on a vanilla bed (it is in the {@code minecraft:beds} tag),
- * and idle tamed wolves walk over and lie down on it ({@link RestOnPetBedGoal}). Players can't sleep in it.
+ * and idle tamed cats and dogs walk over and nap on it ({@link NapOnFurnitureGoal}). Players can't sleep in it.
  */
 public class PetBedBlock extends FurnitureBlock {
     public PetBedBlock(Properties properties, VoxelShape northShape) {

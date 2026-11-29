@@ -3610,6 +3610,7 @@
   "config.reikos_furniture.modded_woods": "Bois des autres mods",
   "config.reikos_furniture.modded_woods.enabled": "Meubles dans les bois des autres mods",
   "config.reikos_furniture.modded_woods.styles": "Styles dans les bois des autres mods",
+  "config.reikos_furniture.pets_use_furniture": "Les animaux utilisent les meubles",
   "config.reikos_furniture.placement_preview": "Aperçu du placement",
   "config.reikos_furniture.preview_opacity": "Opacité de l'aperçu",
   "config.reikos_furniture.safe_owner_only": "Les coffres-forts ne s'ouvrent que pour leur propriétaire",

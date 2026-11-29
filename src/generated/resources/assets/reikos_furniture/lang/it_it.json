@@ -3610,6 +3610,7 @@
   "config.reikos_furniture.modded_woods": "Legni di altre mod",
   "config.reikos_furniture.modded_woods.enabled": "Mobili nei legni di altre mod",
   "config.reikos_furniture.modded_woods.styles": "Stili nei legni di altre mod",
+  "config.reikos_furniture.pets_use_furniture": "Gli animali usano i mobili",
   "config.reikos_furniture.placement_preview": "Anteprima di posizionamento",
   "config.reikos_furniture.preview_opacity": "Opacità dell'anteprima",
   "config.reikos_furniture.safe_owner_only": "Casseforti apribili solo dal proprietario",

@@ -3610,6 +3610,7 @@
   "config.reikos_furniture.modded_woods": "Other Mods' Woods",
   "config.reikos_furniture.modded_woods.enabled": "Furniture in Other Mods' Woods",
   "config.reikos_furniture.modded_woods.styles": "Styles in Other Mods' Woods",
+  "config.reikos_furniture.pets_use_furniture": "Pets Use Furniture",
   "config.reikos_furniture.placement_preview": "Placement Preview",
   "config.reikos_furniture.preview_opacity": "Preview Opacity",
   "config.reikos_furniture.safe_owner_only": "Safes Only Open for Their Owner",

@@ -3610,6 +3610,7 @@
   "config.reikos_furniture.modded_woods": "Drewno z innych modów",
   "config.reikos_furniture.modded_woods.enabled": "Meble z drewna z innych modów",
   "config.reikos_furniture.modded_woods.styles": "Style dla drewna z innych modów",
+  "config.reikos_furniture.pets_use_furniture": "Zwierzęta korzystają z mebli",
   "config.reikos_furniture.placement_preview": "Podgląd stawiania",
   "config.reikos_furniture.preview_opacity": "Nieprzezroczystość podglądu",
   "config.reikos_furniture.safe_owner_only": "Sejfy otwiera tylko właściciel",

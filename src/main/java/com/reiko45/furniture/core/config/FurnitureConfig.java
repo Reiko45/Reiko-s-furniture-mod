@@ -59,6 +59,7 @@ public final class FurnitureConfig {
             java.util.Map.entry("safe_owner_only", "Safes Only Open for Their Owner"),
             java.util.Map.entry("dolly_carries_full_storage", "Dolly Carries Full Storage"),
             java.util.Map.entry("villagers_use_furniture", "Villagers Use Furniture"),
+            java.util.Map.entry("pets_use_furniture", "Pets Use Furniture"),
             java.util.Map.entry("world", "World"),
             java.util.Map.entry("village_workshop_weight", "Village Workshop Weight"),
             java.util.Map.entry("furnished_house_weight", "Furnished House Weight"),
@@ -101,6 +102,7 @@ public final class FurnitureConfig {
         public final ModConfigSpec.BooleanValue safeOwnerOnly;
         public final ModConfigSpec.BooleanValue dollyCarriesFullStorage;
         public final ModConfigSpec.BooleanValue villagersUseFurniture;
+        public final ModConfigSpec.BooleanValue petsUseFurniture;
 
         Server(ModConfigSpec.Builder builder) {
             builder.translation(key("gameplay")).push("gameplay");
@@ -124,6 +126,10 @@ public final class FurnitureConfig {
                     .comment("Villagers sit on chairs, benches and sofas when they have time, gather at tables and watch TV.")
                     .translation(key("villagers_use_furniture"))
                     .define("villagers_use_furniture", true);
+            petsUseFurniture = builder
+                    .comment("Tamed cats and dogs nap on sofas and beds, not only on pet beds.")
+                    .translation(key("pets_use_furniture"))
+                    .define("pets_use_furniture", true);
             builder.pop();
         }
     }
@@ -216,6 +222,10 @@ public final class FurnitureConfig {
 
     public static boolean safeOwnerOnly() {
         return SERVER_SPEC.isLoaded() ? SERVER.safeOwnerOnly.get() : SERVER.safeOwnerOnly.getDefault();
+    }
+
+    public static boolean petsUseFurniture() {
+        return SERVER_SPEC.isLoaded() ? SERVER.petsUseFurniture.get() : SERVER.petsUseFurniture.getDefault();
     }
 
     public static boolean villagersUseFurniture() {

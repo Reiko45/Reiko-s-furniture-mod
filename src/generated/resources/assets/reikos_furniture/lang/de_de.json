@@ -3610,6 +3610,7 @@
   "config.reikos_furniture.modded_woods": "Hölzer anderer Mods",
   "config.reikos_furniture.modded_woods.enabled": "Möbel aus Hölzern anderer Mods",
   "config.reikos_furniture.modded_woods.styles": "Stile aus Hölzern anderer Mods",
+  "config.reikos_furniture.pets_use_furniture": "Haustiere nutzen Möbel",
   "config.reikos_furniture.placement_preview": "Platzierungsvorschau",
   "config.reikos_furniture.preview_opacity": "Deckkraft der Vorschau",
   "config.reikos_furniture.safe_owner_only": "Tresore öffnen sich nur für ihren Besitzer",

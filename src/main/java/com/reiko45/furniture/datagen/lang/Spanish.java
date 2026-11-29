@@ -651,6 +651,7 @@ public class Spanish extends RomanceGrammar {
         text("advancements.reikos_furniture.mad_scientist.description", "Prepara una poción en un alambique");
         noun("elevator", "Ascensor", M);
         text("subtitles.reikos_furniture.elevator", "Suena el ascensor");
+        text("config.reikos_furniture.pets_use_furniture", "Las mascotas usan los muebles");
     }
 
     private void painting(String id, String title) {

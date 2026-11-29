@@ -2,6 +2,15 @@ package com.reiko45.furniture.gametest;
 
 import com.reiko45.furniture.ReikosFurniture;
 import net.minecraft.core.BlockPos;
+import com.reiko45.furniture.core.entity.SeatEntity;
+import com.reiko45.furniture.core.block.FurnitureBlock;
+import com.reiko45.furniture.core.FurnitureWood;
+import com.reiko45.furniture.bedroom.BedroomFurniture;
+import com.reiko45.furniture.livingroom.LivingRoomFurniture;
+import com.reiko45.furniture.pets.NapOnFurnitureGoal;
+import net.minecraft.core.Direction;
+import net.minecraft.world.entity.npc.Villager;
+import net.minecraft.world.entity.animal.Cat;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.neoforged.neoforge.gametest.GameTestHolder;
@@ -101,6 +110,97 @@ public class PetGameTests {
             helper.assertTrue(wolf.blockPosition().equals(helper.absolutePos(bed)), "the wolf should be on the bed");
             helper.assertTrue(wolf.isInSittingPose(), "the wolf should lie down");
             helper.getLevel().getServer().getPlayerList().remove(owner);
+        });
+    }
+
+    /** A cat tamed by a player standing nearby. */
+    private static Cat ownedCat(GameTestHelper helper, BlockPos pos, ServerPlayer owner) {
+        owner.moveTo(helper.absoluteVec(Vec3.atBottomCenterOf(pos)));
+        Cat cat = helper.spawn(EntityType.CAT, pos);
+        cat.tame(owner);
+        return cat;
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY, timeoutTicks = 800)
+    @SuppressWarnings("removal")
+    public static void catsCurlUpOnPetBeds(GameTestHelper helper) {
+        floor(helper);
+        BlockPos bed = new BlockPos(6, 1, 6);
+        helper.setBlock(bed, PetFurniture.PET_BED.get(DyeColor.BLUE).get());
+        ServerPlayer owner = helper.makeMockServerPlayerInLevel();
+        Cat cat = ownedCat(helper, new BlockPos(1, 1, 1), owner);
+        helper.succeedWhen(() -> {
+            helper.assertTrue(cat.blockPosition().equals(helper.absolutePos(bed)), "the cat should be in the pet bed");
+            helper.assertTrue(cat.isLying(), "the cat should curl up");
+            helper.getLevel().getServer().getPlayerList().remove(owner);
+        });
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY, timeoutTicks = 800)
+    @SuppressWarnings("removal")
+    public static void catsNapOnSofas(GameTestHelper helper) {
+        floor(helper);
+        BlockPos sofa = new BlockPos(6, 1, 6);
+        helper.setBlock(sofa, LivingRoomFurniture.SOFA.get(DyeColor.GREEN).get().defaultBlockState()
+                .setValue(FurnitureBlock.FACING, Direction.NORTH));
+        ServerPlayer owner = helper.makeMockServerPlayerInLevel();
+        Cat cat = ownedCat(helper, new BlockPos(1, 1, 1), owner);
+        helper.succeedWhen(() -> {
+            helper.assertTrue(cat.blockPosition().equals(helper.absolutePos(sofa)), "the cat should be on the sofa");
+            helper.assertTrue(cat.isLying(), "the cat should curl up");
+            helper.getLevel().getServer().getPlayerList().remove(owner);
+        });
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY)
+    public static void sofasAndBedsOnlyWithTheSetting(GameTestHelper helper) {
+        BlockPos petBed = new BlockPos(1, 1, 1);
+        BlockPos sofa = new BlockPos(3, 1, 1);
+        BlockPos bed = new BlockPos(5, 1, 1);
+        helper.setBlock(petBed, PetFurniture.PET_BED.get(DyeColor.RED).get());
+        helper.setBlock(sofa, LivingRoomFurniture.SOFA.get(DyeColor.RED).get());
+        helper.setBlock(bed, BedroomFurniture.BED.get(FurnitureWood.OAK).get());
+        Wolf wolf = tamedWolf(helper, new BlockPos(1, 1, 6));
+        var level = helper.getLevel();
+        for (boolean furniture : new boolean[] {true, false}) {
+            helper.assertTrue(NapOnFurnitureGoal.isNapSpot(level, helper.absolutePos(petBed), wolf, furniture), "pet beds always");
+            helper.assertValueEqual(NapOnFurnitureGoal.isNapSpot(level, helper.absolutePos(sofa), wolf, furniture), furniture, "sofas");
+            helper.assertValueEqual(NapOnFurnitureGoal.isNapSpot(level, helper.absolutePos(bed), wolf, furniture), furniture, "beds");
+        }
+        helper.succeed();
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY)
+    public static void takenSpotsAreLeftAlone(GameTestHelper helper) {
+        BlockPos sofa = new BlockPos(2, 1, 2);
+        BlockPos petBed = new BlockPos(5, 1, 2);
+        helper.setBlock(sofa, LivingRoomFurniture.SOFA.get(DyeColor.GRAY).get());
+        helper.setBlock(petBed, PetFurniture.PET_BED.get(DyeColor.GRAY).get());
+        Villager villager = helper.spawn(EntityType.VILLAGER, new BlockPos(2, 1, 5));
+        villager.setNoAi(true);
+        helper.assertTrue(SeatEntity.sit(helper.getLevel(), helper.absolutePos(sofa), 0.5, villager), "the villager sits");
+        Wolf napper = tamedWolf(helper, petBed);
+        Wolf other = tamedWolf(helper, new BlockPos(5, 1, 6));
+        helper.assertFalse(NapOnFurnitureGoal.isNapSpot(helper.getLevel(), helper.absolutePos(sofa), other, true), "someone sits there");
+        helper.assertFalse(NapOnFurnitureGoal.isNapSpot(helper.getLevel(), helper.absolutePos(petBed), other, true), "another pet naps there");
+        helper.assertTrue(NapOnFurnitureGoal.isNapSpot(helper.getLevel(), helper.absolutePos(petBed), napper, true), "but it's still the napper's");
+        helper.succeed();
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY, timeoutTicks = 300)
+    @SuppressWarnings("removal")
+    public static void petsToldToSitStayPut(GameTestHelper helper) {
+        floor(helper);
+        BlockPos bed = new BlockPos(6, 1, 6);
+        helper.setBlock(bed, PetFurniture.PET_BED.get(DyeColor.LIME).get());
+        ServerPlayer owner = helper.makeMockServerPlayerInLevel();
+        Wolf wolf = ownedWolf(helper, new BlockPos(1, 1, 1), owner);
+        wolf.setOrderedToSit(true);
+        BlockPos start = wolf.blockPosition();
+        helper.runAfterDelay(250, () -> {
+            helper.assertTrue(wolf.blockPosition().equals(start), "the wolf stayed where it was told to sit");
+            helper.getLevel().getServer().getPlayerList().remove(owner);
+            helper.succeed();
         });
     }
 }
