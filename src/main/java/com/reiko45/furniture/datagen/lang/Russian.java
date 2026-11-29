@@ -1,0 +1,647 @@
+package com.reiko45.furniture.datagen.lang;
+
+import static com.reiko45.furniture.datagen.lang.Grammar.Gender.F;
+import static com.reiko45.furniture.datagen.lang.Grammar.Gender.M;
+import static com.reiko45.furniture.datagen.lang.Grammar.Gender.N;
+
+import com.reiko45.furniture.core.Style;
+import java.util.EnumMap;
+import java.util.List;
+import java.util.Map;
+
+/** Russian. Not yet reviewed by a native speaker; corrections are welcome. */
+public class Russian extends SlavicGrammar {
+    /** Masculine, feminine, neuter and plural forms. */
+    private static final String[][] WOODS = {
+            {"дубовый", "дубовая", "дубовое", "дубовые"},
+            {"еловый", "еловая", "еловое", "еловые"},
+            {"берёзовый", "берёзовая", "берёзовое", "берёзовые"},
+            {"из тропического дерева", "из тропического дерева", "из тропического дерева", "из тропического дерева"},
+            {"акациевый", "акациевая", "акациевое", "акациевые"},
+            {"из тёмного дуба", "из тёмного дуба", "из тёмного дуба", "из тёмного дуба"},
+            {"мангровый", "мангровая", "мангровое", "мангровые"},
+            {"вишнёвый", "вишнёвая", "вишнёвое", "вишнёвые"},
+            {"бамбуковый", "бамбуковая", "бамбуковое", "бамбуковые"},
+            {"багровый", "багровая", "багровое", "багровые"},
+            {"искажённый", "искажённая", "искажённое", "искажённые"}};
+    private static final String[][] COLORS = {
+            {"белый", "белая", "белое", "белые"},
+            {"оранжевый", "оранжевая", "оранжевое", "оранжевые"},
+            {"пурпурный", "пурпурная", "пурпурное", "пурпурные"},
+            {"голубой", "голубая", "голубое", "голубые"},
+            {"жёлтый", "жёлтая", "жёлтое", "жёлтые"},
+            {"лаймовый", "лаймовая", "лаймовое", "лаймовые"},
+            {"розовый", "розовая", "розовое", "розовые"},
+            {"серый", "серая", "серое", "серые"},
+            {"светло-серый", "светло-серая", "светло-серое", "светло-серые"},
+            {"бирюзовый", "бирюзовая", "бирюзовое", "бирюзовые"},
+            {"фиолетовый", "фиолетовая", "фиолетовое", "фиолетовые"},
+            {"синий", "синяя", "синее", "синие"},
+            {"коричневый", "коричневая", "коричневое", "коричневые"},
+            {"зелёный", "зелёная", "зелёное", "зелёные"},
+            {"красный", "красная", "красное", "красные"},
+            {"чёрный", "чёрная", "чёрное", "чёрные"}};
+    private static final Map<Style, String[]> STYLES = new EnumMap<>(Map.of(
+            Style.RUSTIC, new String[] {"деревенский", "деревенская", "деревенское", "деревенские"},
+            Style.MODERN, new String[] {"современный", "современная", "современное", "современные"},
+            Style.ROYAL, new String[] {"королевский", "королевская", "королевское", "королевские"},
+            Style.JAPANESE, new String[] {"японский", "японская", "японское", "японские"},
+            Style.MEDIEVAL, new String[] {"средневековый", "средневековая", "средневековое", "средневековые"},
+            Style.VICTORIAN, new String[] {"викторианский", "викторианская", "викторианское", "викторианские"},
+            Style.FUTURISTIC, new String[] {"футуристический", "футуристическая", "футуристическое", "футуристические"},
+            Style.BEACH, new String[] {"пляжный", "пляжная", "пляжное", "пляжные"}));
+
+    public Russian() {
+        noun("bar_counter", "Барная стойка", F);
+        noun("baseboard", "Плинтус", M);
+        noun("bed", "Кровать", F);
+        noun("bench", "Скамья", F);
+        noun("book_stand", "Подставка для книг", F);
+        noun("bookshelf", "Книжная полка", F);
+        noun("bunk_bed", "Двухъярусная кровать", F);
+        noun("cat_tree", "Кошачий домик", M);
+        noun("changing_table", "Пеленальный столик", M);
+        noun("coffee_table", "Журнальный столик", M);
+        noun("counter", "Столешница", F);
+        noun("crib", "Детская кроватка", F);
+        noun("crown_molding", "Потолочный плинтус", M);
+        noun("cutting_board", "Разделочная доска", F);
+        noun("desk", "Рабочий стол", M);
+        noun("dining_chair", "Обеденный стул", M);
+        noun("dining_table", "Обеденный стол", M);
+        noun("dresser", "Комод", M);
+        noun("filing_cabinet", "Картотечный шкаф", M);
+        noun("floor_lamp", "Торшер", M);
+        noun("french_door", "Французская дверь", F);
+        noun("garden_bench", "Садовая скамья", F);
+        noun("glass_cupboard", "Сервант", M);
+        noun("glass_upper_cabinet", "Застеклённый навесной шкаф", M);
+        noun("globe", "Глобус", M);
+        noun("kids_chair", "Детский стульчик", M);
+        noun("kids_table", "Детский столик", M);
+        noun("kitchen_island", "Кухонный остров", M);
+        noun("laundry_basket", "Корзина для белья", F);
+        noun("library_ladder", "Библиотечная лестница", F);
+        noun("mirror", "Зеркало", N);
+        noun("nightstand", "Тумбочка", F);
+        noun("parquet", "Паркет", M);
+        noun("parquet_slab", "Паркетная плита", F);
+        noun("patio_chair", "Стул для веранды", M);
+        noun("patio_table", "Стол для веранды", M);
+        noun("pegboard", "Перфорированная панель", F);
+        noun("piano", "Пианино", N);
+        noun("piano_bench", "Банкетка для пианино", F);
+        noun("picture_frame", "Фоторамка", F);
+        noun("planter_box", "Ящик для растений", M);
+        noun("pool_table", "Бильярдный стол", M);
+        noun("record_player", "Виниловый проигрыватель", M);
+        noun("rocking_horse", "Лошадка-качалка", F);
+        nounPlural("shutters", "Ставни", F);
+        noun("sideboard", "Буфет", M);
+        noun("sink", "Кухонная мойка", F);
+        noun("sliding_door", "Раздвижная дверь", F);
+        noun("table_lamp", "Настольная лампа", F);
+        noun("tall_bookcase", "Высокий книжный шкаф", M);
+        noun("toy_chest", "Сундук для игрушек", M);
+        noun("tv_stand", "Тумба под телевизор", F);
+        noun("upper_cabinet", "Навесной шкаф", M);
+        noun("vanity", "Туалетный столик", M);
+        nounPlural("wall_clock", "Настенные часы", M);
+        noun("wall_lamp", "Настенный светильник", M);
+        noun("wall_shelf", "Настенная полка", F);
+        noun("wardrobe", "Платяной шкаф", M);
+        noun("window", "Окно", N);
+        noun("wine_rack", "Стеллаж для вина", M);
+        noun("workshop_bench", "Столярный верстак", M);
+        noun("writing_desk", "Письменный стол", M);
+        noun("plant_stand", "Подставка для цветов", F);
+        noun("window_flower_box", "Оконный ящик для цветов", M);
+        noun("garden_shed_cabinet", "Шкаф для садового инвентаря", M);
+        noun("growing_pot", "Горшок для растений", M);
+        noun("hanging_planter", "Подвесное кашпо", N);
+        noun("speaker", "Акустическая колонка", F);
+        noun("recliner", "Кресло-реклайнер", N);
+        noun("easel", "Мольберт", M);
+        noun("vase", "Ваза", F);
+        noun("floor_cushion", "Напольная подушка", F);
+        nounPlural("paint_pots", "Баночки с краской", F);
+        noun("present", "Подарок", M);
+        noun("stocking", "Рождественский носок", M);
+        noun("concrete_table", "Бетонный стол", M);
+        noun("concrete_bench", "Бетонная скамья", F);
+        noun("concrete_counter", "Бетонная столешница", F);
+        noun("concrete_planter", "Бетонное кашпо", N);
+        noun("mailbox", "Почтовый ящик", M);
+        noun("cake_display_case", "Витрина для тортов", F);
+        noun("bakery_shelf", "Полка для выпечки", F);
+        noun("booth_seat", "Диванчик для кафе", M);
+        noun("bistro_table", "Столик бистро", M);
+        noun("bistro_chair", "Стул бистро", M);
+        noun("stand_mixer", "Планетарный миксер", M);
+        noun("sauna_bench", "Полок для сауны", M);
+        noun("massage_table", "Массажный стол", M);
+        noun("sun_lounger", "Шезлонг", M);
+        noun("parasol", "Зонт от солнца", M);
+        noun("pool_float", "Надувной круг", M);
+        noun("tent", "Палатка", F);
+        noun("sleeping_bag", "Спальный мешок", M);
+        noun("hammock", "Гамак", M);
+        noun("camp_chair", "Походный стул", M);
+        noun("log_bench", "Бревенчатая скамья", F);
+        noun("rocking_chair", "Кресло-качалка", N);
+        noun("cooler", "Переносной холодильник", M);
+        noun("lantern_post", "Столб с фонарём", M);
+        noun("firewood_rack", "Дровница", F);
+        noun("punching_bag", "Боксёрская груша", F);
+        noun("yoga_mat", "Коврик для йоги", M);
+        noun("sports_locker", "Спортивный шкафчик", M);
+        noun("trophy_shelf", "Полка для кубков", F);
+        noun("armchair", "Кресло", N);
+        noun("baby_mobile", "Детский мобиль", M);
+        noun("bar_stool", "Барный табурет", M);
+        nounPlural("blinds", "Жалюзи", N);
+        nounPlural("curtains", "Шторы", F);
+        noun("feeding_bowl", "Миска для корма", F);
+        noun("gaming_chair", "Игровое кресло", N);
+        noun("office_chair", "Офисное кресло", N);
+        noun("oil_drum", "Металлическая бочка", F);
+        noun("pendant_lamp", "Подвесной светильник", M);
+        noun("pet_bed", "Лежанка для питомца", F);
+        noun("rug", "Ковёр", M);
+        noun("sofa", "Диван", M);
+        noun("toolbox", "Ящик для инструментов", M);
+        noun("towel_rack", "Вешалка для полотенец", F);
+        nounPlural("wallpaper", "Обои", N);
+
+        single("light_switch", "Выключатель");
+        single("wrought_iron_garden_chair", "Кованый садовый стул");
+        single("wrought_iron_garden_table", "Кованый садовый стол");
+        single("wrought_iron_bench", "Кованая скамья");
+        single("wrought_iron_lamp_post", "Кованый фонарный столб");
+        single("christmas_tree", "Новогодняя ёлка");
+        single("warm_string_lights", "Тёплая гирлянда");
+        single("colorful_string_lights", "Разноцветная гирлянда");
+        single("wreath", "Рождественский венок");
+        single("snow_globe", "Снежный шар");
+        single("gravestone", "Надгробие");
+        single("fake_cobweb", "Искусственная паутина");
+        single("hanging_bats", "Висящие летучие мыши");
+        single("candy_bowl", "Ваза с конфетами");
+        single("witch_cauldron", "Ведьмин котёл");
+        single("canvas", "Холст");
+        single("pottery_wheel", "Гончарный круг");
+        single("terracotta_vase", "Терракотовая ваза");
+        single("sewing_machine", "Швейная машинка");
+        single("oven", "Духовка");
+        single("ice_cream_maker", "Мороженица");
+        single("cash_register", "Кассовый аппарат");
+        single("cake_stand", "Подставка для торта");
+        single("hot_tub", "Джакузи");
+        single("sauna_heater", "Печь-каменка");
+        single("pool_ladder", "Лестница для бассейна");
+        single("diving_board", "Трамплин для бассейна");
+        single("campfire_grill", "Решётка для костра");
+        single("wood_stove", "Дровяная печь");
+        single("mounted_antlers", "Настенные оленьи рога");
+        single("treadmill", "Беговая дорожка");
+        single("exercise_bike", "Велотренажёр");
+        single("weight_bench", "Скамья для жима");
+        single("dumbbell_rack", "Стойка для гантелей");
+        single("gold_trophy", "Золотой кубок");
+        single("silver_trophy", "Серебряный кубок");
+        single("bronze_trophy", "Бронзовый кубок");
+        single("basketball_hoop", "Баскетбольное кольцо");
+        single("projector_screen", "Проекционный экран");
+        single("projector", "Проектор");
+        single("popcorn_machine", "Аппарат для попкорна");
+        single("movie_poster", "Киноафиша");
+        single("terracotta_growing_pot", "Терракотовый горшок для растений");
+        single("aquarium", "Аквариум");
+        single("arcade_cabinet", "Игровой автомат");
+        single("bathroom_cabinet", "Шкафчик для ванной");
+        single("bathroom_sink", "Раковина");
+        single("bathtub", "Ванна");
+        single("bird_cage", "Птичья клетка");
+        single("blender", "Блендер");
+        single("ceiling_light", "Потолочный светильник");
+        single("chalkboard", "Меловая доска");
+        single("chandelier", "Люстра");
+        single("coffee_machine", "Кофеварка");
+        single("computer", "Компьютер");
+        single("dartboard", "Мишень для дартса");
+        single("desk_lamp", "Лампа для рабочего стола");
+        single("doorbell", "Дверной звонок");
+        single("drum_kit", "Ударная установка");
+        single("dryer", "Сушильная машина");
+        single("espresso_machine", "Эспрессо-машина");
+        single("fireplace", "Камин");
+        single("fridge", "Холодильник");
+        single("furniture_workbench", "Мебельный верстак");
+        single("grill", "Гриль");
+        single("metal_shelving", "Металлический стеллаж");
+        single("microwave", "Микроволновая печь");
+        single("plate", "Тарелка");
+        single("reading_lamp", "Лампа для чтения");
+        single("safe", "Сейф");
+        single("shower", "Душ");
+        single("stove", "Кухонная плита");
+        single("toaster", "Тостер");
+        single("toilet", "Унитаз");
+        single("trash_can", "Мусорное ведро");
+        single("tv", "Телевизор");
+        single("washing_machine", "Стиральная машина");
+        single("white_tiles", "Белая плитка");
+        single("black_tiles", "Чёрная плитка");
+        single("checkered_tiles", "Шахматная плитка");
+        single("blue_tiles", "Синяя плитка");
+        single("green_tiles", "Зелёная плитка");
+        single("terracotta_tiles", "Терракотовая плитка");
+        single("marble_tiles", "Мраморная плитка");
+        single("hexagon_tiles", "Шестиугольная плитка");
+        single("black_marble_bench", "Скамья из чёрного мрамора");
+        single("black_marble_coffee_table", "Журнальный столик из чёрного мрамора");
+        single("black_marble_counter", "Столешница из чёрного мрамора");
+        single("black_marble_dining_table", "Обеденный стол из чёрного мрамора");
+        single("black_marble_planter", "Кашпо из чёрного мрамора");
+        single("blackstone_bench", "Скамья из чернита");
+        single("blackstone_coffee_table", "Журнальный столик из чернита");
+        single("blackstone_counter", "Столешница из чернита");
+        single("blackstone_dining_table", "Обеденный стол из чернита");
+        single("blackstone_planter", "Кашпо из чернита");
+        single("copper_chair", "Медный стул");
+        single("copper_lamp", "Медная лампа");
+        single("copper_table", "Медный стол");
+        single("exposed_copper_chair", "Потемневший медный стул");
+        single("exposed_copper_lamp", "Потемневшая медная лампа");
+        single("exposed_copper_table", "Потемневший медный стол");
+        single("oxidized_copper_chair", "Окисленный медный стул");
+        single("oxidized_copper_lamp", "Окисленная медная лампа");
+        single("oxidized_copper_table", "Окисленный медный стол");
+        single("quartz_bench", "Кварцевая скамья");
+        single("quartz_coffee_table", "Кварцевый журнальный столик");
+        single("quartz_counter", "Кварцевая столешница");
+        single("quartz_dining_table", "Кварцевый обеденный стол");
+        single("quartz_planter", "Кварцевое кашпо");
+        single("stone_brick_bench", "Скамья из каменных кирпичей");
+        single("stone_brick_coffee_table", "Журнальный столик из каменных кирпичей");
+        single("stone_brick_counter", "Столешница из каменных кирпичей");
+        single("stone_brick_dining_table", "Обеденный стол из каменных кирпичей");
+        single("stone_brick_planter", "Кашпо из каменных кирпичей");
+        single("waxed_copper_chair", "Вощёный медный стул");
+        single("waxed_copper_lamp", "Вощёная медная лампа");
+        single("waxed_copper_table", "Вощёный медный стол");
+        single("waxed_exposed_copper_chair", "Вощёный потемневший медный стул");
+        single("waxed_exposed_copper_lamp", "Вощёная потемневшая медная лампа");
+        single("waxed_exposed_copper_table", "Вощёный потемневший медный стол");
+        single("waxed_oxidized_copper_chair", "Вощёный окисленный медный стул");
+        single("waxed_oxidized_copper_lamp", "Вощёная окисленная медная лампа");
+        single("waxed_oxidized_copper_table", "Вощёный окисленный медный стол");
+        single("waxed_weathered_copper_chair", "Вощёный состаренный медный стул");
+        single("waxed_weathered_copper_lamp", "Вощёная состаренная медная лампа");
+        single("waxed_weathered_copper_table", "Вощёный состаренный медный стол");
+        single("weathered_copper_chair", "Состаренный медный стул");
+        single("weathered_copper_lamp", "Состаренная медная лампа");
+        single("weathered_copper_table", "Состаренный медный стол");
+        single("white_marble_bench", "Скамья из белого мрамора");
+        single("white_marble_coffee_table", "Журнальный столик из белого мрамора");
+        single("white_marble_counter", "Столешница из белого мрамора");
+        single("white_marble_dining_table", "Обеденный стол из белого мрамора");
+        single("white_marble_planter", "Кашпо из белого мрамора");
+
+        String adv = "advancements.reikos_furniture.";
+        text(adv + "a_fresh_coat.description", "Перекрасьте мебель или покройте её морилкой");
+        text(adv + "a_fresh_coat.title", "Как новенькая");
+        text(adv + "a_matter_of_style.description", "Изготовьте мебель в одном из стилей");
+        text(adv + "a_matter_of_style.title", "Дело вкуса");
+        text(adv + "bullseye.description", "Наберите 50 очков одним дротиком");
+        text(adv + "bullseye.title", "В яблочко!");
+        text(adv + "coffee_break.description", "Выпейте напиток, приготовленный на кухонной или барной технике");
+        text(adv + "coffee_break.title", "Перерыв на кофе");
+        text(adv + "copper_age.description", "Получите вощёную медную мебель");
+        text(adv + "copper_age.title", "Медный век");
+        text(adv + "deck_the_halls.description", "Зажгите огни на новогодней ёлке");
+        text(adv + "deck_the_halls.title", "Ёлочка, гори!");
+        text(adv + "fresh_laundry.description", "Отстирайте краситель с чего-нибудь в стиральной машине");
+        text(adv + "fresh_laundry.title", "Белее белого");
+        text(adv + "good_boy.description", "Покормите питомца из миски для корма");
+        text(adv + "good_boy.title", "Кто тут хороший мальчик?");
+        text(adv + "green_thumb.description", "Полностью вырастите растение в горшке для растений");
+        text(adv + "green_thumb.title", "Лёгкая рука");
+        text(adv + "heavy_lifting.description", "Перевезите мебель для хранения вместе с содержимым на грузовой тележке");
+        text(adv + "heavy_lifting.title", "Своя ноша не тянет");
+        text(adv + "high_score.description", "Наберите 9000 очков или больше на игровом автомате");
+        text(adv + "high_score.title", "Рекордсмен");
+        text(adv + "home_sweet_home.description", "Получите мебель из каждой комнаты");
+        text(adv + "home_sweet_home.title", "Дом, милый дом");
+        text(adv + "interior_designer.description", "Поверните мебель молотком");
+        text(adv + "interior_designer.title", "Дизайнер интерьеров");
+        text(adv + "let_there_be_light.description", "Подключите пять ламп к одному выключателю");
+        text(adv + "let_there_be_light.title", "Да будет свет!");
+        text(adv + "movie_night.description", "Посмотрите фильм, сидя в кресле-реклайнере");
+        text(adv + "movie_night.title", "Киновечер");
+        text(adv + "root.description", "Изготовьте свой первый предмет мебели");
+        text(adv + "root.title", "Reiko's Furniture");
+        text(adv + "style_icon.description", "Соберите мебель во всех восьми стилях");
+        text(adv + "style_icon.title", "Икона стиля");
+        text(adv + "take_a_seat.description", "Сядьте на стул, диван или табурет");
+        text(adv + "take_a_seat.title", "В ногах правды нет");
+        text(adv + "the_artist.description", "Подпишите картину");
+        text(adv + "the_artist.title", "Художник");
+        text(adv + "tickling_the_ivories.description", "Сыграйте ноту на пианино");
+        text(adv + "tickling_the_ivories.title", "Маэстро, музыку!");
+        text(adv + "valued_customer.description", "Купите мебель у мебельщика");
+        text(adv + "valued_customer.title", "Постоянный клиент");
+        text(adv + "woodworker.description", "Изготовьте мебельный верстак. В придачу вы получите каталог мебели");
+        text(adv + "woodworker.title", "Краснодеревщик");
+        text(adv + "youve_got_mail.description", "Получите посылку в свой почтовый ящик");
+        text(adv + "youve_got_mail.title", "Вам письмо!");
+        text("block.reikos_furniture.present.full", "Внутри что-то есть...");
+
+        String catalog = "catalog.reikos_furniture.";
+        text(catalog + "add_blueprint", "+ Чертёж");
+        text(catalog + "clear_list", "Очистить");
+        text(catalog + "craft", "Создать");
+        text(catalog + "craft_all", "Создать все");
+        text(catalog + "craft_list", "Создать что можно");
+        text(catalog + "extras", "Инструменты и еда");
+        text(catalog + "favorite_add", "Добавить в избранное");
+        text(catalog + "favorite_remove", "Убрать из избранного");
+        text(catalog + "favorites", "★ Избранное");
+        text(catalog + "have", "У вас %s из %s");
+        text(catalog + "hint",
+                "Выберите раздел слева, затем нажмите на предмет, чтобы узнать, как его изготовить. Прокрутите колёсико над рецептом, чтобы увидеть другие породы дерева и цвета.");
+        text(catalog + "list_add", "+ Список");
+        text(catalog + "list_add_tip", "Добавить один в список покупок (Shift: четыре)");
+        text(catalog + "list_empty",
+                "Список покупок пуст. Выберите предмет и нажмите «+ Список» или возьмите в руку чертёж комнаты и нажмите «+ Чертёж».");
+        text(catalog + "list_remove", "− Список");
+        text(catalog + "list_remove_tip", "Убрать один из списка покупок (Shift: все)");
+        text(catalog + "made_in", "Изготовление: %s");
+        text(catalog + "materials", "Необходимые материалы");
+        text(catalog + "missing", "У вас не хватает материалов");
+        text(catalog + "more_materials", "…и ещё %s");
+        text(catalog + "no_favorites", "В избранном пока пусто. Выберите предмет и нажмите на звёздочку.");
+        text(catalog + "no_recipe", "Нельзя создать");
+        text(catalog + "no_results", "Ничего не найдено.");
+        text(catalog + "pieces", "Предметов: %s");
+        text(catalog + "search", "Поиск…");
+        text(catalog + "search_results", "Поиск: %s");
+        text(catalog + "shopping_list", "Список покупок");
+        text(catalog + "variants", "Вариант %s из %s");
+        text(catalog + "workbench", "Мебельный верстак (доски: %s)");
+        text("config.jade.plugin_reikos_furniture.furniture", "Reiko's Furniture");
+
+        String config = "config.reikos_furniture.";
+        text(config + "appliance_speed", "Скорость бытовой техники");
+        text(config + "display", "Отображение");
+        text(config + "dolly_carries_full_storage", "Тележка перевозит мебель с содержимым");
+        text(config + "furnish_vanilla_houses", "Обставлять дома в ванильных деревнях");
+        text(config + "furnished_house_weight", "Вес обставленного дома");
+        text(config + "furniture_store_weight", "Вес мебельного магазина");
+        text(config + "gameplay", "Игровой процесс");
+        text(config + "laundry_cycle_seconds", "Цикл стирки (секунды)");
+        text(config + "modded_woods", "Древесина из других модов");
+        text(config + "modded_woods.enabled", "Мебель из древесины других модов");
+        text(config + "modded_woods.styles", "Стили для древесины других модов");
+        text(config + "placement_preview", "Предпросмотр установки");
+        text(config + "preview_opacity", "Непрозрачность предпросмотра");
+        text(config + "safe_owner_only", "Сейфы открывает только владелец");
+        text(config + "village_workshop_weight", "Вес деревенской мастерской");
+        text(config + "world", "Мир");
+        text("config.waila.plugin_reikos_furniture.furniture", "Reiko's Furniture");
+
+        String container = "container.reikos_furniture.";
+        text(container + "easel", "Картина");
+        text(container + "easel.brush", "Кисть");
+        text(container + "easel.fill", "Заливка");
+        text(container + "easel.sign", "Подписать");
+        text(container + "easel.signing", "Дайте картине название. Подписанную картину нельзя изменить.");
+        text(container + "easel.title", "Название");
+        text(container + "furniture_workbench", "Мебельный верстак");
+        text(container + "furniture_workbench.cost", "Нужно досок: %s");
+        text(container + "mailbox", "Почтовый ящик игрока %s");
+        text(container + "mailbox.not_yours", "Только %s может читать почту из этого ящика. Отсюда можно отправить почту.");
+        text(container + "mailbox.send", "Отправить");
+        text(container + "mailbox.send_to", "Кому:");
+        text(container + "microwave", "Микроволновая печь");
+        text(container + "stove", "Кухонная плита");
+        text("emi.category.reikos_furniture.appliance", "Кухонная техника");
+        text("emi.category.reikos_furniture.carpentry", "Мебельный верстак");
+        text("entity.minecraft.villager.furniture_maker", "Мебельщик");
+        text("entity.minecraft.villager.reikos_furniture.furniture_maker", "Мебельщик");
+
+        String item = "item.reikos_furniture.";
+        text(item + "berry_ice_cream", "Ягодное мороженое");
+        text(item + "berry_muffin", "Ягодный маффин");
+        text(item + "canvas.by", "Автор: %s");
+        text(item + "canvas.tooltip", "Поставьте на мольберт, чтобы нарисовать картину");
+        text(item + "canvas.unfinished", "Незаконченная картина");
+        text(item + "chocolate_ice_cream", "Шоколадное мороженое");
+        text(item + "coffee", "Кофе");
+        text(item + "croissant", "Круассан");
+        text(item + "cupcake", "Капкейк");
+        text(item + "espresso", "Эспрессо");
+        text(item + "fruit_smoothie", "Фруктовый смузи");
+        text(item + "furniture_catalog", "Каталог мебели");
+        text(item + "furniture_catalog.tooltip", "Вся мебель по комнатам и стилям");
+        text(item + "hammer", "Мебельный молоток");
+        text(item + "hammer.tooltip", "Нажмите ПКМ по мебели, чтобы повернуть её (крадучись — в обратную сторону)");
+        text(item + "hot_cocoa", "Горячее какао");
+        text(item + "latte", "Латте");
+        text(item + "light_switch.tooltip", "Крадучись нажмите ПКМ по лампам, чтобы подключить их (подключено: %s)");
+        text(item + "melon_ice_cream", "Арбузное мороженое");
+        text(item + "moving_dolly", "Грузовая тележка");
+        text(item + "moving_dolly.carrying", "Груз: %s");
+        text(item + "moving_dolly.tooltip", "Нажмите ПКМ по мебели для хранения, чтобы перевезти её вместе с содержимым");
+        text(item + "popcorn", "Попкорн");
+        text(item + "room_blueprint", "Чертёж комнаты");
+        text(item + "room_blueprint.build",
+                "Нажмите ПКМ, чтобы построить (R поворачивает); крадучись нажмите ПКМ в воздух, чтобы очистить");
+        text(item + "room_blueprint.corner", "Первый угол: %s, %s, %s");
+        text(item + "room_blueprint.count", "%s× %s");
+        text(item + "room_blueprint.empty", "Нажмите ПКМ по двум углам, чтобы скопировать мебель между ними");
+        text(item + "room_blueprint.have", "(у вас %s)");
+        text(item + "room_blueprint.more", "…и ещё %s");
+        text(item + "room_blueprint.pieces", "Предметов: %s, размер: %s × %s, высота: %s");
+        text(item + "stain", "Морилка: %s");
+        text(item + "toast", "Тост");
+        text(item + "watering_can", "Лейка");
+        text(item + "watering_can.tooltip",
+                "Нажмите ПКМ по воде, раковине или ванне, чтобы наполнить лейку, затем по растениям, чтобы полить их (3×3)");
+        text(item + "watering_can.water", "Вода: %s/%s");
+        text("itemGroup.reikos_furniture", "Reiko's Furniture");
+        text("itemGroup.reikos_furniture.styles", "Reiko's Furniture: стили");
+        text("key.categories.reikos_furniture", "Reiko's Furniture");
+        text("key.reikos_furniture.turn", "Повернуть мебель");
+
+        String message = "message.reikos_furniture.";
+        text(message + "arcade_score", "Новый рекорд: %s!");
+        text(message + "bird_cage_empty", "Принесите попугая на плече, чтобы посадить его в клетку");
+        text(message + "blueprint_blocked", "%s: не хватило места.");
+        text(message + "blueprint_built", "Построено предметов: %s из %s.");
+        text(message + "blueprint_cleared", "Чертёж очищен");
+        text(message + "blueprint_copied", "Скопировано предметов: %s");
+        text(message + "blueprint_corner", "Первый угол задан: теперь нажмите ПКМ по противоположному углу");
+        text(message + "blueprint_empty", "В этой области нет мебели");
+        text(message + "blueprint_missing", "Не хватает: %s");
+        text(message + "blueprint_too_big", "Слишком большая область: максимальный размер чертежа по каждой оси — %s");
+        text(message + "clock_time", "Сейчас %s");
+        text(message + "dart_score", "Ваш результат: %s");
+        text(message + "dolly_no_room", "Здесь для этого нет места");
+        text(message + "dolly_not_empty", "Сначала выньте всё содержимое (сервер запрещает перевозить заполненные хранилища)");
+        text(message + "dolly_not_storage", "Тележка перевозит только мебель для хранения");
+        text(message + "dolly_not_yours", "Это не ваш сейф");
+        text(message + "hammer_cannot_turn", "Этот предмет нельзя повернуть молотком");
+        text(message + "hot_tub_empty", "Сначала наполните джакузи ведром воды");
+        text(message + "ladder_cannot_slide", "Здесь не на что опереться");
+        text(message + "lamp_linked", "Лампа подключена к выключателю (%s из %s)");
+        text(message + "lamp_unlinked", "Лампа отключена от выключателя (%s из %s)");
+        text(message + "laundry_busy", "Дождитесь окончания цикла");
+        text(message + "mail_no_mailbox", "У игрока %s нет почтового ящика");
+        text(message + "mail_nothing", "Положите то, что хотите отправить, в ячейки под именем");
+        text(message + "mail_partly_sent", "Почтовый ящик игрока %s полон: то, что не поместилось, осталось здесь");
+        text(message + "mail_received", "Вам пришла почта от игрока %s");
+        text(message + "mail_sent", "Отправлено игроку %s");
+        text(message + "mail_unknown_player", "Нет игрока с именем %s");
+        text(message + "projector_no_screen", "Перед объективом нет проекционного экрана");
+        text(message + "safe_locked", "Этот сейф принадлежит игроку %s");
+        text(message + "switch_full", "Этот выключатель уже управляет лампами: %s из %s");
+        text(message + "turned", "Мебель повёрнута на %s°");
+        text(message + "watering_can_empty", "Лейка пуста");
+        text(message + "workout_done", "Тренировка завершена: %s на минуту!");
+        text(message + "workout_progress", "Тренировка: %s%%");
+        text(message + "workout_rest", "Отдохните перед следующей тренировкой");
+        text("recipe.reikos_furniture.appliance_time", "Время: %s с");
+        text("recipe_category.reikos_furniture.appliance", "Кухонная техника");
+        text("recipe_category.reikos_furniture.carpentry", "Мебельный верстак");
+        text("reikos_furniture.configuration.title", "Настройки Reiko's Furniture");
+
+        String room = "room.reikos_furniture.";
+        text(room + "bar", "Домашний бар");
+        text(room + "bathroom", "Ванная");
+        text(room + "bedroom", "Спальня");
+        text(room + "cafe", "Кафе и пекарня");
+        text(room + "camping", "Кемпинг и хижина");
+        text(room + "decor", "Декор");
+        text(room + "dining", "Столовая");
+        text(room + "gameroom", "Игровая");
+        text(room + "garage", "Гараж");
+        text(room + "greenhouse", "Теплица и сад");
+        text(room + "gym", "Спорт и фитнес");
+        text(room + "holiday", "Праздники");
+        text(room + "kids", "Детская");
+        text(room + "kitchen", "Кухня");
+        text(room + "laundry", "Прачечная");
+        text(room + "library", "Библиотека");
+        text(room + "livingroom", "Гостиная");
+        text(room + "metal", "Медь и железо");
+        text(room + "music", "Музыкальная комната");
+        text(room + "nursery", "Комната малыша и хобби");
+        text(room + "office", "Кабинет");
+        text(room + "outdoor", "Двор");
+        text(room + "pets", "Уголок питомца");
+        text(room + "spa", "Спа и бассейн");
+        text(room + "stone", "Камень и бетон");
+        text(room + "studio", "Мастерская художника");
+        text(room + "theater", "Домашний кинотеатр");
+
+        String style = "style.reikos_furniture.";
+        text(style + "beach", "Пляжный стиль");
+        text(style + "futuristic", "Футуристический стиль");
+        text(style + "japanese", "Японский стиль");
+        text(style + "medieval", "Средневековый стиль");
+        text(style + "modern", "Современный стиль");
+        text(style + "royal", "Королевский стиль");
+        text(style + "rustic", "Деревенский стиль");
+        text(style + "victorian", "Викторианский стиль");
+
+        String sub = "subtitles.reikos_furniture.";
+        text(sub + "arcade_blip", "Игровой автомат пиликает");
+        text(sub + "basket_swish", "Мяч влетает в кольцо");
+        text(sub + "blender", "Блендер жужжит");
+        text(sub + "cash_register", "Касса звенит");
+        text(sub + "coffee_brewing", "Кофе варится");
+        text(sub + "doorbell", "Дверной звонок звенит");
+        text(sub + "dryer_running", "Сушильная машина крутится");
+        text(sub + "globe_spin", "Глобус вращается");
+        text(sub + "microwave_ding", "Микроволновка пищит");
+        text(sub + "oven_ding", "Таймер духовки звенит");
+        text(sub + "popcorn_popping", "Попкорн лопается");
+        text(sub + "pottery_wheel", "Гончарный круг вращается");
+        text(sub + "projector", "Проектор жужжит");
+        text(sub + "punch_thud", "Боксёрская груша глухо ухает");
+        text(sub + "sewing_machine", "Швейная машинка стрекочет");
+        text(sub + "sliding_door", "Раздвижная дверь скользит");
+        text(sub + "steam_hiss", "Пар в сауне шипит");
+        text(sub + "toaster_pop", "Тостер щёлкает");
+        text(sub + "toilet_flush", "Унитаз смывает");
+        text(sub + "toolbox_latch", "Защёлка ящика для инструментов щёлкает");
+        text(sub + "treadmill", "Беговая дорожка гудит");
+        text(sub + "tv_static", "Телевизор шипит");
+        text(sub + "washer_running", "Стиральная машина работает");
+        text(sub + "workbench_saw", "Пила пилит");
+
+        String tooltip = "tooltip.reikos_furniture.";
+        text(tooltip + "done_in", "Готово через %s с");
+        text(tooltip + "fish", "Рыбы: %s из %s");
+        text(tooltip + "growth", "Рост: %s из %s");
+        text(tooltip + "lamps", "Подключено ламп: %s");
+        text(tooltip + "mail", "Почта в ящике: %s");
+        text(tooltip + "owner", "Владелец: %s");
+        text(tooltip + "painting", "«%s», автор: %s");
+        text(tooltip + "progress", "Прогресс: %s%%");
+        text(adv + "fresh_from_the_oven.title", "С пылу с жару");
+        text(adv + "fresh_from_the_oven.description", "Испеките что-нибудь в духовке");
+        text(adv + "spa_day.title", "Банный день");
+        text(adv + "spa_day.description", "Расслабьтесь в бурлящем джакузи");
+        text(adv + "happy_camper.title", "Походное настроение");
+        text(adv + "happy_camper.description", "Поспите в палатке");
+        text(adv + "no_pain_no_gain.title", "Терпение и труд всё перетрут");
+        text(adv + "no_pain_no_gain.description", "Завершите тренировку на спортивном тренажёре");
+        text(adv + "master_plan.title", "Всё идёт по плану");
+        text(adv + "master_plan.description", "Постройте комнату по чертежу");
+
+        painting("big_wave", "Большая волна");
+        painting("cat", "Кошка");
+        painting("city_lights", "Огни города");
+        painting("fruit_bowl", "Ваза с фруктами");
+        painting("lighthouse", "Маяк");
+        painting("meadow", "Луг");
+        painting("mountains", "Горы");
+        painting("night_hills", "Ночные холмы");
+        painting("sailboat", "Парусник");
+        painting("shapes", "Фигуры");
+        painting("still_life", "Натюрморт");
+        painting("sunset", "Закат");
+    }
+
+    private void painting(String id, String title) {
+        text("painting.reikos_furniture." + id + ".title", title);
+        text("painting.reikos_furniture." + id + ".author", "Reiko's Furniture");
+    }
+
+    @Override
+    public String locale() {
+        return "ru_ru";
+    }
+
+    @Override
+    protected List<String> prepositions() {
+        return List.of("из ");
+    }
+
+    @Override
+    protected String[][] woods() {
+        return WOODS;
+    }
+
+    @Override
+    protected String[][] colors() {
+        return COLORS;
+    }
+
+    @Override
+    protected Map<Style, String[]> styles() {
+        return STYLES;
+    }
+}

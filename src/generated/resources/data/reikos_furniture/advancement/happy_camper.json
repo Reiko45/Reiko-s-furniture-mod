@@ -1,0 +1,58 @@
+{
+  "parent": "reikos_furniture:root",
+  "criteria": {
+    "slept_in_tent": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "block": {
+                  "blocks": [
+                    "reikos_furniture:white_tent",
+                    "reikos_furniture:orange_tent",
+                    "reikos_furniture:magenta_tent",
+                    "reikos_furniture:light_blue_tent",
+                    "reikos_furniture:yellow_tent",
+                    "reikos_furniture:lime_tent",
+                    "reikos_furniture:pink_tent",
+                    "reikos_furniture:gray_tent",
+                    "reikos_furniture:light_gray_tent",
+                    "reikos_furniture:cyan_tent",
+                    "reikos_furniture:purple_tent",
+                    "reikos_furniture:blue_tent",
+                    "reikos_furniture:brown_tent",
+                    "reikos_furniture:green_tent",
+                    "reikos_furniture:red_tent",
+                    "reikos_furniture:black_tent"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:slept_in_bed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.happy_camper.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:green_tent"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.happy_camper.title"
+    }
+  },
+  "requirements": [
+    [
+      "slept_in_tent"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

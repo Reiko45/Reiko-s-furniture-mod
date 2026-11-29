@@ -2,6 +2,8 @@ package com.reiko45.furniture.gametest;
 
 import com.reiko45.furniture.ReikosFurniture;
 import com.reiko45.furniture.bedroom.BedroomFurniture;
+import com.reiko45.furniture.cafe.CafeFurniture;
+import com.reiko45.furniture.camping.CampingFurniture;
 import com.reiko45.furniture.core.FurnitureTags;
 import com.reiko45.furniture.core.FurnitureWood;
 import com.reiko45.furniture.core.Room;
@@ -12,21 +14,27 @@ import com.reiko45.furniture.core.catalog.Catalog;
 import com.reiko45.furniture.core.catalog.CatalogEntries;
 import com.reiko45.furniture.core.item.FurnitureBlockItem;
 import com.reiko45.furniture.core.registry.ModItems;
+import com.reiko45.furniture.kitchen.appliance.ApplianceBlockEntity;
 import com.reiko45.furniture.styles.StyleFurniture;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 import net.minecraft.advancements.AdvancementHolder;
+import net.minecraft.advancements.CriteriaTriggers;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestAssertException;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CraftingInput;
 import net.minecraft.world.item.crafting.RecipeType;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 
@@ -65,6 +73,54 @@ public class AdvancementGameTests {
 
         FurnitureActionTrigger.award(player, FurnitureActionTrigger.PIANO);
         helper.assertTrue(player.getAdvancements().getOrStartProgress(piano).isDone(), "the piano advancement is done");
+        helper.succeed();
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY)
+    @SuppressWarnings("removal")
+    public static void newRoomActionsGrantTheirAdvancements(GameTestHelper helper) {
+        ServerPlayer player = helper.makeMockServerPlayerInLevel();
+        for (String[] pair : new String[][] {{FurnitureActionTrigger.SPA_DAY, "spa_day"}, {FurnitureActionTrigger.WORKOUT, "no_pain_no_gain"},
+                {FurnitureActionTrigger.BLUEPRINT, "master_plan"}}) {
+            AdvancementHolder holder = advancement(helper, pair[1]);
+            helper.assertFalse(player.getAdvancements().getOrStartProgress(holder).isDone(), pair[1] + " not done before");
+            FurnitureActionTrigger.award(player, pair[0]);
+            helper.assertTrue(player.getAdvancements().getOrStartProgress(holder).isDone(), pair[1] + " is done");
+        }
+        helper.succeed();
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY, timeoutTicks = 300)
+    @SuppressWarnings("removal")
+    public static void bakingCountsForTheCook(GameTestHelper helper) {
+        ServerPlayer player = helper.makeMockServerPlayerInLevel();
+        BlockPos pos = new BlockPos(2, 1, 2);
+        helper.setBlock(pos, CafeFurniture.OVEN.get());
+        ApplianceBlockEntity oven = (ApplianceBlockEntity) helper.getBlockEntity(pos);
+        for (Item ingredient : List.of(Items.WHEAT, Items.SUGAR, Items.EGG, Items.MILK_BUCKET)) {
+            oven.add(helper.getLevel(), new ItemStack(ingredient), player);
+        }
+        AdvancementHolder baked = advancement(helper, "fresh_from_the_oven");
+        helper.assertFalse(player.getAdvancements().getOrStartProgress(baked).isDone(), "not before it's done");
+        helper.succeedWhen(() -> helper.assertTrue(player.getAdvancements().getOrStartProgress(baked).isDone(), "baked"));
+    }
+
+    @GameTest(template = CoreGameTests.EMPTY)
+    @SuppressWarnings("removal")
+    public static void sleepingInATentMakesAHappyCamper(GameTestHelper helper) {
+        ServerPlayer player = helper.makeMockServerPlayerInLevel();
+        AdvancementHolder camper = advancement(helper, "happy_camper");
+        BlockPos bed = new BlockPos(1, 1, 1);
+        BlockPos tent = new BlockPos(4, 1, 4);
+        helper.setBlock(bed, Blocks.RED_BED);
+        helper.setBlock(tent, CampingFurniture.TENT.get(DyeColor.GREEN).get());
+        Vec3 inBed = Vec3.atBottomCenterOf(helper.absolutePos(bed)).add(0, 0.5625, 0);
+        player.setPos(inBed);
+        CriteriaTriggers.SLEPT_IN_BED.trigger(player);
+        helper.assertFalse(player.getAdvancements().getOrStartProgress(camper).isDone(), "a vanilla bed isn't a tent");
+        player.setPos(Vec3.atBottomCenterOf(helper.absolutePos(tent)).add(0, 0.5625, 0));
+        CriteriaTriggers.SLEPT_IN_BED.trigger(player);
+        helper.assertTrue(player.getAdvancements().getOrStartProgress(camper).isDone(), "slept in a tent");
         helper.succeed();
     }
 

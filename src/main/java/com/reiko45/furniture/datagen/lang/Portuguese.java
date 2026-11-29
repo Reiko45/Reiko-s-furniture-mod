@@ -288,6 +288,16 @@ public class Portuguese extends RomanceGrammar {
         text(adv + "a_fresh_coat.description", "Pinte de novo ou tinja um móvel");
         text(adv + "copper_age.title", "Idade do Cobre");
         text(adv + "copper_age.description", "Obtenha um móvel de cobre encerado");
+        text(adv + "fresh_from_the_oven.title", "Saído do Forno");
+        text(adv + "fresh_from_the_oven.description", "Asse algo em um forno");
+        text(adv + "spa_day.title", "Dia de Spa");
+        text(adv + "spa_day.description", "Relaxe em uma banheira de hidromassagem borbulhando");
+        text(adv + "happy_camper.title", "Campista Feliz");
+        text(adv + "happy_camper.description", "Durma em uma barraca");
+        text(adv + "no_pain_no_gain.title", "Sem Dor, Sem Ganho");
+        text(adv + "no_pain_no_gain.description", "Termine um treino em um aparelho de academia");
+        text(adv + "master_plan.title", "Plano Mestre");
+        text(adv + "master_plan.description", "Construa um cômodo a partir de uma planta de cômodo");
         text(adv + "tickling_the_ivories.title", "Ao Piano");
         text(adv + "tickling_the_ivories.description", "Toque uma nota em um piano");
         text(adv + "bullseye.title", "Na Mosca!");

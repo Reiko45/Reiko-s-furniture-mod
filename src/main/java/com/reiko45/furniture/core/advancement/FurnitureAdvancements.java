@@ -2,6 +2,9 @@ package com.reiko45.furniture.core.advancement;
 
 import com.reiko45.furniture.ReikosFurniture;
 import com.reiko45.furniture.bedroom.BedroomFurniture;
+import com.reiko45.furniture.cafe.CafeFurniture;
+import com.reiko45.furniture.camping.CampingFurniture;
+import com.reiko45.furniture.core.blueprint.Blueprints;
 import com.reiko45.furniture.core.FurnitureTags;
 import com.reiko45.furniture.core.FurnitureWood;
 import com.reiko45.furniture.core.Room;
@@ -22,10 +25,13 @@ import com.reiko45.furniture.material.CopperStage;
 import com.reiko45.furniture.material.MaterialData;
 import com.reiko45.furniture.material.MaterialFurniture;
 import com.reiko45.furniture.music.MusicFurniture;
+import com.reiko45.furniture.gym.GymFurniture;
 import com.reiko45.furniture.pets.PetFurniture;
+import com.reiko45.furniture.spa.SpaFurniture;
 import com.reiko45.furniture.studio.StudioFurniture;
 import com.reiko45.furniture.styles.StyleFurniture;
 import com.reiko45.furniture.theater.TheaterFurniture;
+import java.util.Arrays;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Optional;
@@ -37,10 +43,13 @@ import net.minecraft.advancements.AdvancementRewards;
 import net.minecraft.advancements.AdvancementType;
 import net.minecraft.advancements.CriteriaTriggers;
 import net.minecraft.advancements.Criterion;
+import net.minecraft.advancements.critereon.BlockPredicate;
 import net.minecraft.advancements.critereon.ConsumeItemTrigger;
 import net.minecraft.advancements.critereon.EntityPredicate;
 import net.minecraft.advancements.critereon.InventoryChangeTrigger;
 import net.minecraft.advancements.critereon.ItemPredicate;
+import net.minecraft.advancements.critereon.LocationPredicate;
+import net.minecraft.advancements.critereon.PlayerTrigger;
 import net.minecraft.advancements.critereon.StartRidingTrigger;
 import net.minecraft.advancements.critereon.TradeTrigger;
 import net.minecraft.core.HolderLookup;
@@ -53,6 +62,7 @@ import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.ItemLike;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.neoforged.neoforge.common.data.AdvancementProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
@@ -91,6 +101,11 @@ public class FurnitureAdvancements implements AdvancementProvider.AdvancementGen
         name("deck_the_halls", "Deck the Halls", "Light up a Christmas tree");
         name("a_fresh_coat", "A Fresh Coat", "Repaint or stain a piece of furniture");
         name("copper_age", "Copper Age", "Get a piece of waxed copper furniture");
+        name("fresh_from_the_oven", "Fresh from the Oven", "Bake something in an oven");
+        name("spa_day", "Spa Day", "Relax in a bubbling hot tub");
+        name("happy_camper", "Happy Camper", "Sleep in a tent");
+        name("no_pain_no_gain", "No Pain, No Gain", "Finish a workout on gym equipment");
+        name("master_plan", "Master Plan", "Build a room from a room blueprint");
     }
 
     private static void name(String id, String title, String description) {
@@ -174,6 +189,16 @@ public class FurnitureAdvancements implements AdvancementProvider.AdvancementGen
                 .get(CopperStage.WAXED).get(), AdvancementType.TASK, builder -> builder
                 .addCriterion("waxed", InventoryChangeTrigger.TriggerInstance.hasItems(ItemPredicate.Builder.item().of(
                         MaterialData.waxing().values().toArray(new ItemLike[0])))));
+        action(saver, "fresh_from_the_oven", "coffee_break", CafeFurniture.CROISSANT.get(), FurnitureActionTrigger.BAKE);
+        action(saver, "spa_day", "take_a_seat", SpaFurniture.HOT_TUB.get(), FurnitureActionTrigger.SPA_DAY);
+        Block[] tents = Arrays.stream(DyeColor.values()).map(color -> (Block) CampingFurniture.TENT.get(color).get()).toArray(Block[]::new);
+        save(saver, "happy_camper", "root", CampingFurniture.TENT.get(DyeColor.GREEN).get(), AdvancementType.TASK, builder -> builder
+                .addCriterion("slept_in_tent", CriteriaTriggers.SLEPT_IN_BED.createCriterion(new PlayerTrigger.TriggerInstance(
+                        Optional.of(EntityPredicate.wrap(EntityPredicate.Builder.entity().located(LocationPredicate.Builder.location()
+                                .setBlock(BlockPredicate.Builder.block().of(tents)))))))));
+        action(saver, "no_pain_no_gain", "root", GymFurniture.GOLD_TROPHY.get(), FurnitureActionTrigger.WORKOUT);
+        save(saver, "master_plan", "interior_designer", Blueprints.ROOM_BLUEPRINT.get(), AdvancementType.GOAL,
+                builder -> builder.addCriterion("built", FurnitureActionTrigger.TriggerInstance.action(FurnitureActionTrigger.BLUEPRINT)));
     }
 
     /** An advancement for doing something with furniture ({@link FurnitureActionTrigger}). */

@@ -3,6 +3,8 @@ package com.reiko45.furniture.villager;
 import com.google.common.collect.ImmutableSet;
 import com.reiko45.furniture.ReikosFurniture;
 import com.reiko45.furniture.bedroom.BedroomFurniture;
+import com.reiko45.furniture.cafe.CafeFurniture;
+import com.reiko45.furniture.camping.CampingFurniture;
 import com.reiko45.furniture.core.ColorSet;
 import com.reiko45.furniture.core.FurnitureWood;
 import com.reiko45.furniture.core.WoodSet;
@@ -12,10 +14,12 @@ import com.reiko45.furniture.core.registry.ModSounds;
 import com.reiko45.furniture.core.workbench.Workbench;
 import com.reiko45.furniture.dining.DiningFurniture;
 import com.reiko45.furniture.gameroom.GameRoomFurniture;
+import com.reiko45.furniture.gym.GymFurniture;
 import com.reiko45.furniture.holiday.HolidayFurniture;
 import com.reiko45.furniture.kitchen.KitchenFurniture;
 import com.reiko45.furniture.livingroom.LivingRoomFurniture;
 import com.reiko45.furniture.music.MusicFurniture;
+import com.reiko45.furniture.spa.SpaFurniture;
 import com.reiko45.furniture.studio.StudioFurniture;
 import java.util.List;
 import java.util.function.Function;
@@ -74,19 +78,24 @@ public final class FurnitureMaker {
                 buy(random -> randomWood(random).log(), 6, 16, 10),
                 sell(anyWood(LivingRoomFurniture.COFFEE_TABLE), 1, 3, 12, 5),
                 sell(anyColor(LivingRoomFurniture.RUG), 2, 2, 12, 5),
-                sell(anyWood(Mail.MAILBOX), 1, 3, 12, 5)));
+                sell(anyWood(Mail.MAILBOX), 1, 3, 12, 5),
+                sell(anyColor(CafeFurniture.BOOTH_SEAT), 1, 4, 12, 5)));
         // Journeyman
         trades.get(3).addAll(List.of(
                 buy(random -> BuiltInRegistries.ITEM.get(ResourceLocation.withDefaultNamespace(randomColor(random).getName() + "_wool")), 12, 16, 20),
                 sell(anyWood(LivingRoomFurniture.FLOOR_LAMP), 1, 4, 12, 10),
                 sell(anyWood(LivingRoomFurniture.BOOKSHELF), 1, 5, 12, 10),
-                sell(anyColor(StudioFurniture.VASE), 1, 2, 12, 10)));
+                sell(anyColor(StudioFurniture.VASE), 1, 2, 12, 10),
+                sell(anyColor(CampingFurniture.TENT), 1, 5, 12, 10),
+                sell(anyColor(SpaFurniture.SUN_LOUNGER), 1, 4, 12, 10)));
         // Expert
         trades.get(4).addAll(List.of(
                 sell(anyColor(LivingRoomFurniture.SOFA), 1, 6, 12, 15),
                 sell(anyWood(BedroomFurniture.BED), 1, 8, 12, 15),
                 sell(anyWood(MusicFurniture.RECORD_PLAYER), 1, 7, 12, 15),
-                sell(anyColor(HolidayFurniture.PRESENT), 1, 3, 12, 15)));
+                sell(anyColor(HolidayFurniture.PRESENT), 1, 3, 12, 15),
+                sell(random -> List.of(GymFurniture.GOLD_TROPHY, GymFurniture.SILVER_TROPHY, GymFurniture.BRONZE_TROPHY)
+                        .get(random.nextInt(3)).get(), 1, 6, 12, 15)));
         // Master
         trades.get(5).addAll(List.of(
                 sell(random -> LivingRoomFurniture.TV.get(), 1, 12, 12, 30),

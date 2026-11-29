@@ -39,6 +39,8 @@ public class TranslatedLanguageProvider extends LanguageProvider {
         Map<String, String> english = FurnitureLanguageProvider.english(output);
         Map<String, String> out = new LinkedHashMap<>();
         out.put(FurnitureLanguageProvider.OAK_WORD_KEY, grammar.oakWord());
+        out.put(FurnitureLanguageProvider.OAK_FORMS_KEY, String.join("|", grammar.oakForms()));
+        out.put(FurnitureLanguageProvider.MODDED_NAME_KEY, grammar.moddedPattern());
 
         for (WoodSet<?> set : FurnitureRegistry.woodSets()) {
             Grammar.Noun noun = grammar.noun(basePiece(set.piece(), set.style()));

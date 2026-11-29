@@ -1,10 +1,12 @@
 package com.reiko45.furniture.kitchen.appliance;
 
+import com.reiko45.furniture.core.advancement.FurnitureActionTrigger;
 import com.reiko45.furniture.core.config.FurnitureConfig;
 import com.reiko45.furniture.core.registry.ModRecipes;
 import com.reiko45.furniture.kitchen.KitchenFurniture;
 import java.util.List;
 import java.util.Optional;
+import java.util.UUID;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.NonNullList;
@@ -14,6 +16,7 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.ContainerHelper;
 import net.minecraft.world.Containers;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
@@ -30,6 +33,9 @@ public class ApplianceBlockEntity extends BlockEntity {
     private final NonNullList<ItemStack> items = NonNullList.withSize(SLOTS, ItemStack.EMPTY);
     private int progress;
     private int total;
+    /** Who put the last ingredient in, for the "Fresh from the Oven" advancement (not saved). */
+    @Nullable
+    private UUID cook;
 
     public ApplianceBlockEntity(BlockPos pos, BlockState state) {
         super(KitchenFurniture.APPLIANCE_BLOCK_ENTITY.get(), pos, state);
@@ -74,6 +80,7 @@ public class ApplianceBlockEntity extends BlockEntity {
         for (int i = 0; i < SLOTS; i++) {
             if (items.get(i).isEmpty()) {
                 items.set(i, stack.consumeAndReturn(1, entity));
+                cook = entity instanceof Player ? entity.getUUID() : null;
                 setChanged();
                 tryStart(level);
                 return true;
@@ -136,6 +143,9 @@ public class ApplianceBlockEntity extends BlockEntity {
                 appliance.items.set(i, ItemStack.EMPTY);
             }
             appliance.playSound(level, appliance.type().doneSound());
+            if (appliance.type() == ApplianceType.OVEN && appliance.cook != null && level.getServer() != null) {
+                FurnitureActionTrigger.award(level.getServer().getPlayerList().getPlayer(appliance.cook), FurnitureActionTrigger.BAKE);
+            }
         }
         appliance.progress = 0;
         level.setBlock(pos, state.setValue(ApplianceBlock.RUNNING, false), Block.UPDATE_ALL);

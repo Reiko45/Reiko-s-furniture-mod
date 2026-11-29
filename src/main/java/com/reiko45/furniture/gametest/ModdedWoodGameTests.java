@@ -59,10 +59,17 @@ public class ModdedWoodGameTests {
         helper.assertFalse(swappedRecipe.contains("oak"), "no oak left: " + swappedRecipe);
 
         helper.assertValueEqual(WoodResources.rename("oak_wardrobe_lower_open.json", FIR), "somemod_fir_wardrobe_lower_open.json", "file");
-        helper.assertValueEqual(WoodResources.rename("Oak Nightstand", "Oak", "Fir"), "Fir Nightstand", "name");
-        helper.assertValueEqual(WoodResources.rename("Mesita de noche de roble", "roble", "Fir"), "Mesita de noche de Fir", "Spanish name");
-        helper.assertValueEqual(WoodResources.rename("Rustikales Eichenholz-Bett", "Eichenholz", "Fir"), "Rustikales Fir-Bett",
+        helper.assertValueEqual(WoodResources.rename("Oak Nightstand", List.of("Oak"), "", "Fir"), "Fir Nightstand", "name");
+        helper.assertValueEqual(WoodResources.rename("Mesita de noche de roble", List.of("roble"), "", "Fir"), "Mesita de noche de Fir",
+                "Spanish name");
+        helper.assertValueEqual(WoodResources.rename("Rustikales Eichenholz-Bett", List.of("Eichenholz"), "", "Fir"), "Rustikales Fir-Bett",
                 "German name");
+        List<String> russianOak = List.of("дубовый", "дубовая", "дубовое", "дубовые");
+        helper.assertValueEqual(WoodResources.rename("Дубовая тумбочка", russianOak, "{piece} ({wood})", "Fir"), "Тумбочка (Fir)",
+                "Russian name");
+        helper.assertValueEqual(WoodResources.rename("Деревенская дубовая кровать", russianOak, "{piece} ({wood})", "Fir"),
+                "Деревенская кровать (Fir)", "Russian styled name");
+        helper.assertValueEqual(WoodResources.rename("Nightstand", List.of("Oak"), "", "Fir"), "Fir Nightstand", "no oak word");
         helper.assertValueEqual(WoodResources.translate("{\"name\": \"reikos_furniture:blocks/oak_desk\"}", FIR),
                 "{\"name\": \"reikos_furniture:blocks/somemod_fir_desk\"}", "loot table id");
         helper.succeed();

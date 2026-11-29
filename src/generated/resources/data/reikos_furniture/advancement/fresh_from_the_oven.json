@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:coffee_break",
+  "criteria": {
+    "bake": {
+      "conditions": {
+        "action": "bake"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.fresh_from_the_oven.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:croissant"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.fresh_from_the_oven.title"
+    }
+  },
+  "requirements": [
+    [
+      "bake"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

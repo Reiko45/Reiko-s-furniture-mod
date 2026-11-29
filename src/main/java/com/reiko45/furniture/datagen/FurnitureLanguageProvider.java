@@ -26,6 +26,9 @@ public class FurnitureLanguageProvider extends LanguageProvider {
 
     /** Key holding the word for oak as it appears in names; modded woods swap it for their own name. */
     public static final String OAK_WORD_KEY = "reikos_furniture.wood.oak";
+    /** Every form of the oak word, separated by |, and the pattern for modded wood names (see Grammar). */
+    public static final String OAK_FORMS_KEY = "reikos_furniture.wood.oak_forms";
+    public static final String MODDED_NAME_KEY = "reikos_furniture.wood.modded_name";
 
     public FurnitureLanguageProvider(PackOutput output) {
         super(output, ReikosFurniture.MODID, "en_us");
@@ -47,6 +50,8 @@ public class FurnitureLanguageProvider extends LanguageProvider {
     protected void addTranslations() {
         add("itemGroup.reikos_furniture", "Reiko's Furniture");
         add(OAK_WORD_KEY, "Oak");
+        add(OAK_FORMS_KEY, "Oak");
+        add(MODDED_NAME_KEY, "");
         for (Room room : Room.values()) {
             add(room.translationKey(), room.displayName());
         }

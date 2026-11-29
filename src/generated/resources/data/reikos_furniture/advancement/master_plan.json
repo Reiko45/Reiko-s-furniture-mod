@@ -1,0 +1,30 @@
+{
+  "parent": "reikos_furniture:interior_designer",
+  "criteria": {
+    "built": {
+      "conditions": {
+        "action": "blueprint"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.master_plan.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:room_blueprint"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.master_plan.title"
+    }
+  },
+  "requirements": [
+    [
+      "built"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

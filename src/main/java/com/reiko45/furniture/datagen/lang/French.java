@@ -288,6 +288,16 @@ public class French extends RomanceGrammar {
         text(adv + "a_fresh_coat.description", "Changez la couleur ou teintez un meuble");
         text(adv + "copper_age.title", "L'âge du cuivre");
         text(adv + "copper_age.description", "Obtenez un meuble en cuivre ciré");
+        text(adv + "fresh_from_the_oven.title", "Tout chaud sorti du four");
+        text(adv + "fresh_from_the_oven.description", "Faites cuire quelque chose au four");
+        text(adv + "spa_day.title", "Journée spa");
+        text(adv + "spa_day.description", "Détendez-vous dans un jacuzzi bouillonnant");
+        text(adv + "happy_camper.title", "Campeur heureux");
+        text(adv + "happy_camper.description", "Dormez sous une tente");
+        text(adv + "no_pain_no_gain.title", "On n'a rien sans rien");
+        text(adv + "no_pain_no_gain.description", "Terminez une séance sur un appareil de sport");
+        text(adv + "master_plan.title", "Un plan parfait");
+        text(adv + "master_plan.description", "Construisez une pièce à partir d'un plan de pièce");
         text(adv + "tickling_the_ivories.title", "Pianiste");
         text(adv + "tickling_the_ivories.description", "Jouez une note sur un piano");
         text(adv + "bullseye.title", "Dans le mille !");

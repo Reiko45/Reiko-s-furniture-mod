@@ -299,6 +299,16 @@ public class German extends Grammar {
         text(adv + "a_fresh_coat.description", "Streiche ein Möbelstück um oder beize es");
         text(adv + "copper_age.title", "Kupferzeit");
         text(adv + "copper_age.description", "Besorge dir ein gewachstes Kupfermöbel");
+        text(adv + "fresh_from_the_oven.title", "Frisch aus dem Ofen");
+        text(adv + "fresh_from_the_oven.description", "Backe etwas in einem Backofen");
+        text(adv + "spa_day.title", "Wellnesstag");
+        text(adv + "spa_day.description", "Entspanne dich in einem sprudelnden Whirlpool");
+        text(adv + "happy_camper.title", "Glücklicher Camper");
+        text(adv + "happy_camper.description", "Schlafe in einem Zelt");
+        text(adv + "no_pain_no_gain.title", "Ohne Fleiß kein Preis");
+        text(adv + "no_pain_no_gain.description", "Beende ein Training an einem Fitnessgerät");
+        text(adv + "master_plan.title", "Der große Plan");
+        text(adv + "master_plan.description", "Baue einen Raum nach einem Raumbauplan");
         text(adv + "tickling_the_ivories.title", "In die Tasten");
         text(adv + "tickling_the_ivories.description", "Spiele eine Note auf einem Klavier");
         text(adv + "bullseye.title", "Volltreffer!");

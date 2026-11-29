@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:root",
+  "criteria": {
+    "workout": {
+      "conditions": {
+        "action": "workout"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.no_pain_no_gain.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:gold_trophy"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.no_pain_no_gain.title"
+    }
+  },
+  "requirements": [
+    [
+      "workout"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

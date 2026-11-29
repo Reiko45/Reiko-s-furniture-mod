@@ -21,10 +21,15 @@ import com.reiko45.furniture.studio.StudioData;
 import com.reiko45.furniture.holiday.HolidayData;
 import com.reiko45.furniture.material.MaterialData;
 import com.reiko45.furniture.styles.StyleData;
+import com.reiko45.furniture.datagen.lang.Chinese;
 import com.reiko45.furniture.datagen.lang.French;
 import com.reiko45.furniture.datagen.lang.German;
 import com.reiko45.furniture.datagen.lang.Grammar;
+import com.reiko45.furniture.datagen.lang.Italian;
+import com.reiko45.furniture.datagen.lang.Japanese;
+import com.reiko45.furniture.datagen.lang.Polish;
 import com.reiko45.furniture.datagen.lang.Portuguese;
+import com.reiko45.furniture.datagen.lang.Russian;
 import com.reiko45.furniture.datagen.lang.Spanish;
 import com.reiko45.furniture.datagen.lang.TranslatedLanguageProvider;
 import com.reiko45.furniture.core.catalog.CatalogData;
@@ -99,7 +104,8 @@ public final class DataGenerators {
 
         generator.addProvider(event.includeClient(), new FurnitureBlockStateProvider(output, files));
         generator.addProvider(event.includeClient(), new FurnitureLanguageProvider(output));
-        for (Grammar language : List.of(new Spanish(), new French(), new German(), new Portuguese())) {
+        for (Grammar language : List.of(new Spanish(), new French(), new German(), new Portuguese(), new Italian(), new Polish(),
+                new Russian(), new Japanese(), new Chinese())) {
             generator.addProvider(event.includeClient(), new TranslatedLanguageProvider(output, language));
         }
         generator.addProvider(event.includeClient(), new FurnitureSoundsProvider(output, files));

@@ -38,6 +38,9 @@ public final class WoodResources {
     private static final String OAK_PREFIX = "oak_";
     /** The lang key with the language's word for oak (see FurnitureLanguageProvider.OAK_WORD_KEY). */
     static final String OAK_WORD_KEY = "reikos_furniture.wood.oak";
+    /** Every form of the oak word (separated by |), and the pattern for modded names ("" to swap the word in place). */
+    static final String OAK_FORMS_KEY = "reikos_furniture.wood.oak_forms";
+    static final String MODDED_NAME_KEY = "reikos_furniture.wood.modded_name";
 
     private WoodResources() {
     }
@@ -79,9 +82,31 @@ public final class WoodResources {
     }
 
     /** "Oak Nightstand" becomes "Fir Nightstand": the first {@code oakWord} is replaced (or the name is prefixed). */
-    public static String rename(String oakName, String oakWord, String displayName) {
-        int at = oakName.indexOf(oakWord);
-        return at < 0 ? displayName + " " + oakName : oakName.substring(0, at) + displayName + oakName.substring(at + oakWord.length());
+    /**
+     * The name of a piece in another wood, from its oak name: the (longest) oak form found is swapped for
+     * the wood's name; or, with a {@code pattern}, taken out and the rest put in the pattern
+     * ("Дубовая тумбочка" becomes "Тумбочка (Fir)"). Without an oak form, the wood's name goes in front.
+     */
+    public static String rename(String oakName, List<String> oakForms, String pattern, String wood) {
+        String lower = oakName.toLowerCase(java.util.Locale.ROOT);
+        String found = null;
+        int at = -1;
+        for (String form : oakForms) {
+            int index = form.isEmpty() ? -1 : lower.indexOf(form.toLowerCase(java.util.Locale.ROOT));
+            if (index >= 0 && (found == null || form.length() > found.length())) {
+                found = form;
+                at = index;
+            }
+        }
+        if (found == null) {
+            return wood + " " + oakName;
+        }
+        if (pattern.isEmpty()) {
+            return oakName.substring(0, at) + wood + oakName.substring(at + found.length());
+        }
+        String piece = (oakName.substring(0, at) + oakName.substring(at + found.length())).trim().replaceAll("\\s+", " ");
+        piece = piece.isEmpty() ? piece : piece.substring(0, 1).toUpperCase(java.util.Locale.ROOT) + piece.substring(1);
+        return pattern.replace("{piece}", piece).replace("{wood}", wood);
     }
 
     /** Builds every file of the pack for one side (client resources or server data). */
@@ -155,16 +180,18 @@ public final class WoodResources {
      * (stored under {@link #OAK_WORD_KEY}) is swapped for the modded wood's name, so "Oak Nightstand"
      * becomes "Fir Nightstand" and "Mesita de noche de roble" becomes "Mesita de noche de Fir".
      */
-    static byte[] lang(String json, List<Swap> swaps) {
+    public static byte[] lang(String json, List<Swap> swaps) {
         JsonObject names = JsonParser.parseString(json).getAsJsonObject();
         JsonObject out = new JsonObject();
         String oak = "block.reikos_furniture." + OAK_PREFIX;
         String oakWord = names.has(OAK_WORD_KEY) ? names.get(OAK_WORD_KEY).getAsString() : "Oak";
+        List<String> oakForms = List.of((names.has(OAK_FORMS_KEY) ? names.get(OAK_FORMS_KEY).getAsString() : oakWord).split("\\|"));
+        String pattern = names.has(MODDED_NAME_KEY) ? names.get(MODDED_NAME_KEY).getAsString() : "";
         for (Map.Entry<String, JsonElement> entry : names.entrySet()) {
             if (entry.getKey().startsWith(oak) && ModdedWoods.includes(entry.getKey().substring(oak.length()))) {
                 for (Swap swap : swaps) {
                     out.addProperty("block.reikos_furniture." + swap.woodId() + "_" + entry.getKey().substring(oak.length()),
-                            rename(entry.getValue().getAsString(), oakWord, swap.displayName()));
+                            rename(entry.getValue().getAsString(), oakForms, pattern, swap.displayName()));
                 }
             }
         }

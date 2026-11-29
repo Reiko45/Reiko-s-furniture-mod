@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:take_a_seat",
+  "criteria": {
+    "spa_day": {
+      "conditions": {
+        "action": "spa_day"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.spa_day.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:hot_tub"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.spa_day.title"
+    }
+  },
+  "requirements": [
+    [
+      "spa_day"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

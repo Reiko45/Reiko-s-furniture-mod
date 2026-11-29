@@ -290,6 +290,16 @@ public class Spanish extends RomanceGrammar {
         text(adv + "a_fresh_coat.description", "Cambia el color o tiñe un mueble");
         text(adv + "copper_age.title", "Edad del cobre");
         text(adv + "copper_age.description", "Consigue un mueble de cobre encerado");
+        text(adv + "fresh_from_the_oven.title", "Recién salido del horno");
+        text(adv + "fresh_from_the_oven.description", "Hornea algo en un horno");
+        text(adv + "spa_day.title", "Día de spa");
+        text(adv + "spa_day.description", "Relájate en un jacuzzi con burbujas");
+        text(adv + "happy_camper.title", "Campista feliz");
+        text(adv + "happy_camper.description", "Duerme en una tienda de campaña");
+        text(adv + "no_pain_no_gain.title", "Sin dolor no hay gloria");
+        text(adv + "no_pain_no_gain.description", "Termina un entrenamiento en un aparato de gimnasio");
+        text(adv + "master_plan.title", "Plan maestro");
+        text(adv + "master_plan.description", "Construye una habitación con un plano de habitación");
         text(adv + "tickling_the_ivories.title", "Al piano");
         text(adv + "tickling_the_ivories.description", "Toca una nota en un piano");
         text(adv + "bullseye.title", "¡En el blanco!");
