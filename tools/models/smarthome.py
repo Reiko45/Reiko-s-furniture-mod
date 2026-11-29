@@ -8,13 +8,13 @@ TEX = {"frame": "minecraft:block/white_concrete", "screen": "reikos_furniture:bl
 
 # ---- Control panel: a flat touch screen on the wall -------------------------------------------------
 write(ROOM, "control_panel", [Box((3, 3, 15), (13, 13, 16), "#frame"),
-                              Box((3.5, 3.5, 14.75), (12.5, 12.5, 15), "#screen", glow=True)], TEX, particle="#frame")
+                              Box((3.5, 3.5, 14.75), (12.5, 12.5, 15), "#screen", glow=True, uvs={"north": [0, 0, 16, 16]})], TEX, particle="#frame")
 
 
 # ---- Lamp timer: a small box with a clock display and a light that shows whether it is "on" --------
 def timer(on):
     return [Box((5, 4, 15), (11, 12, 16), "#frame"),
-            Box((5.5, 7, 14.75), (10.5, 11, 15), "#display", glow=True),
+            Box((5.5, 8, 14.75), (10.5, 10.5, 15), "#display", glow=True, uvs={"north": [1, 4, 15, 11]}),
             Box((7.5, 4.75, 14.5), (8.5, 5.75, 15), "#green" if on else "#dark", glow=on)]
 
 
