@@ -1,0 +1,20 @@
+{
+  "type": "reikos_furniture:appliance",
+  "appliance": "oven",
+  "ingredients": [
+    {
+      "item": "minecraft:pumpkin"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:pumpkin_pie"
+  },
+  "time": 120
+}

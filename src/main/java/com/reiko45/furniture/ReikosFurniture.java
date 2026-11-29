@@ -103,6 +103,7 @@ public class ReikosFurniture {
         StudioFurniture.init();
         HolidayFurniture.init();
         MaterialFurniture.init();
+        com.reiko45.furniture.cafe.CafeFurniture.init();
         StyleFurniture.init();
         Workbench.init();
         Tools.init();

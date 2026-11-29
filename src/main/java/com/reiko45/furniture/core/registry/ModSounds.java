@@ -31,6 +31,12 @@ public final class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> POPCORN_POPPING = register("popcorn_popping");
     public static final DeferredHolder<SoundEvent, SoundEvent> POTTERY_WHEEL = register("pottery_wheel");
     public static final DeferredHolder<SoundEvent, SoundEvent> SEWING_MACHINE = register("sewing_machine");
+    public static final DeferredHolder<SoundEvent, SoundEvent> OVEN_DING = register("oven_ding");
+    public static final DeferredHolder<SoundEvent, SoundEvent> CASH_REGISTER = register("cash_register");
+    public static final DeferredHolder<SoundEvent, SoundEvent> STEAM_HISS = register("steam_hiss");
+    public static final DeferredHolder<SoundEvent, SoundEvent> TREADMILL = register("treadmill");
+    public static final DeferredHolder<SoundEvent, SoundEvent> PUNCH_THUD = register("punch_thud");
+    public static final DeferredHolder<SoundEvent, SoundEvent> BASKET_SWISH = register("basket_swish");
 
     /** English subtitles, keyed by sound name. */
     public static final java.util.Map<String, String> SUBTITLES = java.util.Map.ofEntries(
@@ -51,7 +57,13 @@ public final class ModSounds {
             java.util.Map.entry("projector", "Projector whirs"),
             java.util.Map.entry("popcorn_popping", "Popcorn pops"),
             java.util.Map.entry("pottery_wheel", "Pottery wheel spins"),
-            java.util.Map.entry("sewing_machine", "Sewing machine rattles"));
+            java.util.Map.entry("sewing_machine", "Sewing machine rattles"),
+            java.util.Map.entry("oven_ding", "Oven timer dings"),
+            java.util.Map.entry("cash_register", "Cash register rings"),
+            java.util.Map.entry("steam_hiss", "Sauna steam hisses"),
+            java.util.Map.entry("treadmill", "Treadmill whirs"),
+            java.util.Map.entry("punch_thud", "Punching bag thuds"),
+            java.util.Map.entry("basket_swish", "Basket swishes"));
 
     private ModSounds() {
     }

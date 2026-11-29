@@ -696,6 +696,67 @@ def room_blueprint():
     save(sheet(True), "item/room_blueprint_filled.png")
 
 
+def cafe_foods():
+    """Pastries from the oven and ice cream cones from the ice cream maker."""
+
+    def canvas():
+        img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+        return img, img.load()
+
+    def put(px, x, y, c):
+        if 0 <= x < 16 and 0 <= y < 16:
+            px[x, y] = c + (255,)
+
+    # Croissant: a golden crescent, darker along the folds.
+    img, px = canvas()
+    gold, light, dark = (0xD8, 0x96, 0x3C), (0xF0, 0xC0, 0x6A), (0x9C, 0x5E, 0x22)
+    for x in range(1, 15):
+        arch = int(round(3.5 * (1 - ((x - 7.5) / 7.0) ** 2)))
+        top, bottom = 10 - arch, 13 - arch // 2
+        for y in range(top, bottom + 1):
+            c = light if y == top else dark if y == bottom else gold
+            if x in (4, 7, 10) and y > top:
+                c = dark
+            put(px, x, y, c)
+    save(img, "item/croissant.png")
+
+    def cupcake(frosting, frosting_dark, topping):
+        img, px = canvas()
+        wrapper, wrapper_dark = (0xE0, 0x6C, 0x8C), (0xA8, 0x44, 0x64)
+        for y in range(9, 15):  # the paper cup, wider at the top
+            inset = (y - 9) // 3
+            for x in range(4 + inset, 12 - inset):
+                put(px, x, y, wrapper_dark if (x + y) % 2 else wrapper)
+        for y, (x1, x2) in ((8, (3, 13)), (7, (4, 12)), (6, (4, 12)), (5, (5, 11)), (4, (6, 10))):
+            for x in range(x1, x2):
+                put(px, x, y, frosting if (x + y) % 3 else frosting_dark)
+        for x, y in topping:
+            put(px, x, y, (0xC0, 0x18, 0x28))
+        return img
+
+    save(cupcake((0x6A, 0x40, 0x26), (0x4A, 0x2A, 0x18), ((8, 3),)), "item/cupcake.png")
+    muffin = cupcake((0xC8, 0x92, 0x52), (0xA8, 0x72, 0x3A), ((5, 7), (8, 5), (10, 7), (7, 7)))
+    save(muffin, "item/berry_muffin.png")
+
+    def ice_cream(scoop, scoop_dark, name):
+        img, px = canvas()
+        cone, cone_dark = (0xD8, 0xA0, 0x5A), (0xA8, 0x70, 0x34)
+        for y in range(8, 15):  # the cone, narrowing to a point
+            half = (15 - y) // 2
+            for x in range(8 - half - 1, 8 + half + 1):
+                put(px, x, y, cone_dark if (x + y) % 2 else cone)
+        for y in range(2, 9):  # the scoop
+            for x in range(4, 12):
+                if (x - 7.5) ** 2 + (y - 5.5) ** 2 <= 13:
+                    put(px, x, y, scoop_dark if y >= 7 or x == 11 else scoop)
+        put(px, 6, 3, tuple(min(255, c + 60) for c in scoop))
+        save(img, f"item/{name}.png")
+
+    ice_cream((0x7A, 0x4A, 0x2C), (0x58, 0x32, 0x1C), "chocolate_ice_cream")
+    ice_cream((0xE8, 0x5A, 0x78), (0xB8, 0x3A, 0x58), "berry_ice_cream")
+    ice_cream((0x8C, 0xD8, 0x6A), (0x5E, 0xA8, 0x44), "melon_ice_cream")
+
+
 # ---- Paintings ---------------------------------------------------------------------------------
 
 PAINTINGS = {  # name: (width, height) in blocks
@@ -1359,6 +1420,7 @@ if __name__ == "__main__":
     tool_items()
     watering_can()
     room_blueprint()
+    cafe_foods()
     theater()
     canvas_linen()
     holiday_lights()

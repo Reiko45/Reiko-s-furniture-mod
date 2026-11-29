@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "S": {
+      "item": "minecraft:acacia_slab"
+    }
+  },
+  "pattern": [
+    "N  ",
+    "SSS",
+    "N N"
+  ],
+  "result": {
+    "count": 2,
+    "id": "reikos_furniture:acacia_bistro_chair"
+  }
+}

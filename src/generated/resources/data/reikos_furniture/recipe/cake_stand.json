@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "Q": {
+      "item": "minecraft:white_terracotta"
+    }
+  },
+  "pattern": [
+    " G ",
+    "GQG",
+    " Q "
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:cake_stand"
+  }
+}

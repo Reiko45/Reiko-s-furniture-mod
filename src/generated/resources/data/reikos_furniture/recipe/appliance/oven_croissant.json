@@ -1,0 +1,20 @@
+{
+  "type": "reikos_furniture:appliance",
+  "appliance": "oven",
+  "ingredients": [
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "minecraft:milk_bucket"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "reikos_furniture:croissant"
+  },
+  "time": 120
+}

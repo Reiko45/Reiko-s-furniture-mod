@@ -235,6 +235,67 @@ def sewing_machine(rnd):
     return out * env(n, 0.03, 0.15)
 
 
+def oven_ding():
+    """A kitchen timer bell: one bright strike that rings out."""
+    tt = t(1.4)
+    bell = sum(a * np.sin(2 * np.pi * f * tt) * np.exp(-tt * d) for f, a, d in ((1568, 1.0, 3.0), (3136, 0.35, 5.0), (4700, 0.15, 8.0)))
+    return bell * env(len(tt), 0.002, 0.2)
+
+
+def cash_register(rnd):
+    """The drawer rattles out, then the bell rings twice: ka-ching."""
+    n = int(RATE * 1.1)
+    out = np.zeros(n)
+    slide = int(RATE * 0.18)
+    out[:slide] += lowpass(rnd.standard_normal(slide), 2500) * np.linspace(0.6, 0.2, slide)
+    tt = t(1.1)
+    for start, f in ((0.16, 2100), (0.24, 2800)):
+        k = int(RATE * start)
+        m = n - k
+        out[k:] += (np.sin(2 * np.pi * f * tt[:m]) + 0.4 * np.sin(2 * np.pi * f * 2.7 * tt[:m])) * np.exp(-tt[:m] * 6) * 0.6
+    return out * env(n, 0.005, 0.15)
+
+
+def steam_hiss(rnd):
+    """Water on hot stones: a sharp hiss that swells and dies away."""
+    n = int(RATE * 2.2)
+    noise = rnd.standard_normal(n)
+    hiss = noise - lowpass(noise, 2500)
+    shape = np.minimum(1.0, t(2.2) * 12) * np.exp(-t(2.2) * 1.6)
+    return hiss * shape * 0.8
+
+
+def treadmill(rnd):
+    """The motor hum and the belt, with steady footfalls."""
+    n = int(RATE * 2.5)
+    tt = t(2.5)
+    out = np.sin(2 * np.pi * 95 * tt) * 0.25 + lowpass(rnd.standard_normal(n), 600) * 0.2
+    step = int(RATE * 0.36)
+    for start in range(0, n - 3000, step):
+        thump = np.sin(2 * np.pi * 70 * tt[:3000]) * np.exp(-tt[:3000] * 40)
+        out[start:start + 3000] += thump * 0.7
+    return out * env(n, 0.1, 0.3)
+
+
+def punch_thud(rnd):
+    """A fist into a heavy bag: a dull low thump with a slap on top."""
+    tt = t(0.35)
+    n = len(tt)
+    thump = np.sin(2 * np.pi * 75 * tt) * np.exp(-tt * 18)
+    slap = lowpass(rnd.standard_normal(n), 1800) * np.exp(-tt * 60) * 0.6
+    return (thump + slap) * env(n, 0.001, 0.05)
+
+
+def basket_swish(rnd):
+    """A ball dropping through a net: a soft swish that sweeps down."""
+    n = int(RATE * 0.5)
+    noise = rnd.standard_normal(n)
+    low = lowpass(noise, 1200)
+    high = noise - lowpass(noise, 3000)
+    mix = np.linspace(1.0, 0.0, n)
+    return (high * mix + low * (1 - mix)) * np.sin(np.pi * np.linspace(0, 1, n)) * 0.7
+
+
 def toolbox_latch():
     tt = t(0.25)
     click = np.zeros(len(tt))
@@ -265,4 +326,10 @@ if __name__ == "__main__":
     write("popcorn_popping", popcorn_popping(rnd), 0.6)
     write("pottery_wheel", pottery_wheel(rnd), 0.5)
     write("sewing_machine", sewing_machine(rnd), 0.5)
+    write("oven_ding", oven_ding(), 0.6)
+    write("cash_register", cash_register(rnd), 0.6)
+    write("steam_hiss", steam_hiss(rnd), 0.5)
+    write("treadmill", treadmill(rnd), 0.5)
+    write("punch_thud", punch_thud(rnd), 0.7)
+    write("basket_swish", basket_swish(rnd), 0.6)
     print("sounds written to", os.path.normpath(OUT))

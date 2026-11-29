@@ -24,7 +24,8 @@ public enum Room {
     STUDIO("studio", "Art Studio"),
     HOLIDAY("holiday", "Holidays"),
     STONE("stone", "Stone & Concrete"),
-    METAL("metal", "Copper & Iron");
+    METAL("metal", "Copper & Iron"),
+    CAFE("cafe", "Café & Bakery");
 
     private final String id;
     private final String displayName;

@@ -77,6 +77,7 @@ public final class DataGenerators {
             new StudioData(),
             new HolidayData(),
             new MaterialData(),
+            new com.reiko45.furniture.cafe.CafeData(),
             new StyleData(),
             new CatalogData(),
             new LightingData(),

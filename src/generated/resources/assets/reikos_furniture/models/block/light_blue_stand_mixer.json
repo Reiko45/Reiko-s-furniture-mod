@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/cafe/stand_mixer",
+  "textures": {
+    "color": "minecraft:block/light_blue_concrete"
+  }
+}

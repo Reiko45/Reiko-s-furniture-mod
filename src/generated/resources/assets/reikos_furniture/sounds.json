@@ -5,11 +5,23 @@
     ],
     "subtitle": "subtitles.reikos_furniture.arcade_blip"
   },
+  "basket_swish": {
+    "sounds": [
+      "reikos_furniture:basket_swish"
+    ],
+    "subtitle": "subtitles.reikos_furniture.basket_swish"
+  },
   "blender": {
     "sounds": [
       "reikos_furniture:blender"
     ],
     "subtitle": "subtitles.reikos_furniture.blender"
+  },
+  "cash_register": {
+    "sounds": [
+      "reikos_furniture:cash_register"
+    ],
+    "subtitle": "subtitles.reikos_furniture.cash_register"
   },
   "coffee_brewing": {
     "sounds": [
@@ -41,6 +53,12 @@
     ],
     "subtitle": "subtitles.reikos_furniture.microwave_ding"
   },
+  "oven_ding": {
+    "sounds": [
+      "reikos_furniture:oven_ding"
+    ],
+    "subtitle": "subtitles.reikos_furniture.oven_ding"
+  },
   "popcorn_popping": {
     "sounds": [
       "reikos_furniture:popcorn_popping"
@@ -59,6 +77,12 @@
     ],
     "subtitle": "subtitles.reikos_furniture.projector"
   },
+  "punch_thud": {
+    "sounds": [
+      "reikos_furniture:punch_thud"
+    ],
+    "subtitle": "subtitles.reikos_furniture.punch_thud"
+  },
   "sewing_machine": {
     "sounds": [
       "reikos_furniture:sewing_machine"
@@ -70,6 +94,12 @@
       "reikos_furniture:sliding_door"
     ],
     "subtitle": "subtitles.reikos_furniture.sliding_door"
+  },
+  "steam_hiss": {
+    "sounds": [
+      "reikos_furniture:steam_hiss"
+    ],
+    "subtitle": "subtitles.reikos_furniture.steam_hiss"
   },
   "toaster_pop": {
     "sounds": [
@@ -88,6 +118,12 @@
       "reikos_furniture:toolbox_latch"
     ],
     "subtitle": "subtitles.reikos_furniture.toolbox_latch"
+  },
+  "treadmill": {
+    "sounds": [
+      "reikos_furniture:treadmill"
+    ],
+    "subtitle": "subtitles.reikos_furniture.treadmill"
   },
   "tv_static": {
     "sounds": [

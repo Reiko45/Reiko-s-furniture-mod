@@ -324,6 +324,16 @@ public class FurnitureBlockStateProvider extends BlockStateProvider {
         }
     }
 
+    /** A colored model from a template that uses {@code #<variable>} for the color's texture (concrete, terracotta...). */
+    public BlockModelBuilder colorModel(String name, ResourceLocation template, String variable, ResourceLocation texture) {
+        return models().withExistingParent(name, template).texture(variable, texture);
+    }
+
+    /** The concrete texture of a color, for painted pieces. */
+    public static ResourceLocation concreteTexture(DyeColor color) {
+        return ResourceLocation.withDefaultNamespace("block/" + color.getName() + "_concrete");
+    }
+
     /** Creates {@code <color>_<suffix>} from a template, filling in {@code #wool}. */
     public BlockModelBuilder woolModel(String name, ResourceLocation template, DyeColor color) {
         return models().withExistingParent(name, template).texture("wool", woolTexture(color));

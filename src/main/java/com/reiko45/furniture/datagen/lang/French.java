@@ -108,6 +108,12 @@ public class French extends RomanceGrammar {
         noun("concrete_counter", "Plan de travail en béton", M);
         noun("concrete_planter", "Jardinière en béton", F);
         noun("mailbox", "Boîte aux lettres", F);
+        noun("cake_display_case", "Vitrine à gâteaux", F);
+        noun("bakery_shelf", "Étagère à pain", F);
+        noun("booth_seat", "Banquette", F);
+        noun("bistro_table", "Table bistrot", F);
+        noun("bistro_chair", "Chaise bistrot", F);
+        noun("stand_mixer", "Robot pâtissier", M);
         noun("armchair", "Fauteuil", M);
         noun("baby_mobile", "Mobile pour bébé", M);
         noun("bar_stool", "Tabouret de bar", M);
@@ -162,6 +168,10 @@ public class French extends RomanceGrammar {
         single("pottery_wheel", "Tour de potier");
         single("terracotta_vase", "Vase en terre cuite");
         single("sewing_machine", "Machine à coudre");
+        single("oven", "Four");
+        single("ice_cream_maker", "Machine à glace");
+        single("cash_register", "Caisse enregistreuse");
+        single("cake_stand", "Présentoir à gâteaux");
         single("projector_screen", "Écran de projection");
         single("projector", "Projecteur");
         single("popcorn_machine", "Machine à pop-corn");
@@ -445,6 +455,13 @@ public class French extends RomanceGrammar {
         text(room + "holiday", "Fêtes");
         text(room + "stone", "Pierre et béton");
         text(room + "metal", "Cuivre et fer");
+        text(room + "cafe", "Café et boulangerie");
+        text("item.reikos_furniture.croissant", "Croissant");
+        text("item.reikos_furniture.cupcake", "Cupcake");
+        text("item.reikos_furniture.berry_muffin", "Muffin aux baies");
+        text("item.reikos_furniture.chocolate_ice_cream", "Glace au chocolat");
+        text("item.reikos_furniture.berry_ice_cream", "Glace aux baies");
+        text("item.reikos_furniture.melon_ice_cream", "Glace au melon");
         text("style.reikos_furniture.rustic", "Style rustique");
         text("style.reikos_furniture.modern", "Style moderne");
         text("style.reikos_furniture.royal", "Style royal");
@@ -455,6 +472,12 @@ public class French extends RomanceGrammar {
         text("style.reikos_furniture.beach", "Style maison de plage");
 
         String sub = "subtitles.reikos_furniture.";
+        text(sub + "oven_ding", "Le minuteur du four sonne");
+        text(sub + "cash_register", "La caisse enregistreuse sonne");
+        text(sub + "steam_hiss", "La vapeur du sauna siffle");
+        text(sub + "treadmill", "Le tapis de course ronronne");
+        text(sub + "punch_thud", "Le sac de frappe encaisse un coup");
+        text(sub + "basket_swish", "Le ballon passe dans le panier");
         text(sub + "arcade_blip", "Borne d'arcade bipe");
         text(sub + "blender", "Mixeur vrombit");
         text(sub + "coffee_brewing", "Café coule");

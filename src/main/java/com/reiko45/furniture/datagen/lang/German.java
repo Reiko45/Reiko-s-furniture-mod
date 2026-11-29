@@ -117,6 +117,12 @@ public class German extends Grammar {
         noun("concrete_counter", "Betonarbeitsplatte", F);
         noun("concrete_planter", "Betonpflanzkübel", M);
         noun("mailbox", "Briefkasten", M);
+        noun("cake_display_case", "Kuchenvitrine", F);
+        noun("bakery_shelf", "Brotregal", N);
+        noun("booth_seat", "Polsterbank", F);
+        noun("bistro_table", "Bistrotisch", M);
+        noun("bistro_chair", "Bistrostuhl", M);
+        noun("stand_mixer", "Küchenmaschine", F);
         noun("armchair", "Sessel", M);
         noun("baby_mobile", "Mobile", N);
         noun("bar_stool", "Barhocker", M);
@@ -173,6 +179,10 @@ public class German extends Grammar {
         single("pottery_wheel", "Töpferscheibe");
         single("terracotta_vase", "Terrakottavase");
         single("sewing_machine", "Nähmaschine");
+        single("oven", "Backofen");
+        single("ice_cream_maker", "Eismaschine");
+        single("cash_register", "Registrierkasse");
+        single("cake_stand", "Tortenständer");
         single("projector_screen", "Projektionsleinwand");
         single("projector", "Projektor");
         single("popcorn_machine", "Popcornmaschine");
@@ -456,6 +466,13 @@ public class German extends Grammar {
         text(room + "holiday", "Feiertage");
         text(room + "stone", "Stein & Beton");
         text(room + "metal", "Kupfer & Eisen");
+        text(room + "cafe", "Café & Bäckerei");
+        text("item.reikos_furniture.croissant", "Croissant");
+        text("item.reikos_furniture.cupcake", "Cupcake");
+        text("item.reikos_furniture.berry_muffin", "Beerenmuffin");
+        text("item.reikos_furniture.chocolate_ice_cream", "Schokoladeneis");
+        text("item.reikos_furniture.berry_ice_cream", "Beereneis");
+        text("item.reikos_furniture.melon_ice_cream", "Meloneneis");
         text("style.reikos_furniture.rustic", "Rustikaler Stil");
         text("style.reikos_furniture.modern", "Moderner Stil");
         text("style.reikos_furniture.royal", "Königlicher Stil");
@@ -466,6 +483,12 @@ public class German extends Grammar {
         text("style.reikos_furniture.beach", "Strandhaus-Stil");
 
         String sub = "subtitles.reikos_furniture.";
+        text(sub + "oven_ding", "Backofen-Timer klingelt");
+        text(sub + "cash_register", "Registrierkasse klingelt");
+        text(sub + "steam_hiss", "Saunadampf zischt");
+        text(sub + "treadmill", "Laufband surrt");
+        text(sub + "punch_thud", "Sandsack wummert");
+        text(sub + "basket_swish", "Ball fällt durch den Korb");
         text(sub + "arcade_blip", "Spielautomat piept");
         text(sub + "blender", "Mixer surrt");
         text(sub + "coffee_brewing", "Kaffee läuft durch");

@@ -1,0 +1,23 @@
+{
+  "type": "reikos_furniture:appliance",
+  "appliance": "oven",
+  "ingredients": [
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:milk_bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:cake"
+  },
+  "time": 160
+}

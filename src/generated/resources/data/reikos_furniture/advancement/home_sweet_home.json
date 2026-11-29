@@ -31,6 +31,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "cafe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#reikos_furniture:rooms/cafe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "decor": {
       "conditions": {
         "items": [
@@ -314,6 +324,9 @@
     ],
     [
       "metal"
+    ],
+    [
+      "cafe"
     ]
   ],
   "rewards": {
