@@ -90,6 +90,24 @@ public class AdvancementGameTests {
         helper.succeed();
     }
 
+    @GameTest(template = CoreGameTests.EMPTY)
+    @SuppressWarnings("removal")
+    public static void newActionsInOnePointSixGrantTheirAdvancements(GameTestHelper helper) {
+        ServerPlayer player = helper.makeMockServerPlayerInLevel();
+        for (String[] pair : new String[][] {{FurnitureActionTrigger.SMART_HOME, "smart_home"},
+                {FurnitureActionTrigger.BRIGHT_LIGHTS, "bright_lights"}, {FurnitureActionTrigger.VILLAGER_SAT, "make_yourself_at_home"},
+                {FurnitureActionTrigger.WEEE, "weee"}, {FurnitureActionTrigger.BOING, "boing"}, {FurnitureActionTrigger.FARM_FRESH, "farm_fresh"},
+                {FurnitureActionTrigger.FEEDING_TIME, "feeding_time"}, {FurnitureActionTrigger.STARGAZER, "stargazer"},
+                {FurnitureActionTrigger.MAD_SCIENTIST, "mad_scientist"}}) {
+            AdvancementHolder holder = advancement(helper, pair[1]);
+            helper.assertFalse(player.getAdvancements().getOrStartProgress(holder).isDone(), pair[1] + " not done before");
+            FurnitureActionTrigger.award(player, pair[0]);
+            helper.assertTrue(player.getAdvancements().getOrStartProgress(holder).isDone(), pair[1] + " is done");
+        }
+        helper.getLevel().getServer().getPlayerList().remove(player);
+        helper.succeed();
+    }
+
     @GameTest(template = CoreGameTests.EMPTY, timeoutTicks = 300)
     @SuppressWarnings("removal")
     public static void bakingCountsForTheCook(GameTestHelper helper) {

@@ -630,6 +630,25 @@ public class Spanish extends RomanceGrammar {
         text("message.reikos_furniture.moon_phase.5", "Luna creciente");
         text("message.reikos_furniture.moon_phase.6", "Cuarto creciente");
         text("message.reikos_furniture.moon_phase.7", "Gibosa creciente");
+        text("advancements.reikos_furniture.smart_home.title", "Casa inteligente");
+        text("advancements.reikos_furniture.smart_home.description",
+                "Activa una escena en un panel de control que cambie diez cosas a la vez");
+        text("advancements.reikos_furniture.bright_lights.title", "Luces brillantes");
+        text("advancements.reikos_furniture.bright_lights.description", "Escribe algo en un letrero de neón");
+        text("advancements.reikos_furniture.make_yourself_at_home.title", "Estás en tu casa");
+        text("advancements.reikos_furniture.make_yourself_at_home.description", "Mira cómo un aldeano se sienta en tus muebles");
+        text("advancements.reikos_furniture.weee.title", "¡Yujuuu!");
+        text("advancements.reikos_furniture.weee.description", "Baja por un tobogán");
+        text("advancements.reikos_furniture.boing.title", "¡Boing!");
+        text("advancements.reikos_furniture.boing.description", "Cae sobre una cama elástica desde ocho bloques de altura y rebota");
+        text("advancements.reikos_furniture.farm_fresh.title", "Recién puestos");
+        text("advancements.reikos_furniture.farm_fresh.description", "Saca huevos de un nidal");
+        text("advancements.reikos_furniture.feeding_time.title", "Hora de comer");
+        text("advancements.reikos_furniture.feeding_time.description", "Mira cómo los animales se enamoran en un comedero");
+        text("advancements.reikos_furniture.stargazer.title", "Observador de estrellas");
+        text("advancements.reikos_furniture.stargazer.description", "Mira el cielo nocturno con un telescopio");
+        text("advancements.reikos_furniture.mad_scientist.title", "Científico loco");
+        text("advancements.reikos_furniture.mad_scientist.description", "Prepara una poción en un alambique");
     }
 
     private void painting(String id, String title) {

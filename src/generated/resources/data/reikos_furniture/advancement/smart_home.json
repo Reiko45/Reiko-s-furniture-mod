@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:let_there_be_light",
+  "criteria": {
+    "smart_home": {
+      "conditions": {
+        "action": "smart_home"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.smart_home.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:control_panel"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.smart_home.title"
+    }
+  },
+  "requirements": [
+    [
+      "smart_home"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -693,6 +693,25 @@ public class Polish extends SlavicGrammar {
         text("message.reikos_furniture.moon_phase.5", "Przybywający sierp");
         text("message.reikos_furniture.moon_phase.6", "Pierwsza kwadra");
         text("message.reikos_furniture.moon_phase.7", "Przybywający garbaty");
+        text("advancements.reikos_furniture.smart_home.title", "Inteligentny dom");
+        text("advancements.reikos_furniture.smart_home.description",
+                "Uruchom na panelu sterowania scenę, która przełącza dziesięć rzeczy naraz");
+        text("advancements.reikos_furniture.bright_lights.title", "Jasne światła");
+        text("advancements.reikos_furniture.bright_lights.description", "Napisz coś na neonie");
+        text("advancements.reikos_furniture.make_yourself_at_home.title", "Czuj się jak u siebie");
+        text("advancements.reikos_furniture.make_yourself_at_home.description", "Zobacz, jak osadnik siada na twoich meblach");
+        text("advancements.reikos_furniture.weee.title", "Juhuuu!");
+        text("advancements.reikos_furniture.weee.description", "Zjedź ze zjeżdżalni");
+        text("advancements.reikos_furniture.boing.title", "Boing!");
+        text("advancements.reikos_furniture.boing.description", "Wyląduj na trampolinie z wysokości ośmiu bloków i odbij się");
+        text("advancements.reikos_furniture.farm_fresh.title", "Prosto z farmy");
+        text("advancements.reikos_furniture.farm_fresh.description", "Wyjmij jajka z gniazda dla kur");
+        text("advancements.reikos_furniture.feeding_time.title", "Pora karmienia");
+        text("advancements.reikos_furniture.feeding_time.description", "Zobacz, jak zwierzęta zakochują się przy korycie");
+        text("advancements.reikos_furniture.stargazer.title", "Obserwator gwiazd");
+        text("advancements.reikos_furniture.stargazer.description", "Popatrz na nocne niebo przez teleskop");
+        text("advancements.reikos_furniture.mad_scientist.title", "Szalony naukowiec");
+        text("advancements.reikos_furniture.mad_scientist.description", "Uwarz miksturę w alembiku");
     }
 
     private void painting(String id, String title) {

@@ -692,6 +692,25 @@ public class Russian extends SlavicGrammar {
         text("message.reikos_furniture.moon_phase.5", "Растущий серп");
         text("message.reikos_furniture.moon_phase.6", "Первая четверть");
         text("message.reikos_furniture.moon_phase.7", "Растущая луна");
+        text("advancements.reikos_furniture.smart_home.title", "Умный дом");
+        text("advancements.reikos_furniture.smart_home.description",
+                "Запустите на панели управления сцену, которая переключит десять вещей сразу");
+        text("advancements.reikos_furniture.bright_lights.title", "Яркие огни");
+        text("advancements.reikos_furniture.bright_lights.description", "Напишите что-нибудь на неоновой вывеске");
+        text("advancements.reikos_furniture.make_yourself_at_home.title", "Будьте как дома");
+        text("advancements.reikos_furniture.make_yourself_at_home.description", "Посмотрите, как житель садится на вашу мебель");
+        text("advancements.reikos_furniture.weee.title", "Ухууу!");
+        text("advancements.reikos_furniture.weee.description", "Скатитесь с горки");
+        text("advancements.reikos_furniture.boing.title", "Бум!");
+        text("advancements.reikos_furniture.boing.description", "Приземлитесь на батут с высоты восьми блоков и подпрыгните");
+        text("advancements.reikos_furniture.farm_fresh.title", "Прямо с фермы");
+        text("advancements.reikos_furniture.farm_fresh.description", "Возьмите яйца из гнезда для кур");
+        text("advancements.reikos_furniture.feeding_time.title", "Время кормёжки");
+        text("advancements.reikos_furniture.feeding_time.description", "Посмотрите, как животные влюбляются у кормушки");
+        text("advancements.reikos_furniture.stargazer.title", "Звездочёт");
+        text("advancements.reikos_furniture.stargazer.description", "Посмотрите на ночное небо в телескоп");
+        text("advancements.reikos_furniture.mad_scientist.title", "Безумный учёный");
+        text("advancements.reikos_furniture.mad_scientist.description", "Сварите зелье в перегонном кубе");
     }
 
     private void painting(String id, String title) {

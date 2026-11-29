@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:root",
+  "criteria": {
+    "stargazer": {
+      "conditions": {
+        "action": "stargazer"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.stargazer.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:telescope"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.stargazer.title"
+    }
+  },
+  "requirements": [
+    [
+      "stargazer"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

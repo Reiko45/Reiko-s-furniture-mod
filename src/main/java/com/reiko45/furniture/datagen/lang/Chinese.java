@@ -655,6 +655,24 @@ public class Chinese extends CjkGrammar {
         text("message.reikos_furniture.moon_phase.5", "娥眉月");
         text("message.reikos_furniture.moon_phase.6", "上弦月");
         text("message.reikos_furniture.moon_phase.7", "盈凸月");
+        text("advancements.reikos_furniture.smart_home.title", "智能家居");
+        text("advancements.reikos_furniture.smart_home.description", "在控制面板上运行一个能同时切换十样设备的场景");
+        text("advancements.reikos_furniture.bright_lights.title", "霓虹闪耀");
+        text("advancements.reikos_furniture.bright_lights.description", "在霓虹灯牌上写字");
+        text("advancements.reikos_furniture.make_yourself_at_home.title", "宾至如归");
+        text("advancements.reikos_furniture.make_yourself_at_home.description", "看到村民坐在你的家具上");
+        text("advancements.reikos_furniture.weee.title", "呜呼！");
+        text("advancements.reikos_furniture.weee.description", "从滑梯上滑下来");
+        text("advancements.reikos_furniture.boing.title", "弹弹弹！");
+        text("advancements.reikos_furniture.boing.description", "从八格高处落到蹦床上并弹起");
+        text("advancements.reikos_furniture.farm_fresh.title", "新鲜出窝");
+        text("advancements.reikos_furniture.farm_fresh.description", "从产蛋箱里取出鸡蛋");
+        text("advancements.reikos_furniture.feeding_time.title", "喂食时间");
+        text("advancements.reikos_furniture.feeding_time.description", "看到动物在饲料槽旁坠入爱河");
+        text("advancements.reikos_furniture.stargazer.title", "观星者");
+        text("advancements.reikos_furniture.stargazer.description", "用望远镜观察夜空");
+        text("advancements.reikos_furniture.mad_scientist.title", "疯狂科学家");
+        text("advancements.reikos_furniture.mad_scientist.description", "用蒸馏器酿造药水");
     }
 
     private void painting(String id, String title) {

@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:weee",
+  "criteria": {
+    "boing": {
+      "conditions": {
+        "action": "boing"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.boing.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:blue_trampoline"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.boing.title"
+    }
+  },
+  "requirements": [
+    [
+      "boing"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

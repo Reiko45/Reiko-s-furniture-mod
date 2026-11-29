@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:take_a_seat",
+  "criteria": {
+    "villager_sat": {
+      "conditions": {
+        "action": "villager_sat"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.make_yourself_at_home.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:oak_dining_chair"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.make_yourself_at_home.title"
+    }
+  },
+  "requirements": [
+    [
+      "villager_sat"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

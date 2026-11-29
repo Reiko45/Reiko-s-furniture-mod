@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:root",
+  "criteria": {
+    "weee": {
+      "conditions": {
+        "action": "weee"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.weee.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:red_slide"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.weee.title"
+    }
+  },
+  "requirements": [
+    [
+      "weee"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

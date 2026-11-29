@@ -656,6 +656,24 @@ public class Japanese extends CjkGrammar {
         text("message.reikos_furniture.moon_phase.5", "三日月");
         text("message.reikos_furniture.moon_phase.6", "上弦の月");
         text("message.reikos_furniture.moon_phase.7", "十三夜");
+        text("advancements.reikos_furniture.smart_home.title", "スマートホーム");
+        text("advancements.reikos_furniture.smart_home.description", "コントロールパネルで10個の機器を一度に切り替えるシーンを使う");
+        text("advancements.reikos_furniture.bright_lights.title", "まばゆい光");
+        text("advancements.reikos_furniture.bright_lights.description", "ネオンサインに文字を書く");
+        text("advancements.reikos_furniture.make_yourself_at_home.title", "くつろいでね");
+        text("advancements.reikos_furniture.make_yourself_at_home.description", "村人があなたの家具に座るのを見る");
+        text("advancements.reikos_furniture.weee.title", "わーい！");
+        text("advancements.reikos_furniture.weee.description", "すべり台をすべる");
+        text("advancements.reikos_furniture.boing.title", "ボヨーン！");
+        text("advancements.reikos_furniture.boing.description", "8ブロックの高さからトランポリンに着地して跳ねる");
+        text("advancements.reikos_furniture.farm_fresh.title", "産みたて");
+        text("advancements.reikos_furniture.farm_fresh.description", "産卵箱から卵を取る");
+        text("advancements.reikos_furniture.feeding_time.title", "ごはんの時間");
+        text("advancements.reikos_furniture.feeding_time.description", "飼い葉桶のそばで動物が恋に落ちるのを見る");
+        text("advancements.reikos_furniture.stargazer.title", "星を見る人");
+        text("advancements.reikos_furniture.stargazer.description", "望遠鏡で夜空を見る");
+        text("advancements.reikos_furniture.mad_scientist.title", "マッドサイエンティスト");
+        text("advancements.reikos_furniture.mad_scientist.description", "蒸留器でポーションを醸造する");
     }
 
     private void painting(String id, String title) {

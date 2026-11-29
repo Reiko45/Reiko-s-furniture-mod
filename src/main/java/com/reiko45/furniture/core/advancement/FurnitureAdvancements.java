@@ -106,6 +106,15 @@ public class FurnitureAdvancements implements AdvancementProvider.AdvancementGen
         name("happy_camper", "Happy Camper", "Sleep in a tent");
         name("no_pain_no_gain", "No Pain, No Gain", "Finish a workout on gym equipment");
         name("master_plan", "Master Plan", "Build a room from a room blueprint");
+        name("smart_home", "Smart Home", "Run a scene on a control panel that switches ten things at once");
+        name("bright_lights", "Bright Lights", "Write something on a neon sign");
+        name("make_yourself_at_home", "Make Yourself at Home", "See a villager sit down on your furniture");
+        name("weee", "Weee!", "Go down a slide");
+        name("boing", "Boing!", "Land on a trampoline from eight blocks up and bounce");
+        name("farm_fresh", "Farm Fresh", "Take eggs from a nesting box");
+        name("feeding_time", "Feeding Time", "See animals fall in love at a feeding trough");
+        name("stargazer", "Stargazer", "Look at the night sky through a telescope");
+        name("mad_scientist", "Mad Scientist", "Brew a potion in an alembic");
     }
 
     private static void name(String id, String title, String description) {
@@ -199,6 +208,23 @@ public class FurnitureAdvancements implements AdvancementProvider.AdvancementGen
         action(saver, "no_pain_no_gain", "root", GymFurniture.GOLD_TROPHY.get(), FurnitureActionTrigger.WORKOUT);
         save(saver, "master_plan", "interior_designer", Blueprints.ROOM_BLUEPRINT.get(), AdvancementType.GOAL,
                 builder -> builder.addCriterion("built", FurnitureActionTrigger.TriggerInstance.action(FurnitureActionTrigger.BLUEPRINT)));
+        // 1.6: smart home, signs, villagers, the playground, the farm and the lab
+        action(saver, "smart_home", "let_there_be_light", com.reiko45.furniture.core.smarthome.SmartHome.CONTROL_PANEL.get(),
+                FurnitureActionTrigger.SMART_HOME);
+        action(saver, "bright_lights", "root", com.reiko45.furniture.core.text.TextSigns.NEON_SIGN.get(DyeColor.PINK).get(),
+                FurnitureActionTrigger.BRIGHT_LIGHTS);
+        action(saver, "make_yourself_at_home", "take_a_seat", com.reiko45.furniture.dining.DiningFurniture.DINING_CHAIR.get(oak).get(),
+                FurnitureActionTrigger.VILLAGER_SAT);
+        action(saver, "weee", "root", com.reiko45.furniture.playground.PlaygroundFurniture.SLIDE.get(DyeColor.RED).get(),
+                FurnitureActionTrigger.WEEE);
+        action(saver, "boing", "weee", com.reiko45.furniture.playground.PlaygroundFurniture.TRAMPOLINE.get(DyeColor.BLUE).get(),
+                FurnitureActionTrigger.BOING);
+        action(saver, "farm_fresh", "root", com.reiko45.furniture.farm.FarmFurniture.NESTING_BOX.get(oak).get(),
+                FurnitureActionTrigger.FARM_FRESH);
+        action(saver, "feeding_time", "farm_fresh", com.reiko45.furniture.farm.FarmFurniture.FEEDING_TROUGH.get(oak).get(),
+                FurnitureActionTrigger.FEEDING_TIME);
+        action(saver, "stargazer", "root", com.reiko45.furniture.lab.LabFurniture.TELESCOPE.get(), FurnitureActionTrigger.STARGAZER);
+        action(saver, "mad_scientist", "root", com.reiko45.furniture.lab.LabFurniture.ALEMBIC.get(), FurnitureActionTrigger.MAD_SCIENTIST);
     }
 
     /** An advancement for doing something with furniture ({@link FurnitureActionTrigger}). */

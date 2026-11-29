@@ -668,6 +668,25 @@ public class Italian extends RomanceGrammar {
         text("message.reikos_furniture.moon_phase.5", "Falce crescente");
         text("message.reikos_furniture.moon_phase.6", "Primo quarto");
         text("message.reikos_furniture.moon_phase.7", "Gibbosa crescente");
+        text("advancements.reikos_furniture.smart_home.title", "Casa intelligente");
+        text("advancements.reikos_furniture.smart_home.description",
+                "Avvia una scena su un pannello di controllo che comandi dieci cose insieme");
+        text("advancements.reikos_furniture.bright_lights.title", "Luci brillanti");
+        text("advancements.reikos_furniture.bright_lights.description", "Scrivi qualcosa su un'insegna al neon");
+        text("advancements.reikos_furniture.make_yourself_at_home.title", "Fai come se fossi a casa tua");
+        text("advancements.reikos_furniture.make_yourself_at_home.description", "Guarda un abitante del villaggio sedersi sui tuoi mobili");
+        text("advancements.reikos_furniture.weee.title", "Uiii!");
+        text("advancements.reikos_furniture.weee.description", "Scendi da uno scivolo");
+        text("advancements.reikos_furniture.boing.title", "Boing!");
+        text("advancements.reikos_furniture.boing.description", "Atterra su un trampolino elastico da otto blocchi d'altezza e rimbalza");
+        text("advancements.reikos_furniture.farm_fresh.title", "Appena fatte");
+        text("advancements.reikos_furniture.farm_fresh.description", "Prendi le uova da un nido per galline");
+        text("advancements.reikos_furniture.feeding_time.title", "L'ora della pappa");
+        text("advancements.reikos_furniture.feeding_time.description", "Guarda degli animali innamorarsi davanti a una mangiatoia");
+        text("advancements.reikos_furniture.stargazer.title", "Osservatore di stelle");
+        text("advancements.reikos_furniture.stargazer.description", "Guarda il cielo notturno con un telescopio");
+        text("advancements.reikos_furniture.mad_scientist.title", "Scienziato pazzo");
+        text("advancements.reikos_furniture.mad_scientist.description", "Prepara una pozione in un alambicco");
     }
 
     private void painting(String id, String title) {

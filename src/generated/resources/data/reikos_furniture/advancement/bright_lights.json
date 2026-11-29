@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:root",
+  "criteria": {
+    "bright_lights": {
+      "conditions": {
+        "action": "bright_lights"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.bright_lights.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:pink_neon_sign"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.bright_lights.title"
+    }
+  },
+  "requirements": [
+    [
+      "bright_lights"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

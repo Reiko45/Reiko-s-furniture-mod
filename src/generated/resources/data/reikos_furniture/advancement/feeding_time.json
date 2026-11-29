@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:farm_fresh",
+  "criteria": {
+    "feeding_time": {
+      "conditions": {
+        "action": "feeding_time"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.feeding_time.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:oak_feeding_trough"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.feeding_time.title"
+    }
+  },
+  "requirements": [
+    [
+      "feeding_time"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

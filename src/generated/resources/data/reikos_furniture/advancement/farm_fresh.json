@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:root",
+  "criteria": {
+    "farm_fresh": {
+      "conditions": {
+        "action": "farm_fresh"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.farm_fresh.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:oak_nesting_box"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.farm_fresh.title"
+    }
+  },
+  "requirements": [
+    [
+      "farm_fresh"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

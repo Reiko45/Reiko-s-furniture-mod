@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:root",
+  "criteria": {
+    "mad_scientist": {
+      "conditions": {
+        "action": "mad_scientist"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.mad_scientist.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:alembic"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.mad_scientist.title"
+    }
+  },
+  "requirements": [
+    [
+      "mad_scientist"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

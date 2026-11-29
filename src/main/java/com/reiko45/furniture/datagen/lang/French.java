@@ -628,6 +628,25 @@ public class French extends RomanceGrammar {
         text("message.reikos_furniture.moon_phase.5", "Premier croissant");
         text("message.reikos_furniture.moon_phase.6", "Premier quartier");
         text("message.reikos_furniture.moon_phase.7", "Gibbeuse croissante");
+        text("advancements.reikos_furniture.smart_home.title", "Maison connectée");
+        text("advancements.reikos_furniture.smart_home.description",
+                "Lance une scène sur un panneau de contrôle qui commande dix appareils à la fois");
+        text("advancements.reikos_furniture.bright_lights.title", "Néons brillants");
+        text("advancements.reikos_furniture.bright_lights.description", "Écris quelque chose sur une enseigne néon");
+        text("advancements.reikos_furniture.make_yourself_at_home.title", "Faites comme chez vous");
+        text("advancements.reikos_furniture.make_yourself_at_home.description", "Regarde un villageois s'asseoir sur tes meubles");
+        text("advancements.reikos_furniture.weee.title", "Youpiii !");
+        text("advancements.reikos_furniture.weee.description", "Descends un toboggan");
+        text("advancements.reikos_furniture.boing.title", "Boing !");
+        text("advancements.reikos_furniture.boing.description", "Atterris sur un trampoline depuis huit blocs de haut et rebondis");
+        text("advancements.reikos_furniture.farm_fresh.title", "Tout frais");
+        text("advancements.reikos_furniture.farm_fresh.description", "Prends des œufs dans un pondoir");
+        text("advancements.reikos_furniture.feeding_time.title", "L'heure du repas");
+        text("advancements.reikos_furniture.feeding_time.description", "Vois des animaux tomber amoureux à une mangeoire");
+        text("advancements.reikos_furniture.stargazer.title", "Astronome");
+        text("advancements.reikos_furniture.stargazer.description", "Observe le ciel nocturne avec un télescope");
+        text("advancements.reikos_furniture.mad_scientist.title", "Savant fou");
+        text("advancements.reikos_furniture.mad_scientist.description", "Prépare une potion dans un alambic");
     }
 
     private void painting(String id, String title) {

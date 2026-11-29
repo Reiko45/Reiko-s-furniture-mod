@@ -629,6 +629,25 @@ public class Portuguese extends RomanceGrammar {
         text("message.reikos_furniture.moon_phase.5", "Lua crescente");
         text("message.reikos_furniture.moon_phase.6", "Quarto crescente");
         text("message.reikos_furniture.moon_phase.7", "Crescente gibosa");
+        text("advancements.reikos_furniture.smart_home.title", "Casa Inteligente");
+        text("advancements.reikos_furniture.smart_home.description",
+                "Ative uma cena em um painel de controle que mude dez coisas de uma vez");
+        text("advancements.reikos_furniture.bright_lights.title", "Luzes Brilhantes");
+        text("advancements.reikos_furniture.bright_lights.description", "Escreva algo em um letreiro de neon");
+        text("advancements.reikos_furniture.make_yourself_at_home.title", "Sinta-se em Casa");
+        text("advancements.reikos_furniture.make_yourself_at_home.description", "Veja um aldeão sentar nos seus móveis");
+        text("advancements.reikos_furniture.weee.title", "Uhuuu!");
+        text("advancements.reikos_furniture.weee.description", "Desça por um escorregador");
+        text("advancements.reikos_furniture.boing.title", "Boing!");
+        text("advancements.reikos_furniture.boing.description", "Caia em uma cama elástica de oito blocos de altura e quique");
+        text("advancements.reikos_furniture.farm_fresh.title", "Fresquinhos da Fazenda");
+        text("advancements.reikos_furniture.farm_fresh.description", "Pegue ovos de um ninho");
+        text("advancements.reikos_furniture.feeding_time.title", "Hora da Comida");
+        text("advancements.reikos_furniture.feeding_time.description", "Veja animais se apaixonarem em um cocho");
+        text("advancements.reikos_furniture.stargazer.title", "Observador de Estrelas");
+        text("advancements.reikos_furniture.stargazer.description", "Olhe o céu noturno por um telescópio");
+        text("advancements.reikos_furniture.mad_scientist.title", "Cientista Maluco");
+        text("advancements.reikos_furniture.mad_scientist.description", "Prepare uma poção em um alambique");
     }
 
     private void painting(String id, String title) {

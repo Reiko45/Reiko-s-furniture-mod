@@ -640,6 +640,25 @@ public class German extends Grammar {
         text("message.reikos_furniture.moon_phase.5", "Zunehmende Sichel");
         text("message.reikos_furniture.moon_phase.6", "Erstes Viertel");
         text("message.reikos_furniture.moon_phase.7", "Zunehmender Dreiviertelmond");
+        text("advancements.reikos_furniture.smart_home.title", "Smart Home");
+        text("advancements.reikos_furniture.smart_home.description",
+                "Starte an einem Bedienfeld eine Szene, die zehn Dinge auf einmal schaltet");
+        text("advancements.reikos_furniture.bright_lights.title", "Helle Lichter");
+        text("advancements.reikos_furniture.bright_lights.description", "Schreibe etwas auf ein Neonschild");
+        text("advancements.reikos_furniture.make_yourself_at_home.title", "Fühl dich wie zu Hause");
+        text("advancements.reikos_furniture.make_yourself_at_home.description", "Sieh zu, wie sich ein Dorfbewohner auf deine Möbel setzt");
+        text("advancements.reikos_furniture.weee.title", "Juhuuu!");
+        text("advancements.reikos_furniture.weee.description", "Rutsche eine Rutsche hinunter");
+        text("advancements.reikos_furniture.boing.title", "Boing!");
+        text("advancements.reikos_furniture.boing.description", "Lande aus acht Blöcken Höhe auf einem Trampolin und federe ab");
+        text("advancements.reikos_furniture.farm_fresh.title", "Frisch vom Hof");
+        text("advancements.reikos_furniture.farm_fresh.description", "Nimm Eier aus einem Nistkasten");
+        text("advancements.reikos_furniture.feeding_time.title", "Fütterungszeit");
+        text("advancements.reikos_furniture.feeding_time.description", "Sieh zu, wie sich Tiere an einem Futtertrog verlieben");
+        text("advancements.reikos_furniture.stargazer.title", "Sterngucker");
+        text("advancements.reikos_furniture.stargazer.description", "Betrachte den Nachthimmel durch ein Teleskop");
+        text("advancements.reikos_furniture.mad_scientist.title", "Verrückter Wissenschaftler");
+        text("advancements.reikos_furniture.mad_scientist.description", "Braue einen Trank in einem Alembik");
     }
 
     private void painting(String id, String title) {
