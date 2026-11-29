@@ -610,6 +610,10 @@ public class Japanese extends CjkGrammar {
         text("tooltip.reikos_furniture.devices", "接続した機器：%s");
         text("tooltip.reikos_furniture.timer", "%sから%sまでオン");
         text("tooltip.reikos_furniture.sensor_range", "範囲：%sブロック");
+        noun("neon_sign", "ネオンサイン", N);
+        noun("doormat", "玄関マット", N);
+        noun("shop_sign", "吊り看板", N);
+        single("house_number_plate", "番地プレート");
     }
 
     private void painting(String id, String title) {

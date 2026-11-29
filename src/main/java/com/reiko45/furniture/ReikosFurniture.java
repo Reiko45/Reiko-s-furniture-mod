@@ -114,6 +114,7 @@ public class ReikosFurniture {
         Catalog.init();
         Lighting.init();
         com.reiko45.furniture.core.smarthome.SmartHome.init();
+        com.reiko45.furniture.core.text.TextSigns.init();
         Mail.init();
 
         ModBlocks.BLOCKS.register(modBus);

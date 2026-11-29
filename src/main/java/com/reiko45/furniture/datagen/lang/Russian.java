@@ -646,6 +646,10 @@ public class Russian extends SlavicGrammar {
         text("tooltip.reikos_furniture.devices", "Подключено устройств: %s");
         text("tooltip.reikos_furniture.timer", "Включено с %s до %s");
         text("tooltip.reikos_furniture.sensor_range", "Радиус: %s бл.");
+        noun("neon_sign", "Неоновая вывеска", F);
+        noun("doormat", "Придверный коврик", M);
+        noun("shop_sign", "Подвесная вывеска", F);
+        single("house_number_plate", "Табличка с номером дома");
     }
 
     private void painting(String id, String title) {

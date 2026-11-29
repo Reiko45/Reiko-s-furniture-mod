@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "facing=east,left=false,lit=false,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign",
+      "y": 90
+    },
+    "facing=east,left=false,lit=false,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_r",
+      "y": 90
+    },
+    "facing=east,left=false,lit=true,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_on",
+      "y": 90
+    },
+    "facing=east,left=false,lit=true,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_r_on",
+      "y": 90
+    },
+    "facing=east,left=true,lit=false,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_l",
+      "y": 90
+    },
+    "facing=east,left=true,lit=false,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_r",
+      "y": 90
+    },
+    "facing=east,left=true,lit=true,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_on",
+      "y": 90
+    },
+    "facing=east,left=true,lit=true,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_r_on",
+      "y": 90
+    },
+    "facing=north,left=false,lit=false,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign"
+    },
+    "facing=north,left=false,lit=false,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_r"
+    },
+    "facing=north,left=false,lit=true,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_on"
+    },
+    "facing=north,left=false,lit=true,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_r_on"
+    },
+    "facing=north,left=true,lit=false,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_l"
+    },
+    "facing=north,left=true,lit=false,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_r"
+    },
+    "facing=north,left=true,lit=true,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_on"
+    },
+    "facing=north,left=true,lit=true,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_r_on"
+    },
+    "facing=south,left=false,lit=false,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign",
+      "y": 180
+    },
+    "facing=south,left=false,lit=false,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_r",
+      "y": 180
+    },
+    "facing=south,left=false,lit=true,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_on",
+      "y": 180
+    },
+    "facing=south,left=false,lit=true,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_r_on",
+      "y": 180
+    },
+    "facing=south,left=true,lit=false,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_l",
+      "y": 180
+    },
+    "facing=south,left=true,lit=false,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_r",
+      "y": 180
+    },
+    "facing=south,left=true,lit=true,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_on",
+      "y": 180
+    },
+    "facing=south,left=true,lit=true,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_r_on",
+      "y": 180
+    },
+    "facing=west,left=false,lit=false,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign",
+      "y": 270
+    },
+    "facing=west,left=false,lit=false,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_r",
+      "y": 270
+    },
+    "facing=west,left=false,lit=true,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_on",
+      "y": 270
+    },
+    "facing=west,left=false,lit=true,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_r_on",
+      "y": 270
+    },
+    "facing=west,left=true,lit=false,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_l",
+      "y": 270
+    },
+    "facing=west,left=true,lit=false,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_r",
+      "y": 270
+    },
+    "facing=west,left=true,lit=true,right=false": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_on",
+      "y": 270
+    },
+    "facing=west,left=true,lit=true,right=true": {
+      "model": "reikos_furniture:block/gray_neon_sign_l_r_on",
+      "y": 270
+    }
+  }
+}

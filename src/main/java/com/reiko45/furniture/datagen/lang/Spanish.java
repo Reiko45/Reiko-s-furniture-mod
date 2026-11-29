@@ -584,6 +584,10 @@ public class Spanish extends RomanceGrammar {
         text("tooltip.reikos_furniture.devices", "Aparatos conectados: %s");
         text("tooltip.reikos_furniture.timer", "Encendido de %s a %s");
         text("tooltip.reikos_furniture.sensor_range", "Alcance: %s bloques");
+        noun("neon_sign", "Letrero de neón", M);
+        noun("doormat", "Felpudo", M);
+        noun("shop_sign", "Letrero colgante", M);
+        single("house_number_plate", "Placa de número de casa");
     }
 
     private void painting(String id, String title) {

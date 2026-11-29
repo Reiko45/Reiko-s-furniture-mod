@@ -594,6 +594,10 @@ public class German extends Grammar {
         text("tooltip.reikos_furniture.devices", "Verbundene Geräte: %s");
         text("tooltip.reikos_furniture.timer", "An von %s bis %s");
         text("tooltip.reikos_furniture.sensor_range", "Reichweite: %s Blöcke");
+        noun("neon_sign", "Neonschild", N);
+        noun("doormat", "Fußmatte", F);
+        noun("shop_sign", "Ladenschild", N);
+        single("house_number_plate", "Hausnummernschild");
     }
 
     private void painting(String id, String title) {

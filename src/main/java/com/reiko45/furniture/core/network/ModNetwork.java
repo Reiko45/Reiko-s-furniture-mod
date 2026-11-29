@@ -1,5 +1,7 @@
 package com.reiko45.furniture.core.network;
 
+import java.util.List;
+import com.reiko45.furniture.core.text.TextSigns;
 import com.reiko45.furniture.core.smarthome.LampTimerBlock;
 import com.reiko45.furniture.core.smarthome.Devices;
 import com.reiko45.furniture.core.smarthome.ControlPanelBlock;
@@ -161,6 +163,26 @@ public final class ModNetwork {
         }
     }
 
+    /** Client to server: the text written on a neon sign, doormat, house number plate or shop sign. */
+    public record EditText(BlockPos pos, List<String> lines) implements CustomPacketPayload {
+        public static final Type<EditText> TYPE = new Type<>(ReikosFurniture.id("edit_text"));
+        public static final StreamCodec<RegistryFriendlyByteBuf, EditText> STREAM_CODEC = StreamCodec.composite(
+                BlockPos.STREAM_CODEC, EditText::pos,
+                ByteBufCodecs.stringUtf8(256).apply(ByteBufCodecs.list(4)), EditText::lines,
+                EditText::new);
+
+        @Override
+        public Type<EditText> type() {
+            return TYPE;
+        }
+
+        static void handle(EditText message, IPayloadContext context) {
+            if (context.player() instanceof ServerPlayer player) {
+                TextSigns.edit(player, message.pos(), message.lines());
+            }
+        }
+    }
+
     /** Mod bus listener. */
     public static void register(RegisterPayloadHandlersEvent event) {
         PayloadRegistrar registrar = event.registrar("1");
@@ -171,5 +193,6 @@ public final class ModNetwork {
         registrar.playToServer(CatalogListEdit.TYPE, CatalogListEdit.STREAM_CODEC, CatalogListEdit::handle);
         registrar.playToServer(SmartHomeAction.TYPE, SmartHomeAction.STREAM_CODEC, SmartHomeAction::handle);
         registrar.playToServer(SetTimer.TYPE, SetTimer.STREAM_CODEC, SetTimer::handle);
+        registrar.playToServer(EditText.TYPE, EditText.STREAM_CODEC, EditText::handle);
     }
 }

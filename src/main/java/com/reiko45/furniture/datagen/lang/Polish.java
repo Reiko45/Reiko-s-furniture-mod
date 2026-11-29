@@ -647,6 +647,10 @@ public class Polish extends SlavicGrammar {
         text("tooltip.reikos_furniture.devices", "Połączone urządzenia: %s");
         text("tooltip.reikos_furniture.timer", "Włączone od %s do %s");
         text("tooltip.reikos_furniture.sensor_range", "Zasięg: %s bloków");
+        noun("neon_sign", "Neon", M);
+        noun("doormat", "Wycieraczka", F);
+        noun("shop_sign", "Szyld", M);
+        single("house_number_plate", "Tabliczka z numerem domu");
     }
 
     private void painting(String id, String title) {

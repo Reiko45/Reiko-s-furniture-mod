@@ -1,5 +1,6 @@
 package com.reiko45.furniture.core.repaint;
 
+import com.reiko45.furniture.core.text.NeonSignBlock;
 import com.reiko45.furniture.core.ColorSet;
 import com.reiko45.furniture.core.FurnitureRegistry;
 import com.reiko45.furniture.core.FurnitureWood;
@@ -315,6 +316,9 @@ public final class Repaint {
             if (level.getBlockState(other).is(state.getBlock())) {
                 parts.add(other);
             }
+        } else if (state.getBlock() instanceof NeonSignBlock) {
+            // A row of neon signs changes color as a whole.
+            return NeonSignBlock.row(level, NeonSignBlock.owner(level, pos), 64);
         }
         return parts;
     }

@@ -609,6 +609,10 @@ public class Chinese extends CjkGrammar {
         text("tooltip.reikos_furniture.devices", "已连接设备：%s");
         text("tooltip.reikos_furniture.timer", "%s至%s开启");
         text("tooltip.reikos_furniture.sensor_range", "范围：%s格");
+        noun("neon_sign", "霓虹灯招牌", N);
+        noun("doormat", "门垫", N);
+        noun("shop_sign", "吊挂招牌", N);
+        single("house_number_plate", "门牌");
     }
 
     private void painting(String id, String title) {

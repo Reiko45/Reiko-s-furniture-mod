@@ -251,6 +251,22 @@
     "reikos_furniture:ceiling_light",
     "reikos_furniture:chandelier",
     "reikos_furniture:desk_lamp",
-    "reikos_furniture:reading_lamp"
+    "reikos_furniture:reading_lamp",
+    "reikos_furniture:white_neon_sign",
+    "reikos_furniture:orange_neon_sign",
+    "reikos_furniture:magenta_neon_sign",
+    "reikos_furniture:light_blue_neon_sign",
+    "reikos_furniture:yellow_neon_sign",
+    "reikos_furniture:lime_neon_sign",
+    "reikos_furniture:pink_neon_sign",
+    "reikos_furniture:gray_neon_sign",
+    "reikos_furniture:light_gray_neon_sign",
+    "reikos_furniture:cyan_neon_sign",
+    "reikos_furniture:purple_neon_sign",
+    "reikos_furniture:blue_neon_sign",
+    "reikos_furniture:brown_neon_sign",
+    "reikos_furniture:green_neon_sign",
+    "reikos_furniture:red_neon_sign",
+    "reikos_furniture:black_neon_sign"
   ]
 }

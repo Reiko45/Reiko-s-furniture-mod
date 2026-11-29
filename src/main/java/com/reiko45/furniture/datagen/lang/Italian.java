@@ -622,6 +622,10 @@ public class Italian extends RomanceGrammar {
         text("tooltip.reikos_furniture.devices", "Dispositivi collegati: %s");
         text("tooltip.reikos_furniture.timer", "Acceso dalle %s alle %s");
         text("tooltip.reikos_furniture.sensor_range", "Portata: %s blocchi");
+        noun("neon_sign", "Insegna al neon", F);
+        noun("doormat", "Zerbino", M);
+        noun("shop_sign", "Insegna appesa", F);
+        single("house_number_plate", "Targa del numero civico");
     }
 
     private void painting(String id, String title) {

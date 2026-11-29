@@ -111,6 +111,8 @@ public class ReikosFurnitureClient {
         event.registerBlockEntityRenderer(LivingRoomFurniture.WALL_CLOCK_BLOCK_ENTITY.get(), WallClockRenderer::new);
         // Paintings on canvases hung on walls.
         event.registerBlockEntityRenderer(StudioFurniture.CANVAS_BLOCK_ENTITY.get(), CanvasRenderer::new);
+        event.registerBlockEntityRenderer(com.reiko45.furniture.core.text.TextSigns.TEXT_BLOCK_ENTITY.get(),
+                com.reiko45.furniture.core.text.TextRenderer::new);
     }
 
     /** The moving dolly shows a crate on it while it carries furniture. */

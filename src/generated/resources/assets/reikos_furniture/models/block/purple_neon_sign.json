@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/decor/neon_sign",
+  "textures": {
+    "color": "minecraft:block/purple_concrete"
+  }
+}

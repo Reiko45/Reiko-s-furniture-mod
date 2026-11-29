@@ -582,6 +582,10 @@ public class French extends RomanceGrammar {
         text("tooltip.reikos_furniture.devices", "Appareils reliés : %s");
         text("tooltip.reikos_furniture.timer", "Allumé de %s à %s");
         text("tooltip.reikos_furniture.sensor_range", "Portée : %s blocs");
+        noun("neon_sign", "Enseigne néon", F);
+        noun("doormat", "Paillasson", M);
+        noun("shop_sign", "Enseigne suspendue", F);
+        single("house_number_plate", "Plaque de numéro de maison");
     }
 
     private void painting(String id, String title) {

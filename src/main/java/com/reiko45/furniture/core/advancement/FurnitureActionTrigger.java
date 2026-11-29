@@ -46,6 +46,7 @@ public class FurnitureActionTrigger extends SimpleCriterionTrigger<FurnitureActi
     public static final String WORKOUT = "workout";
     public static final String BAKE = "bake";
     public static final String SMART_HOME = "smart_home";
+    public static final String BRIGHT_LIGHTS = "bright_lights";
 
     @Override
     public Codec<TriggerInstance> codec() {

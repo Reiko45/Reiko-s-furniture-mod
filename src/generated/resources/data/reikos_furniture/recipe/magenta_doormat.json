@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:magenta_carpet"
+    },
+    "W": {
+      "item": "minecraft:wheat"
+    }
+  },
+  "pattern": [
+    "WCW"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:magenta_doormat"
+  }
+}

@@ -583,6 +583,10 @@ public class Portuguese extends RomanceGrammar {
         text("tooltip.reikos_furniture.devices", "Aparelhos conectados: %s");
         text("tooltip.reikos_furniture.timer", "Ligado das %s às %s");
         text("tooltip.reikos_furniture.sensor_range", "Alcance: %s blocos");
+        noun("neon_sign", "Letreiro de Neon", M);
+        noun("doormat", "Capacho", M);
+        noun("shop_sign", "Placa Suspensa", F);
+        single("house_number_plate", "Placa de Número da Casa");
     }
 
     private void painting(String id, String title) {
