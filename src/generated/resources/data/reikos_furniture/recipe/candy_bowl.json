@@ -2,12 +2,15 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
+    "S": {
+      "item": "minecraft:sugar"
+    },
     "T": {
       "item": "minecraft:orange_terracotta"
     }
   },
   "pattern": [
-    "T T",
+    "TST",
     " T "
   ],
   "result": {

@@ -142,8 +142,9 @@ public class HolidayData implements RoomData {
         ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, HANGING_BATS.get())
                 .requires(Items.BLACK_WOOL).requires(Items.STRING).requires(Items.LEATHER)
                 .unlockedBy("has_leather", FurnitureRecipeProvider.hasItem(Items.LEATHER)).save(output);
-        recipes.shaped(CANDY_BOWL.get(), 1, "T T", " T ")
-                .define('T', Items.ORANGE_TERRACOTTA)
+        // Sugar in the bowl, so it isn't the orange feeding bowl's recipe.
+        recipes.shaped(CANDY_BOWL.get(), 1, "TST", " T ")
+                .define('T', Items.ORANGE_TERRACOTTA).define('S', Items.SUGAR)
                 .unlockedBy("has_orange_terracotta", FurnitureRecipeProvider.hasItem(Items.ORANGE_TERRACOTTA)).save(output);
         ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, WITCH_CAULDRON.get())
                 .requires(Items.CAULDRON).requires(Items.SLIME_BALL).requires(Items.GLOWSTONE_DUST)
