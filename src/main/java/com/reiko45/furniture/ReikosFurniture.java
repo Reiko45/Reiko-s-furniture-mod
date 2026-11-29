@@ -122,6 +122,7 @@ public class ReikosFurniture {
         ModDataComponents.COMPONENTS.register(modBus);
         FurnitureActionTrigger.TRIGGERS.register(modBus);
         Stains.ATTACHMENT_TYPES.register(modBus);
+        com.reiko45.furniture.core.placement.Placement.ATTACHMENT_TYPES.register(modBus);
         modBus.addListener(ModNetwork::register);
         FurnitureMaker.POI_TYPES.register(modBus);
         FurnitureMaker.PROFESSIONS.register(modBus);

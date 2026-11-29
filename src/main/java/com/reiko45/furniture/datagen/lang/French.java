@@ -291,6 +291,12 @@ public class French extends RomanceGrammar {
         text(config + "safe_owner_only", "Les coffres-forts ne s'ouvrent que pour leur propriétaire");
         text(config + "village_workshop_weight", "Fréquence des ateliers dans les villages");
         text(config + "world", "Monde");
+        text(config + "display", "Affichage");
+        text(config + "placement_preview", "Aperçu du placement");
+        text(config + "preview_opacity", "Opacité de l'aperçu");
+        text("key.categories.reikos_furniture", "Reiko's Furniture");
+        text("key.reikos_furniture.turn", "Tourner le meuble");
+        text("message.reikos_furniture.turned", "Meuble tourné de %s°");
         text("reikos_furniture.configuration.title", "Paramètres de Reiko's Furniture");
 
         text("container.reikos_furniture.furniture_workbench", "Établi de menuiserie");

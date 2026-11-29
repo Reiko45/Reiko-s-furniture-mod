@@ -302,6 +302,12 @@ public class German extends Grammar {
         text(config + "safe_owner_only", "Tresore öffnen sich nur für ihren Besitzer");
         text(config + "village_workshop_weight", "Häufigkeit von Werkstätten in Dörfern");
         text(config + "world", "Welt");
+        text(config + "display", "Anzeige");
+        text(config + "placement_preview", "Platzierungsvorschau");
+        text(config + "preview_opacity", "Deckkraft der Vorschau");
+        text("key.categories.reikos_furniture", "Reiko's Furniture");
+        text("key.reikos_furniture.turn", "Möbel drehen");
+        text("message.reikos_furniture.turned", "Möbel um %s° gedreht");
         text("reikos_furniture.configuration.title", "Reiko's Furniture – Einstellungen");
 
         text("container.reikos_furniture.furniture_workbench", "Möbelwerkbank");

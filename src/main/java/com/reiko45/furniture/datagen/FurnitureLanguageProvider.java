@@ -82,6 +82,9 @@ public class FurnitureLanguageProvider extends LanguageProvider {
         add("entity.minecraft.villager.reikos_furniture.furniture_maker", "Furniture Maker");
         FurnitureConfig.NAMES.forEach((name, text) -> add(FurnitureConfig.key(name), text));
         add("reikos_furniture.configuration.title", "Reiko's Furniture Settings");
+        add("key.categories.reikos_furniture", "Reiko's Furniture");
+        add("key.reikos_furniture.turn", "Turn Furniture");
+        add("message.reikos_furniture.turned", "Furniture turned %s°");
         // Recipe viewer categories (JEI uses the first key, EMI the second).
         add("recipe_category.reikos_furniture.carpentry", "Furniture Workbench");
         add("recipe_category.reikos_furniture.appliance", "Kitchen Appliances");

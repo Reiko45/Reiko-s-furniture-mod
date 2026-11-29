@@ -2,6 +2,9 @@ package com.reiko45.furniture.core.item;
 
 import com.reiko45.furniture.core.Room;
 import com.reiko45.furniture.core.Style;
+import com.reiko45.furniture.core.placement.PieceLayout;
+import com.reiko45.furniture.core.placement.Placement;
+import com.reiko45.furniture.core.placement.TurnedPlaceContext;
 import com.reiko45.furniture.core.registry.ModDataComponents;
 import com.reiko45.furniture.core.repaint.Repaint;
 import com.reiko45.furniture.core.stain.Stains;
@@ -15,6 +18,8 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import org.jetbrains.annotations.Nullable;
 
 /** Block item that shows which room section the furniture belongs to (if any), and its style. */
@@ -42,6 +47,46 @@ public class FurnitureBlockItem extends BlockItem {
     @Nullable
     public Room room() {
         return room;
+    }
+
+    /** What placing the item would put where: every block of the piece, and whether something is in the way. */
+    public record Preview(List<PieceLayout.Part> parts, boolean blocked) {
+    }
+
+    /** The player's turn (the "Turn Furniture" key) turns the piece before it is placed. */
+    @Override
+    @Nullable
+    public BlockPlaceContext updatePlacementContext(BlockPlaceContext context) {
+        int turns = Placement.turn(context.getPlayer());
+        return turns == 0 ? context : new TurnedPlaceContext(context, Placement.rotation(turns));
+    }
+
+    /**
+     * What {@link #place} would put into the world for {@code context}, worked out the same way, or null
+     * when nothing can go there at all. A blocked preview (another block or an entity in the way) shows
+     * the piece as it would face.
+     */
+    @Nullable
+    public Preview preview(BlockPlaceContext context) {
+        if (!context.canPlace()) {
+            return null;
+        }
+        BlockPlaceContext turned = updatePlacementContext(context);
+        if (turned == null) {
+            return null;
+        }
+        BlockState state = getPlacementState(turned);
+        boolean blocked = state == null;
+        if (state == null) {
+            state = getBlock().getStateForPlacement(turned);
+        }
+        if (state == null) {
+            state = getBlock().defaultBlockState();
+            if (state.hasProperty(BlockStateProperties.HORIZONTAL_FACING)) {
+                state = state.setValue(BlockStateProperties.HORIZONTAL_FACING, turned.getHorizontalDirection().getOpposite());
+            }
+        }
+        return new Preview(PieceLayout.parts(turned.getClickedPos(), state), blocked);
     }
 
     /** A stained item stains the piece it places; an unstained one clears any stain left at that spot. */

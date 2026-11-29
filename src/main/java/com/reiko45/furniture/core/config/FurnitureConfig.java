@@ -11,6 +11,7 @@ import org.apache.commons.lang3.tuple.Pair;
  *   <li>{@code reikos_furniture-startup.toml}: read before blocks are registered (restart to change).</li>
  *   <li>{@code reikos_furniture-server.toml}: gameplay values, per world.</li>
  *   <li>{@code reikos_furniture-common.toml}: world generation.</li>
+ *   <li>{@code reikos_furniture-client.toml}: how things look for this player.</li>
  * </ul>
  * The getters fall back to the defaults while a file isn't loaded yet.
  */
@@ -21,6 +22,8 @@ public final class FurnitureConfig {
     public static final ModConfigSpec SERVER_SPEC;
     public static final Common COMMON;
     public static final ModConfigSpec COMMON_SPEC;
+    public static final Client CLIENT;
+    public static final ModConfigSpec CLIENT_SPEC;
 
     static {
         Pair<Startup, ModConfigSpec> startup = new ModConfigSpec.Builder().configure(Startup::new);
@@ -32,6 +35,9 @@ public final class FurnitureConfig {
         Pair<Common, ModConfigSpec> common = new ModConfigSpec.Builder().configure(Common::new);
         COMMON = common.getLeft();
         COMMON_SPEC = common.getRight();
+        Pair<Client, ModConfigSpec> client = new ModConfigSpec.Builder().configure(Client::new);
+        CLIENT = client.getLeft();
+        CLIENT_SPEC = client.getRight();
     }
 
     private FurnitureConfig() {
@@ -43,22 +49,26 @@ public final class FurnitureConfig {
     }
 
     /** English names for the config screen (added by the language provider). */
-    public static final java.util.Map<String, String> NAMES = java.util.Map.of(
-            "modded_woods", "Other Mods' Woods",
-            "modded_woods.enabled", "Furniture in Other Mods' Woods",
-            "modded_woods.styles", "Styles in Other Mods' Woods",
-            "gameplay", "Gameplay",
-            "laundry_cycle_seconds", "Laundry Cycle (Seconds)",
-            "appliance_speed", "Appliance Speed",
-            "safe_owner_only", "Safes Only Open for Their Owner",
-            "dolly_carries_full_storage", "Dolly Carries Full Storage",
-            "world", "World",
-            "village_workshop_weight", "Village Workshop Weight");
+    public static final java.util.Map<String, String> NAMES = java.util.Map.ofEntries(
+            java.util.Map.entry("modded_woods", "Other Mods' Woods"),
+            java.util.Map.entry("modded_woods.enabled", "Furniture in Other Mods' Woods"),
+            java.util.Map.entry("modded_woods.styles", "Styles in Other Mods' Woods"),
+            java.util.Map.entry("gameplay", "Gameplay"),
+            java.util.Map.entry("laundry_cycle_seconds", "Laundry Cycle (Seconds)"),
+            java.util.Map.entry("appliance_speed", "Appliance Speed"),
+            java.util.Map.entry("safe_owner_only", "Safes Only Open for Their Owner"),
+            java.util.Map.entry("dolly_carries_full_storage", "Dolly Carries Full Storage"),
+            java.util.Map.entry("world", "World"),
+            java.util.Map.entry("village_workshop_weight", "Village Workshop Weight"),
+            java.util.Map.entry("display", "Display"),
+            java.util.Map.entry("placement_preview", "Placement Preview"),
+            java.util.Map.entry("preview_opacity", "Preview Opacity"));
 
     public static void register(ModContainer container) {
         container.registerConfig(ModConfig.Type.STARTUP, STARTUP_SPEC);
         container.registerConfig(ModConfig.Type.SERVER, SERVER_SPEC);
         container.registerConfig(ModConfig.Type.COMMON, COMMON_SPEC);
+        container.registerConfig(ModConfig.Type.CLIENT, CLIENT_SPEC);
     }
 
     public static final class Startup {
@@ -122,7 +132,33 @@ public final class FurnitureConfig {
         }
     }
 
+    public static final class Client {
+        public final ModConfigSpec.BooleanValue placementPreview;
+        public final ModConfigSpec.DoubleValue previewOpacity;
+
+        Client(ModConfigSpec.Builder builder) {
+            builder.translation(key("display")).push("display");
+            placementPreview = builder
+                    .comment("Show a see-through preview of a piece of furniture where it would be placed.")
+                    .translation(key("placement_preview"))
+                    .define("placement_preview", true);
+            previewOpacity = builder
+                    .comment("How solid the preview looks, from 0.1 (faint) to 0.9.")
+                    .translation(key("preview_opacity"))
+                    .defineInRange("preview_opacity", 0.5, 0.1, 0.9);
+            builder.pop();
+        }
+    }
+
     // ---- Getters that work before the files are loaded ----------------------------------------
+
+    public static boolean placementPreview() {
+        return CLIENT_SPEC.isLoaded() ? CLIENT.placementPreview.get() : CLIENT.placementPreview.getDefault();
+    }
+
+    public static float previewOpacity() {
+        return (float) (double) (CLIENT_SPEC.isLoaded() ? CLIENT.previewOpacity.get() : CLIENT.previewOpacity.getDefault());
+    }
 
     public static boolean moddedWoods() {
         return STARTUP_SPEC.isLoaded() ? STARTUP.moddedWoods.get() : STARTUP.moddedWoods.getDefault();

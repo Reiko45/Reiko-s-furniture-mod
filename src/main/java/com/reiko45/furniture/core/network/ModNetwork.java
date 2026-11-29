@@ -3,6 +3,7 @@ package com.reiko45.furniture.core.network;
 import com.reiko45.furniture.ReikosFurniture;
 import com.reiko45.furniture.core.catalog.CatalogCrafting;
 import com.reiko45.furniture.core.mail.MailboxMenu;
+import com.reiko45.furniture.core.placement.Placement;
 import com.reiko45.furniture.studio.EaselBlock;
 import com.reiko45.furniture.studio.Painting;
 import net.minecraft.core.BlockPos;
@@ -76,11 +77,30 @@ public final class ModNetwork {
         }
     }
 
+    /** Client to server: how far the player has turned the furniture they are about to place (quarter turns). */
+    public record SetPlacementTurn(int turns) implements CustomPacketPayload {
+        public static final Type<SetPlacementTurn> TYPE = new Type<>(ReikosFurniture.id("placement_turn"));
+        public static final StreamCodec<RegistryFriendlyByteBuf, SetPlacementTurn> STREAM_CODEC =
+                ByteBufCodecs.BYTE.<RegistryFriendlyByteBuf>cast().map(b -> new SetPlacementTurn(b), m -> (byte) m.turns());
+
+        @Override
+        public Type<SetPlacementTurn> type() {
+            return TYPE;
+        }
+
+        static void handle(SetPlacementTurn message, IPayloadContext context) {
+            if (context.player() instanceof ServerPlayer player) {
+                Placement.setTurn(player, message.turns());
+            }
+        }
+    }
+
     /** Mod bus listener. */
     public static void register(RegisterPayloadHandlersEvent event) {
         PayloadRegistrar registrar = event.registrar("1");
         registrar.playToServer(SendMail.TYPE, SendMail.STREAM_CODEC, SendMail::handle);
         registrar.playToServer(CatalogCraft.TYPE, CatalogCraft.STREAM_CODEC, CatalogCraft::handle);
         registrar.playToServer(PaintCanvas.TYPE, PaintCanvas.STREAM_CODEC, PaintCanvas::handle);
+        registrar.playToServer(SetPlacementTurn.TYPE, SetPlacementTurn.STREAM_CODEC, SetPlacementTurn::handle);
     }
 }

@@ -291,6 +291,12 @@ public class Portuguese extends RomanceGrammar {
         text(config + "safe_owner_only", "Cofres Só Abrem para o Dono");
         text(config + "village_workshop_weight", "Frequência de Oficinas nas Vilas");
         text(config + "world", "Mundo");
+        text(config + "display", "Exibição");
+        text(config + "placement_preview", "Prévia de Colocação");
+        text(config + "preview_opacity", "Opacidade da Prévia");
+        text("key.categories.reikos_furniture", "Reiko's Furniture");
+        text("key.reikos_furniture.turn", "Girar Móvel");
+        text("message.reikos_furniture.turned", "Móvel girado em %s°");
         text("reikos_furniture.configuration.title", "Configurações do Reiko's Furniture");
 
         text("container.reikos_furniture.furniture_workbench", "Bancada de Marcenaria");

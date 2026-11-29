@@ -5,6 +5,7 @@ import com.reiko45.furniture.bathroom.BathroomFurniture;
 import com.reiko45.furniture.core.display.DisplayRenderer;
 import com.reiko45.furniture.core.mail.Mail;
 import com.reiko45.furniture.core.mail.MailboxScreen;
+import com.reiko45.furniture.core.placement.PlacementClient;
 import com.reiko45.furniture.core.registry.ModBlockEntities;
 import com.reiko45.furniture.core.registry.ModDataComponents;
 import com.reiko45.furniture.core.registry.ModEntities;
@@ -59,6 +60,10 @@ public class ReikosFurnitureClient {
         modBus.addListener(StainClient::registerItemColors);
         NeoForge.EVENT_BUS.addListener(StainClient::onChunkUnload);
         NeoForge.EVENT_BUS.addListener(StainClient::onLevelUnload);
+        // Turning furniture before placing it, and the placement preview.
+        modBus.addListener(PlacementClient::registerKeys);
+        NeoForge.EVENT_BUS.addListener(PlacementClient::onClientTick);
+        NeoForge.EVENT_BUS.addListener(PlacementClient::onRenderLevel);
     }
 
     private static void registerBlockColors(RegisterColorHandlersEvent.Block event) {

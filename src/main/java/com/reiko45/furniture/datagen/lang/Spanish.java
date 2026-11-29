@@ -293,6 +293,12 @@ public class Spanish extends RomanceGrammar {
         text(config + "safe_owner_only", "Las cajas fuertes solo se abren para su dueño");
         text(config + "village_workshop_weight", "Frecuencia de talleres en las aldeas");
         text(config + "world", "Mundo");
+        text(config + "display", "Visualización");
+        text(config + "placement_preview", "Vista previa de colocación");
+        text(config + "preview_opacity", "Opacidad de la vista previa");
+        text("key.categories.reikos_furniture", "Reiko's Furniture");
+        text("key.reikos_furniture.turn", "Girar mueble");
+        text("message.reikos_furniture.turned", "Mueble girado %s°");
         text("reikos_furniture.configuration.title", "Ajustes de Reiko's Furniture");
 
         text("container.reikos_furniture.furniture_workbench", "Mesa de carpintería");
