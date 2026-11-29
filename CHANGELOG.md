@@ -1,5 +1,60 @@
 # Changelog
 
+## 1.5.0
+
+3,152 furniture items in twenty-seven sections (up from 2,799 in twenty-three), new ways to place
+and copy furniture, furnished villages, and five more languages.
+
+### New features
+- **Placement preview:** while you hold a piece, a see-through copy shows where it will go and how it
+  will face, red where it doesn't fit. Press **R** to turn it a quarter turn before placing it (sneak
+  and R for the other way). It can be switched off or made fainter in the client settings.
+- **Room blueprints:** right-click two corners to copy the furniture in a room (up to 16 blocks each
+  way; only the furniture and its stain, never what is stored inside), then build it again anywhere,
+  turned with R. In survival it uses the pieces from your inventory and tells you what is missing.
+- **Catalog search, favorites and shopping list:** search by name, room or style; star pieces; put
+  pieces (or a whole blueprint) on a shopping list that adds up the materials and crafts what it can.
+  The lists are saved on the catalog.
+
+### New rooms
+- **Café & bakery:** an oven that bakes bread, cookies, cake, pumpkin pie and three new treats
+  (croissants, cupcakes and berry muffins), an ice cream maker (chocolate, berry and melon), cake
+  display cases, bakery shelves, a cake stand, a cash register, booth seats that join into booths,
+  bistro tables and chairs, and stand mixers.
+- **Spa & pool:** a hot tub that joins into bigger tubs and bubbles for Regeneration, a sauna heater
+  and benches (steam gives Regeneration to everyone sitting nearby), massage tables, sun loungers,
+  parasols, a pool ladder, a diving board that launches you, and pool floats that sit on the water.
+- **Camping & cabin:** tents, sleeping bags and hammocks you can sleep in, camp chairs, log benches,
+  rocking chairs, a campfire grill, a wood stove, coolers, lantern posts, firewood racks and mounted
+  antlers.
+- **Gym & sports:** a treadmill, exercise bike, weight bench and punching bag that give Speed, Jump
+  Boost, Strength or Haste after a short workout, yoga mats, a dumbbell rack, sports lockers, gold,
+  silver and bronze trophies with a trophy shelf, and a basketball hoop that scores snowballs and gives
+  a redstone pulse.
+
+### Villages
+- Two new **furnished houses** and a **furniture store** for each of the five village types.
+- Vanilla village houses get the mod's beds, and their fence-and-pressure-plate tables become dining
+  tables with chairs.
+- Villagers sleep in the mod's beds (bunk beds, tents, sleeping bags and hammocks too).
+- The furniture maker also sells booth seats, tents, sun loungers and trophies.
+- New settings: furnished house weight, furniture store weight, and whether vanilla houses are
+  furnished.
+
+### Languages
+- **Italian, Polish, Russian, Japanese and Simplified Chinese.** The names follow each language's
+  grammar, and furniture in other mods' woods is named in every language. As with the other
+  translations, corrections from native speakers are welcome.
+
+### Advancements
+- Fresh from the Oven, Spa Day, Happy Camper, No Pain, No Gain and Master Plan (28 in all).
+
+### Fixes
+- The furniture hammer could break the projector screen, string lights on walls and doorbells by
+  turning them. It now refuses to turn them, and any piece that wouldn't fit after turning.
+- The candy bowl had the same recipe as the orange feeding bowl; it now needs sugar in the middle
+  (`TST` / ` T `).
+
 ## 1.4.0
 
 2,799 furniture items in twenty-three sections (up from 1,459 in seventeen), eight furniture styles

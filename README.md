@@ -1,23 +1,28 @@
 # Reiko's Furniture
 
-A furniture mod for **Minecraft 1.21.1** on **NeoForge**. The furniture is split into twenty-three
+A furniture mod for **Minecraft 1.21.1** on **NeoForge**. The furniture is split into twenty-seven
 sections: bedroom, kitchen, dining room, living room, bathroom, office, outdoor, kids' room, laundry
 room, music room, game room, pet corner, decor, garage, library, home bar, nursery & hobby room,
-greenhouse & garden, home theater, art studio, holidays, stone & concrete, and copper & iron.
+greenhouse & garden, home theater, art studio, holidays, stone & concrete, copper & iron, café &
+bakery, spa & pool, camping & cabin, and gym & sports.
 Wooden pieces come in all 11 vanilla wood types (and in the woods of other mods you have installed),
 and fabric pieces in all 16 colors. Beds, chairs, tables, storage, lamps, counters and sofas also come
 in eight **furniture styles**: Rustic, Modern, Royal, Japanese, Medieval, Victorian, Futuristic and
-Beach House. That makes 2,799 furniture items, plus seven foods and drinks, two tools, a watering
-can and a furniture catalog.
+Beach House. That makes 3,152 furniture items, plus thirteen foods and drinks, two tools, a room
+blueprint, a watering can and a furniture catalog.
 
 Furniture can be **repainted** (another wood, color or style) and **stained** with dye, **light
 switches** control lamps without wiring, **mailboxes** send items to other players, the catalog
-**crafts** furniture straight from your inventory, and canvases on easels can be **painted** pixel by
-pixel.
+**crafts** furniture straight from your inventory (and keeps favorites and a shopping list), and
+canvases on easels can be **painted** pixel by pixel. A see-through **preview** shows where a piece
+will go before you place it, the **R** key turns it, and **room blueprints** copy a whole room of
+furniture to build again somewhere else. Villages get **furnished houses** and a **furniture store**,
+and villagers sleep in the mod's beds.
 
 The classic furniture is in the **Reiko's Furniture** creative tab, ordered room by room, and the
 style pieces are in **Reiko's Furniture: Styles**. Each item's tooltip shows its room (and style).
-The mod is in English, Spanish, French, German and Brazilian Portuguese.
+The mod is in English, Spanish, French, German, Brazilian Portuguese, Italian, Polish, Russian,
+Japanese and Simplified Chinese.
 
 ## Furniture
 
@@ -169,6 +174,41 @@ The mod is in English, Spanish, French, German and Brazilian Portuguese.
 | Copper & iron | Copper lamp, table, chair | 4 ages, waxed or not | Age like copper blocks; wax with honeycomb, scrape with an axe |
 | | Wrought-iron garden chair, garden table, bench | 1 each | Sit on the chair and bench |
 | | Wrought-iron lamp post (2 blocks tall) | 1 | Switches on and off |
+| Café & bakery | Oven | 1 | Bakes bread, cookies, cake, pumpkin pie, croissants, cupcakes and berry muffins |
+| | Ice cream maker | 1 | Makes chocolate, berry and melon ice cream |
+| | Cake display case | 11 woods | Shows three items behind glass |
+| | Bakery shelf | 11 woods | Wall shelf, shows three items |
+| | Cake stand | 1 | Shows one item |
+| | Cash register | 1 | Storage, 1 row; rings when you open it |
+| | Booth seat | 16 colors | Sit on it; joins into long booths |
+| | Bistro table, bistro chair | 11 woods each | Sit on the chair |
+| | Stand mixer | 16 colors | Whirs for a while when you click it |
+| Spa & pool | Hot tub | 1 | Fill it with a water bucket; joins into bigger tubs; sit in it, and switch on the bubbles (sneak and right-click, or redstone) for Regeneration |
+| | Sauna heater | 1 | Right-click it with a water bottle for 30 seconds of steam |
+| | Sauna bench | 11 woods | Sit on it; steam from a heater within 4 blocks gives Regeneration |
+| | Massage table, sun lounger | 16 colors each | Lie on them |
+| | Parasol (2 blocks tall) | 16 colors | Decoration |
+| | Pool ladder | 1 | On walls; climb it, under water too |
+| | Diving board | 1 | Jump from it to fly up and forward |
+| | Pool float | 16 colors | Goes on water like a lily pad; sit on it |
+| Camping & cabin | Tent, sleeping bag, hammock | 16 colors each | Sleep in them and set your spawn point |
+| | Camp chair | 16 colors | Sit on it |
+| | Log bench, rocking chair | 11 woods each | Sit on them |
+| | Campfire grill | 1 | Cooks food on top like the grill, and smokes |
+| | Wood stove | 1 | Cooks food like the stove and lights the room while it burns |
+| | Cooler | 16 colors | Storage, 1 row |
+| | Lantern post | 11 woods | Switches on and off |
+| | Firewood rack, mounted antlers | 11 woods, 1 | Decoration |
+| Gym & sports | Treadmill | 1 | Switch it on and run on it: ten seconds give Speed for a minute |
+| | Exercise bike | 1 | Sit on it: ten seconds give Jump Boost for a minute |
+| | Weight bench | 1 | Sit on it: ten seconds give Strength for a minute |
+| | Punching bag | 16 colors | Hangs from the ceiling and swings: ten punches give Haste for a minute |
+| | Yoga mat | 16 colors | Sit on it |
+| | Dumbbell rack | 1 | Decoration |
+| | Sports locker (2 blocks tall) | 16 colors | Storage, 3 rows |
+| | Gold, silver and bronze trophy | 1 each | Decoration |
+| | Trophy shelf | 11 woods | Wall shelf, shows three items |
+| | Basketball hoop | 1 | A snowball thrown through the net scores and sends a redstone pulse |
 | Decor | Light switch | 1 | Turns up to 32 linked lamps on and off |
 | Outdoor | Mailbox | 11 woods | Send items to other players; the flag goes up when there is mail |
 | Any room | Furniture workbench | 1 | Turns planks into wooden furniture; furniture makers work here |
@@ -299,13 +339,35 @@ piece and the style's material, or sneak and right-click a placed classic piece 
 - **Copper:** copper furniture ages like copper blocks, from shiny to green. Copper lamps give less
   light as they age. Wax it with honeycomb to keep its look, and scrape it with an axe to take off a
   stage or the wax.
-- Furniture faces you when placed, and most pieces can be placed underwater (waterlogged). Wooden
-  and wool furniture can burn, except crimson and warped wood.
+- **Café & bakery:** the oven bakes and the ice cream maker churns (see Food and drink). Display cases,
+  bakery shelves and the cake stand hold items like shelves. The cash register rings when you open
+  it. Booth seats join into long booths, like sofas. Click the stand mixer to run it for a while.
+- **Spa & pool:** fill the hot tub with a water bucket and empty it with a bucket; tubs next to each
+  other join into a bigger one. Sneak and right-click it with an empty hand (or power it) to switch the
+  bubbles on, and right-click to sit in it: while it bubbles you get Regeneration. Right-click the sauna heater with a water
+  bottle for 30 seconds of steam, and everyone sitting on a sauna bench within 4 blocks gets
+  Regeneration. Pool ladders hang on walls and can be climbed under water. Jumping from a diving board
+  sends you up and forward. Pool floats go on the water surface like lily pads, and you can sit on
+  them.
+- **Camping & cabin:** tents, sleeping bags and hammocks are beds: sleep through the night and set
+  your spawn. The campfire grill cooks food on top like the grill, and the wood stove cooks like the
+  stove and lights the room while it burns.
+- **Gym & sports:** a workout gives a buff for a minute: run on a switched-on treadmill for ten
+  seconds (Speed), sit on the exercise bike (Jump Boost) or the weight bench (Strength) for ten
+  seconds, or punch a punching bag ten times (Haste). After that you need a minute's rest before the
+  next workout. Throw a snowball through the basketball hoop's net to score: it plays a sound and
+  gives a short redstone pulse.
+- **Placing furniture:** while you hold a piece, a see-through preview shows where it will go and how it
+  will face, and turns red where it doesn't fit. Press **R** to turn it a quarter turn (sneak and R for
+  the other way) before you place it. Pieces on walls follow the wall instead. The preview can be
+  switched off or made more see-through in the settings.
+- Furniture faces you when placed (unless you turned it with R), and most pieces can be placed
+  underwater (waterlogged). Wooden and wool furniture can burn, except crimson and warped wood.
 
 ## Food and drink
 
-The coffee machine, toaster, blender, espresso machine, popcorn machine, pottery wheel and sewing
-machine make things. Right-click an appliance with the ingredients
+The coffee machine, toaster, blender, espresso machine, popcorn machine, oven, ice cream maker,
+pottery wheel and sewing machine make things. Right-click an appliance with the ingredients
 (and the glass bottle for drinks) to put them in. When they match a recipe the appliance starts,
 and the result pops out when it is done. Right-click with an empty hand to take the ingredients back
 before it starts.
@@ -319,10 +381,18 @@ before it starts.
 | Espresso | Espresso machine | Two cocoa beans, glass bottle | 4 s | Haste for 60 seconds |
 | Latte | Espresso machine | Cocoa beans, milk bucket, sugar, glass bottle | 6 s | Very filling, Speed for 15 seconds |
 | Popcorn (2) | Popcorn machine | Two wheat seeds, paper | 5 s | A quick snack |
+| Bread (2) | Oven | Three wheat | 5 s | |
+| Cookies (8) | Oven | Two wheat, cocoa beans | 5 s | |
+| Cake | Oven | Wheat, sugar, egg, milk bucket | 8 s | |
+| Pumpkin pie | Oven | Pumpkin, sugar, egg | 6 s | |
+| Croissants (3) | Oven | Two wheat, milk bucket | 6 s | As filling as bread |
+| Cupcakes (2) | Oven | Wheat, sugar, egg, cocoa beans | 6 s | A sweet snack |
+| Berry muffins (2) | Oven | Wheat, sugar, sweet berries | 6 s | As filling as bread |
+| Chocolate, berry or melon ice cream (2) | Ice cream maker | Snowball, milk bucket, sugar, and cocoa beans, sweet berries or a melon slice | 6 s | A cool snack |
 | Vase | Pottery wheel | Three clay balls | 6 s | A terracotta vase; craft it with a dye to color it |
 | Floor cushions (2) | Sewing machine | Wool of the color, string | 4 s | A seat |
 
-Drinks give the glass bottle back. The recipes are data files (recipe type
+Drinks give the glass bottle back, and milk buckets come back empty. The recipes are data files (recipe type
 `reikos_furniture:appliance`), so a datapack can add or change them.
 
 ## Furniture workbench
@@ -339,11 +409,19 @@ beds, sinks, counters, bookshelves, glass pieces and so on) are made at a crafti
 ## Furniture tools
 
 - **Furniture hammer:** right-click a placed piece to turn it clockwise, or sneak and right-click to
-  turn it the other way. Two-block-tall pieces turn as a whole. Beds, bunk beds, bathtubs, doors and
-  the chalkboard can't be turned.
+  turn it the other way. Two-block-tall pieces turn as a whole. Beds, bunk beds, bathtubs, doors, the
+  chalkboard, the projector screen and string lights on walls can't be turned, and neither can a piece
+  that wouldn't fit after turning (like a doorbell, which needs its wall).
 - **Moving dolly:** right-click a storage piece to pick it up with everything inside, then right-click
   where you want it. It is put down facing you, contents and all. A safe only moves for its owner. The
   server can limit the dolly to empty storage (see Settings).
+- **Room blueprint:** right-click one corner of a room and then the opposite corner (up to 16 blocks
+  each way) to copy the furniture in between: only the mod's furniture, with its wood stain, never what
+  is stored inside. Then right-click where you want the copy: a preview of the whole room shows first,
+  and R turns it. In survival it uses one of each piece from your inventory (and a dye for each stain),
+  builds what it can and tells you what is missing; in creative it is free. Pieces join up again (sofas,
+  counters, tables), and safes and mailboxes belong to whoever builds them. Sneak and right-click the
+  air to clear the blueprint. Rename it in an anvil to keep a library of rooms.
 
 ## Furniture catalog
 
@@ -354,25 +432,36 @@ and what it costs at the furniture workbench. Click **Craft** to make it with th
 inventory, without a crafting table or workbench (shift-click to make as many as you can, up to a
 stack). The button is greyed out when you don't have the materials.
 
+- **Search:** type in the box at the top to find pieces by name (in your language), room or style.
+- **Favorites:** click the star next to a piece; your favorites have their own section at the top.
+- **Shopping list:** click **+ List** to put a piece on the list (shift-click for four), or hold a
+  filled room blueprint in your other hand and click **+ Blueprint** to add all its pieces. The list
+  adds up the materials you need and shows how many you have, and **Craft What I Can** makes as much
+  of the list as your materials allow.
+
+Favorites and the shopping list are saved on the catalog itself, so they go wherever the book goes.
+
 ## Advancements
 
-The **Reiko's Furniture** advancement tab has twenty-three advancements, among them Take a Seat,
+The **Reiko's Furniture** advancement tab has twenty-eight advancements, among them Take a Seat,
 Coffee Break, Interior Designer (turn furniture with the hammer), Heavy Lifting (move storage with the
 dolly), A Matter of Style, Bullseye!, High Score, Fresh Laundry, Who's a Good Boy?, You've Got Mail,
 Let There Be Light (link five lamps to one switch), Movie Night (watch a film from a recliner), The
 Artist (sign a painting), Green Thumb, Deck the Halls, A Fresh Coat (stain or repaint a piece), Copper
-Age (wax copper furniture) and the challenge Home Sweet Home: own a piece from every room. Datapacks
-can use the `reikos_furniture:furniture_action` trigger, with an `action` of `hammer`, `dolly`,
-`piano`, `bullseye`, `arcade_high_score`, `wash`, `pet_fed`, `repaint`, `light_switch`, `mail`,
-`green_thumb`, `movie_night`, `the_artist` or `deck_the_halls`.
+Age (wax copper furniture), Fresh from the Oven, Spa Day (relax in a bubbling hot tub), Happy Camper
+(sleep in a tent), No Pain, No Gain (finish a workout), Master Plan (build a room from a blueprint) and
+the challenge Home Sweet Home: own a piece from every room. Datapacks can use the
+`reikos_furniture:furniture_action` trigger, with an `action` of `hammer`, `dolly`, `piano`,
+`bullseye`, `arcade_high_score`, `wash`, `pet_fed`, `repaint`, `light_switch`, `mail`, `green_thumb`,
+`movie_night`, `the_artist`, `deck_the_halls`, `bake`, `spa_day`, `workout` or `blueprint`.
 
 ## Furniture maker villager
 
 The furniture workbench is a job site. An unemployed villager near one becomes a **furniture
 maker**, with a canvas apron and a pencil behind the ear. Furniture makers buy planks, logs and wool,
-and sell furniture: chairs, table lamps, light switches, rugs, coffee tables and mailboxes at the first
-levels, then floor lamps, bookshelves, vases, sofas, beds, record players and presents, and at Master
-level TVs, fridges, arcade cabinets and pianos.
+and sell furniture: chairs, table lamps, light switches, rugs, coffee tables, mailboxes and booth seats
+at the first levels, then floor lamps, bookshelves, vases, tents, sun loungers, sofas, beds, record
+players, presents and trophies, and at Master level TVs, fridges, arcade cabinets and pianos.
 
 ### Village workshops
 
@@ -380,6 +469,22 @@ New plains, desert, savanna, snowy and taiga villages can have a **furniture mak
 small house in the village's own materials with a furniture workbench, a workshop bench, a pegboard
 and toolbox, a dining set, a style armchair, a lamp, a rug and a bed, a light switch by the door that
 works the lamp, and a mailbox outside. A villager lives there and soon becomes a furniture maker. How often workshops appear is a setting.
+
+### Furnished villages
+
+- **Furnished houses:** two new houses for each of the five village types, in the village's own
+  materials, with the mod's beds, a kitchen, a dining set, a sofa or armchairs, lamps and a rug.
+- **Furniture store:** a bigger shop with a furniture workbench (so a furniture maker works there),
+  furniture on display and a sofa corner; the furniture maker's trades are the shop.
+- **Vanilla houses:** the houses villages already have get a few of the mod's pieces too. Their beds
+  become the mod's beds in the same color, and a fence with a pressure plate on top (the vanilla
+  table) becomes a dining table, with the stairs next to it turned into dining chairs. Job sites,
+  chests and everything else stay as they are.
+- **Villagers sleep in the mod's beds:** every bed in the mod (bunk beds, tents, sleeping bags and
+  hammocks too) counts as a home for villagers.
+
+How often the new buildings appear, and whether vanilla houses are furnished, are settings. They only
+change villages generated after the change.
 
 ## Settings
 
@@ -390,6 +495,11 @@ The settings can be changed in game (Mods, Reiko's Furniture, Config) or in the 
 | Furniture in other mods' woods | `config/reikos_furniture-startup.toml` | on | Make wooden furniture in other mods' woods |
 | Styles in other mods' woods | `config/reikos_furniture-startup.toml` | on | Also make the style pieces in those woods |
 | Village workshop weight | `config/reikos_furniture-common.toml` | 2 | How often villages have a workshop (0 turns them off) |
+| Furnished house weight | `config/reikos_furniture-common.toml` | 3 | How often villages have each furnished house (0 turns them off) |
+| Furniture store weight | `config/reikos_furniture-common.toml` | 1 | How often villages have a furniture store (0 turns it off) |
+| Furnish vanilla village houses | `config/reikos_furniture-common.toml` | on | Put the mod's beds, tables and chairs in vanilla village houses |
+| Placement preview | `config/reikos_furniture-client.toml` | on | Show where a piece will go before you place it |
+| Preview opacity | `config/reikos_furniture-client.toml` | 0.5 | How solid the preview looks, from 0.1 to 0.9 |
 | Laundry cycle | world's `serverconfig/reikos_furniture-server.toml` | 5 seconds | How long the washing machine and dryer run |
 | Appliance speed | world's `serverconfig/reikos_furniture-server.toml` | 1.0 | Multiplier for how fast the kitchen and bar appliances work |
 | Safes only open for their owner | world's `serverconfig/reikos_furniture-server.toml` | on | Turn off to let anyone open safes |
@@ -399,18 +509,22 @@ The startup settings change which blocks exist, so every player and the server n
 
 ## Languages
 
-The mod is translated into Spanish (`es_es`), French (`fr_fr`), German (`de_de`) and Brazilian
-Portuguese (`pt_br`). Furniture names follow each language's grammar ("Mesita de noche de roble",
-"Table de chevet en chêne", "Eichenholz-Nachttisch", "Criado-Mudo de Carvalho"), and furniture in
-other mods' woods gets names in every language too. The translations were made without a native
-speaker's review, so corrections are welcome.
+The mod is translated into Spanish (`es_es`), French (`fr_fr`), German (`de_de`), Brazilian
+Portuguese (`pt_br`), Italian (`it_it`), Polish (`pl_pl`), Russian (`ru_ru`), Japanese (`ja_jp`) and
+Simplified Chinese (`zh_cn`). Furniture names follow each language's grammar ("Mesita de noche de
+roble", "Table de chevet en chêne", "Eichenholz-Nachttisch", "Criado-Mudo de Carvalho", "Comodino di
+quercia", "Dębowa szafka nocna", "Тумбочка из тёмного дуба", "オークのナイトテーブル", "橡木床头柜"), and
+furniture in other mods' woods gets names in every language too (in Polish and Russian as "Szafka
+nocna (Fir)", since the wood's name can't take the adjective's endings). The translations were made
+without a native speaker's review, so corrections are welcome.
 
 ## Recipe viewers (JEI and EMI)
 
 If you have [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) or
 [EMI](https://modrinth.com/mod/emi) installed, they show two extra recipe pages: **Furniture
 Workbench** (the planks each piece costs) and **Kitchen Appliances** (what each appliance makes, from
-what, and how long it takes, also for the popcorn machine, pottery wheel and sewing machine). Crafting
+what, and how long it takes, also for the popcorn machine, oven, ice cream maker, pottery wheel and
+sewing machine). Crafting
 table recipes show up as usual. Neither mod is needed to play.
 
 ## Other mods
@@ -589,7 +703,7 @@ carpet or terracotta of the color you want.
 | Gravestone | ` S ` / `SSS` / `SSS` | S = stone | 1 |
 | Fake cobweb | `T T` / ` T ` / `T T` | T = string | 1 |
 | Hanging bats | Shapeless | Black wool, string and leather | 1 |
-| Candy bowl | `T T` / ` T ` | T = orange terracotta | 1 |
+| Candy bowl | `TST` / ` T ` | T = orange terracotta, S = sugar | 1 |
 | Witch's cauldron | Shapeless | A cauldron, a slime ball and glowstone dust | 1 |
 | Stone or concrete dining table | `MMM` / ` M ` / ` M ` | M = the stone or concrete (see below) | 1 |
 | Stone coffee table | `MMM` / `M M` | | 1 |
@@ -604,17 +718,59 @@ carpet or terracotta of the color you want.
 | Wrought-iron garden table | `III` / ` B ` / `BBB` | B = iron bars, I = iron ingot | 1 |
 | Wrought-iron bench | `B B` / `III` / `B B` | B = iron bars, I = iron ingot | 1 |
 | Wrought-iron lamp post | `L` / `B` / `B` | L = lantern, B = iron bars | 1 |
+| Oven | `WWW` / `WFW` / `III` | W = white concrete, F = furnace, I = iron ingot | 1 |
+| Ice cream maker | `GPG` / `PSP` / `III` | G = glass pane, P = pink concrete, S = snowball, I = iron ingot | 1 |
+| Cake display case | `GGG` / `G G` / `PPP` | G = glass pane | 1 |
+| Bakery shelf | `SSS` / `W W` | W = wheat | 2 |
+| Cake stand | ` G ` / `GQG` / ` Q ` | G = glass pane, Q = white terracotta | 1 |
+| Cash register | `NGN` / `ICI` | N = gold nugget, G = glass pane, I = iron ingot, C = chest | 1 |
+| Booth seat | `  W` / `WWW` / `PPP` | W = wool of the color, P = any planks | 2 |
+| Bistro table | `SSS` / ` I ` / ` N ` | I = iron ingot, N = iron nugget | 1 |
+| Bistro chair | `N  ` / `SSS` / `N N` | N = iron nugget | 2 |
+| Stand mixer | `CI` / `CB` / `CC` | C = concrete of the color, I = iron ingot, B = bowl | 1 |
+| Hot tub | `Q Q` / `QWQ` / `QRQ` | Q = quartz block, W = water bucket, R = redstone | 1 |
+| Sauna heater | `CCC` / `IMI` / `III` | C = cobblestone, I = iron ingot, M = magma block | 1 |
+| Sauna bench | `SSS` / `P P` | | 2 |
+| Massage table | `WWW` / `L L` | W = wool of the color, L = any log | 1 |
+| Sun lounger | `  W` / `WWW` / `N N` | W = wool of the color, N = iron nugget | 1 |
+| Parasol | `WWW` / ` S ` / ` S ` | W = wool of the color, S = stick | 1 |
+| Pool float | ` C ` / `C C` / ` C ` | C = carpet of the color | 1 |
+| Pool ladder | `N N` / `NNN` / `N N` | N = iron nugget | 3 |
+| Diving board | `WWW` / ` I ` | W = white concrete, I = iron ingot | 1 |
+| Tent | ` S ` / `WWW` / `W W` | S = stick, W = wool of the color | 1 |
+| Sleeping bag | `CCC` / `WWW` | C = carpet and W = wool of the color | 1 |
+| Hammock | `T T` / `WWW` / `L L` | T = string, W = wool of the color, L = any log | 1 |
+| Camp chair | `S S` / `WWW` / `S S` | S = stick, W = wool of the color | 1 |
+| Log bench | `LLL` / `L L` | | 2 |
+| Rocking chair | `P  ` / `PSP` / `SSS` | | 1 |
+| Campfire grill | `BBB` / ` C ` / `SSS` | B = iron bars, C = campfire, S = cobblestone | 1 |
+| Wood stove | ` B ` / `IFI` / `III` | B = iron bars, I = iron ingot, F = furnace | 1 |
+| Cooler | `CCC` / `CIC` | C = concrete of the color, I = ice | 1 |
+| Lantern post | `LN` / `L ` / `L ` | N = lantern | 1 |
+| Firewood rack | `PLP` / `PLP` | | 1 |
+| Mounted antlers | `B B` / ` P ` | B = bone, P = any planks | 1 |
+| Treadmill | `I  ` / `BBB` / `IRI` | I = iron ingot, B = black carpet, R = redstone | 1 |
+| Exercise bike | `W I` / `III` / `I I` | W = black wool, I = iron ingot | 1 |
+| Weight bench | `WWW` / `I I` | W = black wool, I = iron ingot | 1 |
+| Punching bag | ` N ` / `WWW` / `WWW` | N = chain, W = wool of the color | 1 |
+| Yoga mat | `CCC` | C = carpet of the color | 1 |
+| Dumbbell rack | `NNN` / `III` / `I I` | N = iron nugget, I = iron ingot | 1 |
+| Sports locker | `CNC` / `CHC` / `CCC` | C = concrete of the color, N = iron nugget, H = chest | 1 |
+| Gold, silver and bronze trophy | `MMM` / ` M ` / ` S ` | M = gold, iron or copper ingot, S = smooth stone slab | 1 |
+| Trophy shelf | `SSS` / `N N` | N = gold nugget | 2 |
+| Basketball hoop | `WWW` / `ITI` | W = white concrete, I = iron ingot, T = string | 1 |
 | Light switch | Shapeless | A lever and white terracotta | 1 |
 | Mailbox | `PPP` / `PCP` / ` L ` | C = chest | 1 |
 | Style pieces | Shapeless | The classic piece + the style's material (see Furniture styles) | 1 |
 | Furniture hammer | `IPI` / ` S ` / ` S ` | I = iron ingot, P = any planks, S = stick | 1 |
 | Moving dolly | `S  ` / `S  ` / `INI` | S = stick, I = iron ingot, N = iron nugget | 1 |
+| Room blueprint | Shapeless | Paper, blue dye and an iron nugget | 1 |
 | Furniture catalog | Shapeless | A book and any planks | 1 |
 | Furniture workbench | ` I ` / `PTP` / `P P` | I = iron ingot, T = crafting table, P = any planks | 1 |
 
 The stones are white marble (calcite), black marble (polished deepslate), quartz (quartz block),
 blackstone (polished blackstone) and stone bricks; concrete pieces use concrete of the color. Vases,
-popcorn and floor cushions are made in appliances (see Food and drink).
+popcorn, floor cushions and the café's food are made in appliances (see Food and drink).
 
 ## Building and running
 
@@ -624,10 +780,10 @@ You need Java 21. The Gradle wrapper downloads everything else.
 ./gradlew build
 ```
 
-The mod jar is written to `build/libs/reikos_furniture-1.4.0.jar`. Put it in the `mods` folder of a
-Minecraft 1.21.1 NeoForge install. The jar is about 14 MB. With 2,799 pieces (about 2,900 blocks) the
+The mod jar is written to `build/libs/reikos_furniture-1.5.0.jar`. Put it in the `mods` folder of a
+Minecraft 1.21.1 NeoForge install. The jar is about 16 MB. With 3,152 pieces (about 3,250 blocks) the
 game takes a few seconds longer to start; in testing it reached the world in under 30 seconds, even
-with software rendering. Each wood mod adds about 190 blocks per wood (70 with styles in other mods'
+with software rendering. Each wood mod adds about 200 blocks per wood (80 with styles in other mods'
 woods turned off).
 
 Other useful tasks:
@@ -651,13 +807,13 @@ checks that `src/generated` is up to date. The jar is attached to each run as a 
 
 To publish a release:
 
-1. Set `mod_version` in `gradle.properties`, for example `1.4.0`.
+1. Set `mod_version` in `gradle.properties`, for example `1.5.0`.
 2. Push a tag with the same version:
    ```bash
-   git tag v1.4.0
+   git tag v1.5.0
    ```
    ```bash
-   git push origin v1.4.0
+   git push origin v1.5.0
    ```
 3. GitHub builds and tests the mod and creates a release with the jar attached.
 
@@ -682,7 +838,9 @@ src/main/java/com/reiko45/furniture/
     registry/                  Block entities, sounds, recipe types, the creative tabs
     workbench/                 Furniture workbench block, recipe type, menu and screen
     tool/                      Furniture hammer and moving dolly
-    catalog/                   The furniture catalog item and screen
+    placement/                 How each piece is laid out, the placement preview and the R key
+    blueprint/                 Room blueprints: copying and building rooms of furniture
+    catalog/                   The furniture catalog item and screen, its search, favorites and list
     advancement/               The furniture_action trigger and the advancement tab
     config/                    The settings
     repaint/                   Changing a placed piece's wood, color or style
@@ -692,14 +850,14 @@ src/main/java/com/reiko45/furniture/
     network/                   The packets (painting a canvas, crafting from the catalog, sending mail)
   bedroom/  kitchen/  dining/  livingroom/  bathroom/  office/  outdoor/  kids/
   laundry/  music/  gameroom/  pets/  decor/  garage/  library/  bar/  nursery/
-  greenhouse/  theater/  studio/  holiday/
+  greenhouse/  theater/  studio/  holiday/  cafe/  spa/  camping/  gym/
     <Room>Furniture.java       The room's blocks
     <Room>Data.java            The room's models and recipes (used by runData)
   studio/                      Also the paint screen and the renderers that draw canvases
   material/                    Stone, concrete, copper and wrought-iron furniture (the last two rooms)
   styles/                      The pieces of the eight styles
   kitchen/appliance/           The appliances (coffee machine to sewing machine) and their recipe type
-  villager/                    The furniture maker profession, trades and village workshops
+  villager/                    The furniture maker profession, trades, village workshops and furnished villages
   compat/                      JEI, EMI, Jade and WTHIT plugins (only loaded when those mods are installed)
   datagen/                     Data generation shared by all rooms
     lang/                      The translations: one grammar and word list per language
@@ -709,7 +867,7 @@ src/main/resources/assets/reikos_furniture/
   models/block/template/style/<style>/  Templates of the style pieces
   textures/                    The mod's own textures (written by tools/textures)
   sounds/                      The mod's own sounds (written by tools/sounds)
-src/main/resources/data/reikos_furniture/structure/village/  The village workshops (written by tools/structures)
+src/main/resources/data/reikos_furniture/structure/village/  The workshops, furnished houses and furniture stores (written by tools/structures)
 src/generated/resources/       Output of runData (do not edit by hand)
 tools/                         Python scripts that make the templates, textures, sounds and workshops
 ```
@@ -730,7 +888,7 @@ commit the results.
 | `python3 tools/models/generate_all.py` | Python 3 | Rewrites every model template from the room scripts in `tools/models/` |
 | `python3 tools/textures/generate_textures.py` | Pillow | Draws the fabrics, appliance fronts, screens, films, posters, marble, style materials, food items and villager clothes |
 | `python3 tools/sounds/generate_sounds.py` | numpy, ffmpeg | Makes the sounds (microwave ding, toilet flush, washer, projector, popcorn, ...) as `.ogg` files |
-| `python3 tools/structures/generate_workshops.py` | Python 3 | Builds the five village workshops as structure files |
+| `python3 tools/structures/generate_workshops.py` | Python 3 | Builds the village workshops, furnished houses and furniture stores (for all five village types) as structure files |
 | `python3 tools/check_textures.py` | Python 3 | Checks that every texture a model uses exists (run `./gradlew build` first) |
 
 To change a piece's shape, edit its room script in `tools/models/` (for example `tools/models/office.py`).
@@ -751,8 +909,9 @@ Then run `generate_all.py` and `./gradlew runData`.
 4. Run `./gradlew runData`.
 
 Names, loot tables and mining tags are generated automatically, and the piece is made in other
-mods' woods too. For the other languages, add the piece's word (with its grammatical gender) to each
-class in `datagen/lang/`; `runData` stops with a list of anything missing.
+mods' woods too. For the other languages, add the piece's word (with its grammatical gender, and
+`nounPlural` where the word is plural) to each class in `datagen/lang/`; `runData` stops with a list
+of anything missing.
 
 ### Adding a room
 
