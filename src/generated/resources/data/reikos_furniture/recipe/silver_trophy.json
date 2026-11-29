@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "minecraft:smooth_stone_slab"
+    }
+  },
+  "pattern": [
+    "MMM",
+    " M ",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:silver_trophy"
+  }
+}

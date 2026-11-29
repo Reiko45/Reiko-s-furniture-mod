@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:black_carpet"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "I  ",
+    "BBB",
+    "IRI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:treadmill"
+  }
+}

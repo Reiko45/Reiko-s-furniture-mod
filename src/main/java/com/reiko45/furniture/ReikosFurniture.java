@@ -106,6 +106,7 @@ public class ReikosFurniture {
         com.reiko45.furniture.cafe.CafeFurniture.init();
         com.reiko45.furniture.spa.SpaFurniture.init();
         com.reiko45.furniture.camping.CampingFurniture.init();
+        com.reiko45.furniture.gym.GymFurniture.init();
         StyleFurniture.init();
         Workbench.init();
         Tools.init();
@@ -127,6 +128,7 @@ public class ReikosFurniture {
         FurnitureActionTrigger.TRIGGERS.register(modBus);
         Stains.ATTACHMENT_TYPES.register(modBus);
         com.reiko45.furniture.core.placement.Placement.ATTACHMENT_TYPES.register(modBus);
+        com.reiko45.furniture.gym.Workouts.ATTACHMENT_TYPES.register(modBus);
         modBus.addListener(ModNetwork::register);
         FurnitureMaker.POI_TYPES.register(modBus);
         FurnitureMaker.PROFESSIONS.register(modBus);
@@ -143,6 +145,7 @@ public class ReikosFurniture {
         NeoForge.EVENT_BUS.addListener(FurnitureMaker::addTrades);
         NeoForge.EVENT_BUS.addListener(VillageWorkshops::onServerAboutToStart);
         NeoForge.EVENT_BUS.addListener(Repaint::onRightClickBlock);
+        NeoForge.EVENT_BUS.addListener(com.reiko45.furniture.gym.Workouts::onPlayerTick);
         NeoForge.EVENT_BUS.addListener(Stains::onBlockDrops);
         NeoForge.EVENT_BUS.addListener(Stains::onBreak);
         NeoForge.EVENT_BUS.addListener(Stains::onNeighborNotify);

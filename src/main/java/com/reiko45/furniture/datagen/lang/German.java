@@ -137,6 +137,10 @@ public class German extends Grammar {
         noun("cooler", "Kühlbox", F);
         noun("lantern_post", "Laternenpfahl", M);
         noun("firewood_rack", "Brennholzregal", N);
+        noun("punching_bag", "Sandsack", M);
+        noun("yoga_mat", "Yogamatte", F);
+        noun("sports_locker", "Spind", M);
+        noun("trophy_shelf", "Pokalregal", N);
         noun("armchair", "Sessel", M);
         noun("baby_mobile", "Mobile", N);
         noun("bar_stool", "Barhocker", M);
@@ -204,6 +208,14 @@ public class German extends Grammar {
         single("campfire_grill", "Lagerfeuergrill");
         single("wood_stove", "Holzofen");
         single("mounted_antlers", "Wandgeweih");
+        single("treadmill", "Laufband");
+        single("exercise_bike", "Heimtrainer");
+        single("weight_bench", "Hantelbank");
+        single("dumbbell_rack", "Hantelständer");
+        single("gold_trophy", "Goldpokal");
+        single("silver_trophy", "Silberpokal");
+        single("bronze_trophy", "Bronzepokal");
+        single("basketball_hoop", "Basketballkorb");
         single("projector_screen", "Projektionsleinwand");
         single("projector", "Projektor");
         single("popcorn_machine", "Popcornmaschine");
@@ -490,6 +502,10 @@ public class German extends Grammar {
         text(room + "cafe", "Café & Bäckerei");
         text(room + "spa", "Spa & Pool");
         text(room + "camping", "Camping & Hütte");
+        text(room + "gym", "Fitness & Sport");
+        text("message.reikos_furniture.workout_progress", "Training: %s %%");
+        text("message.reikos_furniture.workout_done", "Training geschafft: %s für eine Minute!");
+        text("message.reikos_furniture.workout_rest", "Ruh dich vor dem nächsten Training aus");
         text("message.reikos_furniture.hot_tub_empty", "Füll den Whirlpool zuerst mit einem Wassereimer");
         text("item.reikos_furniture.croissant", "Croissant");
         text("item.reikos_furniture.cupcake", "Cupcake");

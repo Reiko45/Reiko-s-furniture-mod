@@ -101,6 +101,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "gym": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#reikos_furniture:rooms/gym"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "holiday": {
       "conditions": {
         "items": [
@@ -353,6 +363,9 @@
     ],
     [
       "camping"
+    ],
+    [
+      "gym"
     ]
   ],
   "rewards": {

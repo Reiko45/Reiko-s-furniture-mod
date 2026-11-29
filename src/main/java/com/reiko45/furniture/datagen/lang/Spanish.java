@@ -130,6 +130,10 @@ public class Spanish extends RomanceGrammar {
         noun("cooler", "Nevera portátil", F);
         noun("lantern_post", "Poste de farol", M);
         noun("firewood_rack", "Leñero", M);
+        noun("punching_bag", "Saco de boxeo", M);
+        noun("yoga_mat", "Esterilla de yoga", F);
+        noun("sports_locker", "Taquilla", F);
+        noun("trophy_shelf", "Estante de trofeos", M);
         noun("armchair", "Sillón", M);
         noun("baby_mobile", "Móvil de cuna", M);
         noun("bar_stool", "Taburete de bar", M);
@@ -195,6 +199,14 @@ public class Spanish extends RomanceGrammar {
         single("campfire_grill", "Parrilla de fogata");
         single("wood_stove", "Estufa de leña");
         single("mounted_antlers", "Cornamenta de pared");
+        single("treadmill", "Cinta de correr");
+        single("exercise_bike", "Bicicleta estática");
+        single("weight_bench", "Banco de pesas");
+        single("dumbbell_rack", "Soporte de mancuernas");
+        single("gold_trophy", "Trofeo de oro");
+        single("silver_trophy", "Trofeo de plata");
+        single("bronze_trophy", "Trofeo de bronce");
+        single("basketball_hoop", "Canasta de baloncesto");
         single("projector_screen", "Pantalla de proyección");
         single("projector", "Proyector");
         single("popcorn_machine", "Máquina de palomitas");
@@ -481,6 +493,10 @@ public class Spanish extends RomanceGrammar {
         text(room + "cafe", "Cafetería y panadería");
         text(room + "spa", "Spa y piscina");
         text(room + "camping", "Camping y cabaña");
+        text(room + "gym", "Gimnasio y deporte");
+        text("message.reikos_furniture.workout_progress", "Entrenamiento: %s %%");
+        text("message.reikos_furniture.workout_done", "¡Entrenamiento terminado: %s durante un minuto!");
+        text("message.reikos_furniture.workout_rest", "Descansa antes del próximo entrenamiento");
         text("message.reikos_furniture.hot_tub_empty", "Llena primero el jacuzzi con un cubo de agua");
         text("item.reikos_furniture.croissant", "Cruasán");
         text("item.reikos_furniture.cupcake", "Cupcake");

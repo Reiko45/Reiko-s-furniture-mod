@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/gym/sports_locker_lower_open",
+  "textures": {
+    "color": "minecraft:block/orange_concrete"
+  }
+}

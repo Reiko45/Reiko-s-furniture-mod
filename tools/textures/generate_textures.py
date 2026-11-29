@@ -757,6 +757,20 @@ def cafe_foods():
     ice_cream((0x8C, 0xD8, 0x6A), (0x5E, 0xA8, 0x44), "melon_ice_cream")
 
 
+def treadmill_belt():
+    """A dark rubber belt with ribs that run along it (an animated strip of 8 frames)."""
+    frames = 8
+    img = Image.new("RGBA", (16, 16 * frames), (0, 0, 0, 255))
+    px = img.load()
+    belt, rib, edge = (0x2E, 0x2E, 0x32), (0x48, 0x48, 0x4E), (0x22, 0x22, 0x26)
+    for f in range(frames):
+        for y in range(16):
+            for x in range(16):
+                c = edge if x in (0, 15) else rib if (y + f * 2) % 4 == 0 else belt
+                px[x, f * 16 + y] = c + (255,)
+    save(img, "block/gym/treadmill_belt.png", frametime=2)
+
+
 # ---- Paintings ---------------------------------------------------------------------------------
 
 PAINTINGS = {  # name: (width, height) in blocks
@@ -1421,6 +1435,7 @@ if __name__ == "__main__":
     watering_can()
     room_blueprint()
     cafe_foods()
+    treadmill_belt()
     theater()
     canvas_linen()
     holiday_lights()

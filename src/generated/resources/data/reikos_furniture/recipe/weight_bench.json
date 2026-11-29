@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "W": {
+      "item": "minecraft:black_wool"
+    }
+  },
+  "pattern": [
+    "WWW",
+    "I I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:weight_bench"
+  }
+}

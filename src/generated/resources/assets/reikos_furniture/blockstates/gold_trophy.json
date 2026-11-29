@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "reikos_furniture:block/template/gym/gold_trophy",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "reikos_furniture:block/template/gym/gold_trophy"
+    },
+    "facing=south": {
+      "model": "reikos_furniture:block/template/gym/gold_trophy",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "reikos_furniture:block/template/gym/gold_trophy",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=east,swinging=false": {
+      "model": "reikos_furniture:block/cyan_punching_bag",
+      "y": 90
+    },
+    "facing=east,swinging=true": {
+      "model": "reikos_furniture:block/cyan_punching_bag_swinging",
+      "y": 90
+    },
+    "facing=north,swinging=false": {
+      "model": "reikos_furniture:block/cyan_punching_bag"
+    },
+    "facing=north,swinging=true": {
+      "model": "reikos_furniture:block/cyan_punching_bag_swinging"
+    },
+    "facing=south,swinging=false": {
+      "model": "reikos_furniture:block/cyan_punching_bag",
+      "y": 180
+    },
+    "facing=south,swinging=true": {
+      "model": "reikos_furniture:block/cyan_punching_bag_swinging",
+      "y": 180
+    },
+    "facing=west,swinging=false": {
+      "model": "reikos_furniture:block/cyan_punching_bag",
+      "y": 270
+    },
+    "facing=west,swinging=true": {
+      "model": "reikos_furniture:block/cyan_punching_bag_swinging",
+      "y": 270
+    }
+  }
+}

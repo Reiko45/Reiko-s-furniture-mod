@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "reikos_furniture:block/yellow_yoga_mat",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "reikos_furniture:block/yellow_yoga_mat"
+    },
+    "facing=south": {
+      "model": "reikos_furniture:block/yellow_yoga_mat",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "reikos_furniture:block/yellow_yoga_mat",
+      "y": 270
+    }
+  }
+}
