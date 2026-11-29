@@ -735,6 +735,15 @@ public class Polish extends SlavicGrammar {
         single("abc_poster", "Plakat z alfabetem");
         text("room.reikos_furniture.school", "Klasa i szkoła");
         text("subtitles.reikos_furniture.school_bell", "Dzwoni dzwonek szkolny");
+        noun("medical_bed", "Łóżko szpitalne", N);
+        noun("privacy_screen", "Parawan", M);
+        single("first_aid_cabinet", "Apteczka ścienna");
+        single("xray_lightbox", "Negatoskop");
+        single("iv_stand", "Stojak na kroplówkę");
+        single("wheelchair", "Wózek inwalidzki");
+        single("eye_chart", "Tablica do badania wzroku");
+        single("doctors_scale", "Waga lekarska");
+        text("room.reikos_furniture.clinic", "Przychodnia");
     }
 
     private void painting(String id, String title) {

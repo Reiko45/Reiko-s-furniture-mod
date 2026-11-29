@@ -672,6 +672,15 @@ public class Spanish extends RomanceGrammar {
         single("abc_poster", "Póster del abecedario");
         text("room.reikos_furniture.school", "Aula y escuela");
         text("subtitles.reikos_furniture.school_bell", "Suena el timbre de la escuela");
+        noun("medical_bed", "Cama de hospital", F);
+        noun("privacy_screen", "Biombo", M);
+        single("first_aid_cabinet", "Botiquín");
+        single("xray_lightbox", "Negatoscopio");
+        single("iv_stand", "Portasueros");
+        single("wheelchair", "Silla de ruedas");
+        single("eye_chart", "Optotipo");
+        single("doctors_scale", "Báscula médica");
+        text("room.reikos_furniture.clinic", "Clínica");
     }
 
     private void painting(String id, String title) {

@@ -697,6 +697,15 @@ public class Japanese extends CjkGrammar {
         single("abc_poster", "ABCポスター");
         text("room.reikos_furniture.school", "教室と学校");
         text("subtitles.reikos_furniture.school_bell", "学校のベルが鳴る");
+        noun("medical_bed", "医療用ベッド", N);
+        noun("privacy_screen", "衝立", N);
+        single("first_aid_cabinet", "救急箱");
+        single("xray_lightbox", "シャウカステン");
+        single("iv_stand", "点滴スタンド");
+        single("wheelchair", "車椅子");
+        single("eye_chart", "視力検査表");
+        single("doctors_scale", "体重計");
+        text("room.reikos_furniture.clinic", "診療所");
     }
 
     private void painting(String id, String title) {

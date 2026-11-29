@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "W": {
+      "item": "minecraft:blue_wool"
+    }
+  },
+  "pattern": [
+    "I  ",
+    "IWW",
+    "I I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:wheelchair"
+  }
+}

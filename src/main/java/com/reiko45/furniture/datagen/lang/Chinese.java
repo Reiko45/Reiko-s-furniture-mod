@@ -696,6 +696,15 @@ public class Chinese extends CjkGrammar {
         single("abc_poster", "字母海报");
         text("room.reikos_furniture.school", "教室与学校");
         text("subtitles.reikos_furniture.school_bell", "校铃：响起");
+        noun("medical_bed", "病床", N);
+        noun("privacy_screen", "屏风", N);
+        single("first_aid_cabinet", "急救柜");
+        single("xray_lightbox", "X光观片灯");
+        single("iv_stand", "输液架");
+        single("wheelchair", "轮椅");
+        single("eye_chart", "视力表");
+        single("doctors_scale", "体重秤");
+        text("room.reikos_furniture.clinic", "诊所");
     }
 
     private void painting(String id, String title) {

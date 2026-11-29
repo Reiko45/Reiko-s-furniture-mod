@@ -670,6 +670,15 @@ public class French extends RomanceGrammar {
         single("abc_poster", "Affiche de l'alphabet");
         text("room.reikos_furniture.school", "Classe et école");
         text("subtitles.reikos_furniture.school_bell", "La sonnerie de l'école retentit");
+        noun("medical_bed", "Lit médicalisé", M);
+        noun("privacy_screen", "Paravent", M);
+        single("first_aid_cabinet", "Armoire à pharmacie");
+        single("xray_lightbox", "Négatoscope");
+        single("iv_stand", "Pied à perfusion");
+        single("wheelchair", "Fauteuil roulant");
+        single("eye_chart", "Tableau d'acuité visuelle");
+        single("doctors_scale", "Balance médicale");
+        text("room.reikos_furniture.clinic", "Clinique");
     }
 
     private void painting(String id, String title) {

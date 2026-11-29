@@ -112,6 +112,7 @@ public class ReikosFurniture {
         com.reiko45.furniture.lab.LabFurniture.init();
         com.reiko45.furniture.apiary.ApiaryFurniture.init();
         com.reiko45.furniture.school.SchoolFurniture.init();
+        com.reiko45.furniture.clinic.ClinicFurniture.init();
         StyleFurniture.init();
         Workbench.init();
         Tools.init();
@@ -161,6 +162,7 @@ public class ReikosFurniture {
         NeoForge.EVENT_BUS.addListener(VillageWorkshops::onServerAboutToStart);
         NeoForge.EVENT_BUS.addListener(Repaint::onRightClickBlock);
         NeoForge.EVENT_BUS.addListener(com.reiko45.furniture.gym.Workouts::onPlayerTick);
+        NeoForge.EVENT_BUS.addListener(com.reiko45.furniture.clinic.ClinicFurniture::onPlayerTick);
         NeoForge.EVENT_BUS.addListener(Stains::onBlockDrops);
         NeoForge.EVENT_BUS.addListener(Stains::onBreak);
         NeoForge.EVENT_BUS.addListener(Stains::onNeighborNotify);

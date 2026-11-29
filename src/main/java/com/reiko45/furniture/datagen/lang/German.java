@@ -682,6 +682,15 @@ public class German extends Grammar {
         single("abc_poster", "ABC-Poster");
         text("room.reikos_furniture.school", "Klassenzimmer & Schule");
         text("subtitles.reikos_furniture.school_bell", "Schulglocke läutet");
+        noun("medical_bed", "Krankenbett", N);
+        noun("privacy_screen", "Paravent", M);
+        single("first_aid_cabinet", "Erste-Hilfe-Schrank");
+        single("xray_lightbox", "Röntgenbildbetrachter");
+        single("iv_stand", "Infusionsständer");
+        single("wheelchair", "Rollstuhl");
+        single("eye_chart", "Sehtesttafel");
+        single("doctors_scale", "Arztwaage");
+        text("room.reikos_furniture.clinic", "Klinik");
     }
 
     private void painting(String id, String title) {

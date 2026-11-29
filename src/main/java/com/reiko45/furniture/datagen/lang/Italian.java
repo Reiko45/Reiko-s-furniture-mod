@@ -710,6 +710,15 @@ public class Italian extends RomanceGrammar {
         single("abc_poster", "Poster dell'alfabeto");
         text("room.reikos_furniture.school", "Aula e scuola");
         text("subtitles.reikos_furniture.school_bell", "Suona la campanella");
+        noun("medical_bed", "Letto da ospedale", M);
+        noun("privacy_screen", "Paravento", M);
+        single("first_aid_cabinet", "Armadietto del pronto soccorso");
+        single("xray_lightbox", "Diafanoscopio");
+        single("iv_stand", "Asta portaflebo");
+        single("wheelchair", "Sedia a rotelle");
+        single("eye_chart", "Ottotipo");
+        single("doctors_scale", "Bilancia medica");
+        text("room.reikos_furniture.clinic", "Clinica");
     }
 
     private void painting(String id, String title) {

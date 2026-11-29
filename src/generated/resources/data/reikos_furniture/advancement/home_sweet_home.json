@@ -61,6 +61,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "clinic": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#reikos_furniture:rooms/clinic"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "decor": {
       "conditions": {
         "items": [
@@ -431,6 +441,9 @@
     ],
     [
       "school"
+    ],
+    [
+      "clinic"
     ]
   ],
   "rewards": {

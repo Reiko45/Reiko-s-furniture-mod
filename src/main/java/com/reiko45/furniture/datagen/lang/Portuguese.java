@@ -671,6 +671,15 @@ public class Portuguese extends RomanceGrammar {
         single("abc_poster", "Pôster do Alfabeto");
         text("room.reikos_furniture.school", "Sala de Aula e Escola");
         text("subtitles.reikos_furniture.school_bell", "Sino da escola toca");
+        noun("medical_bed", "Cama Hospitalar", F);
+        noun("privacy_screen", "Biombo", M);
+        single("first_aid_cabinet", "Armário de Primeiros Socorros");
+        single("xray_lightbox", "Negatoscópio");
+        single("iv_stand", "Suporte de Soro");
+        single("wheelchair", "Cadeira de Rodas");
+        single("eye_chart", "Tabela Optométrica");
+        single("doctors_scale", "Balança Médica");
+        text("room.reikos_furniture.clinic", "Clínica");
     }
 
     private void painting(String id, String title) {

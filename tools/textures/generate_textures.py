@@ -1618,6 +1618,52 @@ def abc_poster():
     save(img, "block/school/abc_poster.png")
 
 
+def clinic_textures():
+    """The clinic: an X-ray film of a chest (dark and, on the lit lightbox, glowing) and an eye chart."""
+    bones = set()
+    for y in range(1, 15):  # the spine
+        bones.add((7, y))
+        bones.add((8, y))
+    for x in range(2, 14):  # the collarbones
+        if x not in (7, 8):
+            bones.add((x, 2 if 4 <= x <= 11 else 1))
+    for y0 in (4, 6, 8, 10):  # ribs curving out and down from the spine
+        for step in range(1, 6):
+            dy = 0 if step < 3 else 1 if step < 5 else 2
+            bones.add((7 - step, y0 + dy))
+            bones.add((8 + step, y0 + dy))
+    for x in range(3, 13):  # the top of the pelvis
+        if x not in (7, 8):
+            bones.add((x, 14 if x in (3, 12) else 13 if x in (4, 11) else 15))
+    for name, background, bone in (("xray", (0x2C, 0x46, 0x5C), (0xEE, 0xF6, 0xFF)), ("xray_off", (0x14, 0x1A, 0x22), (0x5C, 0x66, 0x72))):
+        img = new(color=background)
+        px = img.load()
+        rnd = random.Random(name)
+        for x in range(16):
+            for y in range(16):
+                px[x, y] = shade(bone if (x, y) in bones else background, 0.94 + rnd.random() * 0.1) + (255,)
+        save(img, "block/clinic/" + name + ".png")
+
+    chart = new(color=(0xF6, 0xF4, 0xEE))
+    px = chart.load()
+    ink = (0x1C, 0x1C, 0x1C, 255)
+    for y, row in enumerate(["11111", "10000", "11110", "10000", "11111"]):  # the big E
+        for x, bit in enumerate(row):
+            if bit == "1":
+                px[6 + x, 1 + y] = ink
+    for x0 in (4, 9):  # two smaller letters, then rows of tiny ones
+        for x, y in ((0, 0), (1, 0), (2, 0), (0, 1), (0, 2), (1, 2), (2, 2)):
+            px[x0 + x, 8 + y] = ink
+    for y, xs in ((12, range(4, 12, 2)), (14, range(3, 13, 2))):
+        for x in xs:
+            px[x, y] = ink
+    for x in range(3, 13):
+        px[x, 11] = (0xC8, 0x3A, 0x3A, 255)  # the red line: the row you should read
+    for y in range(16):
+        px[2, y] = px[13, y] = (0xD8, 0xD4, 0xC8, 255)
+    save(chart, "block/clinic/eye_chart.png")
+
+
 if __name__ == "__main__":
     catalog_item()
     style_textures()
@@ -1652,4 +1698,5 @@ if __name__ == "__main__":
     lab_textures()
     elevator_plate()
     abc_poster()
+    clinic_textures()
     print("textures written to", os.path.normpath(ROOT))
