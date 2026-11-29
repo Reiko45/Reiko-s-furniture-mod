@@ -105,6 +105,7 @@ public class ReikosFurniture {
         MaterialFurniture.init();
         com.reiko45.furniture.cafe.CafeFurniture.init();
         com.reiko45.furniture.spa.SpaFurniture.init();
+        com.reiko45.furniture.camping.CampingFurniture.init();
         StyleFurniture.init();
         Workbench.init();
         Tools.init();

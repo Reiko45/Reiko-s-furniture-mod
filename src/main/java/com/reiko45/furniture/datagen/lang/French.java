@@ -119,6 +119,15 @@ public class French extends RomanceGrammar {
         noun("sun_lounger", "Transat", M);
         noun("parasol", "Parasol", M);
         noun("pool_float", "Bouée", F);
+        noun("tent", "Tente", F);
+        noun("sleeping_bag", "Sac de couchage", M);
+        noun("hammock", "Hamac", M);
+        noun("camp_chair", "Chaise de camping", F);
+        noun("log_bench", "Banc rondin", M);
+        noun("rocking_chair", "Fauteuil à bascule", M);
+        noun("cooler", "Glacière", F);
+        noun("lantern_post", "Poteau à lanterne", M);
+        noun("firewood_rack", "Range-bûches", M);
         noun("armchair", "Fauteuil", M);
         noun("baby_mobile", "Mobile pour bébé", M);
         noun("bar_stool", "Tabouret de bar", M);
@@ -181,6 +190,9 @@ public class French extends RomanceGrammar {
         single("sauna_heater", "Poêle de sauna");
         single("pool_ladder", "Échelle de piscine");
         single("diving_board", "Plongeoir");
+        single("campfire_grill", "Gril de feu de camp");
+        single("wood_stove", "Poêle à bois");
+        single("mounted_antlers", "Bois de cerf mural");
         single("projector_screen", "Écran de projection");
         single("projector", "Projecteur");
         single("popcorn_machine", "Machine à pop-corn");
@@ -466,6 +478,7 @@ public class French extends RomanceGrammar {
         text(room + "metal", "Cuivre et fer");
         text(room + "cafe", "Café et boulangerie");
         text(room + "spa", "Spa et piscine");
+        text(room + "camping", "Camping et chalet");
         text("message.reikos_furniture.hot_tub_empty", "Remplissez d'abord le jacuzzi avec un seau d'eau");
         text("item.reikos_furniture.croissant", "Croissant");
         text("item.reikos_furniture.cupcake", "Cupcake");

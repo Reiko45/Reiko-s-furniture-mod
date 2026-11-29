@@ -121,6 +121,15 @@ public class Spanish extends RomanceGrammar {
         noun("sun_lounger", "Tumbona", F);
         noun("parasol", "Sombrilla", F);
         noun("pool_float", "Flotador", M);
+        noun("tent", "Tienda de campaña", F);
+        noun("sleeping_bag", "Saco de dormir", M);
+        noun("hammock", "Hamaca", F);
+        noun("camp_chair", "Silla de camping", F);
+        noun("log_bench", "Banco de tronco", M);
+        noun("rocking_chair", "Mecedora", F);
+        noun("cooler", "Nevera portátil", F);
+        noun("lantern_post", "Poste de farol", M);
+        noun("firewood_rack", "Leñero", M);
         noun("armchair", "Sillón", M);
         noun("baby_mobile", "Móvil de cuna", M);
         noun("bar_stool", "Taburete de bar", M);
@@ -183,6 +192,9 @@ public class Spanish extends RomanceGrammar {
         single("sauna_heater", "Estufa de sauna");
         single("pool_ladder", "Escalera de piscina");
         single("diving_board", "Trampolín");
+        single("campfire_grill", "Parrilla de fogata");
+        single("wood_stove", "Estufa de leña");
+        single("mounted_antlers", "Cornamenta de pared");
         single("projector_screen", "Pantalla de proyección");
         single("projector", "Proyector");
         single("popcorn_machine", "Máquina de palomitas");
@@ -468,6 +480,7 @@ public class Spanish extends RomanceGrammar {
         text(room + "metal", "Cobre y hierro");
         text(room + "cafe", "Cafetería y panadería");
         text(room + "spa", "Spa y piscina");
+        text(room + "camping", "Camping y cabaña");
         text("message.reikos_furniture.hot_tub_empty", "Llena primero el jacuzzi con un cubo de agua");
         text("item.reikos_furniture.croissant", "Cruasán");
         text("item.reikos_furniture.cupcake", "Cupcake");

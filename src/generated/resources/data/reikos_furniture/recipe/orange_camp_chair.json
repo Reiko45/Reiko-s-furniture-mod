@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "W": {
+      "item": "minecraft:orange_wool"
+    }
+  },
+  "pattern": [
+    "S S",
+    "WWW",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:orange_camp_chair"
+  }
+}

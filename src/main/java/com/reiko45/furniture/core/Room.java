@@ -26,7 +26,8 @@ public enum Room {
     STONE("stone", "Stone & Concrete"),
     METAL("metal", "Copper & Iron"),
     CAFE("cafe", "Café & Bakery"),
-    SPA("spa", "Spa & Pool");
+    SPA("spa", "Spa & Pool"),
+    CAMPING("camping", "Camping & Cabin");
 
     private final String id;
     private final String displayName;

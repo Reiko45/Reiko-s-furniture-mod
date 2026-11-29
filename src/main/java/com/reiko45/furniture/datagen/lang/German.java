@@ -128,6 +128,15 @@ public class German extends Grammar {
         noun("sun_lounger", "Sonnenliege", F);
         noun("parasol", "Sonnenschirm", M);
         noun("pool_float", "Schwimmring", M);
+        noun("tent", "Zelt", N);
+        noun("sleeping_bag", "Schlafsack", M);
+        noun("hammock", "Hängematte", F);
+        noun("camp_chair", "Campingstuhl", M);
+        noun("log_bench", "Baumstammbank", F);
+        noun("rocking_chair", "Schaukelstuhl", M);
+        noun("cooler", "Kühlbox", F);
+        noun("lantern_post", "Laternenpfahl", M);
+        noun("firewood_rack", "Brennholzregal", N);
         noun("armchair", "Sessel", M);
         noun("baby_mobile", "Mobile", N);
         noun("bar_stool", "Barhocker", M);
@@ -192,6 +201,9 @@ public class German extends Grammar {
         single("sauna_heater", "Saunaofen");
         single("pool_ladder", "Poolleiter");
         single("diving_board", "Sprungbrett");
+        single("campfire_grill", "Lagerfeuergrill");
+        single("wood_stove", "Holzofen");
+        single("mounted_antlers", "Wandgeweih");
         single("projector_screen", "Projektionsleinwand");
         single("projector", "Projektor");
         single("popcorn_machine", "Popcornmaschine");
@@ -477,6 +489,7 @@ public class German extends Grammar {
         text(room + "metal", "Kupfer & Eisen");
         text(room + "cafe", "Café & Bäckerei");
         text(room + "spa", "Spa & Pool");
+        text(room + "camping", "Camping & Hütte");
         text("message.reikos_furniture.hot_tub_empty", "Füll den Whirlpool zuerst mit einem Wassereimer");
         text("item.reikos_furniture.croissant", "Croissant");
         text("item.reikos_furniture.cupcake", "Cupcake");

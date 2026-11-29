@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/camping/sleeping_bag_head",
+  "textures": {
+    "wool": "reikos_furniture:block/fabric/orange"
+  }
+}

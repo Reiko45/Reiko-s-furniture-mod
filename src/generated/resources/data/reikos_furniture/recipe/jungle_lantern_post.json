@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": {
+      "item": "minecraft:jungle_log"
+    },
+    "N": {
+      "item": "minecraft:lantern"
+    }
+  },
+  "pattern": [
+    "LN",
+    "L ",
+    "L "
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:jungle_lantern_post"
+  }
+}

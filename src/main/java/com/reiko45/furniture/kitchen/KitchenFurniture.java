@@ -69,7 +69,7 @@ public final class KitchenFurniture {
     @SuppressWarnings("DataFlowIssue")
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<StoveBlockEntity>> STOVE_BLOCK_ENTITY =
             ModBlockEntities.BLOCK_ENTITIES.register("stove",
-                    () -> BlockEntityType.Builder.of(StoveBlockEntity::new, STOVE.get()).build(null));
+                    () -> BlockEntityType.Builder.of(StoveBlockEntity::new, ModBlockEntities.blocksOfType(StoveBlock.class)).build(null));
 
     /** Two-block-tall fridge with six rows of storage. */
     public static final DeferredBlock<FridgeBlock> FRIDGE = FurnitureRegistry.register("fridge", ROOM,

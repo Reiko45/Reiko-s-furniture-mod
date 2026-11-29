@@ -119,6 +119,15 @@ public class Portuguese extends RomanceGrammar {
         noun("sun_lounger", "Espreguiçadeira", F);
         noun("parasol", "Guarda-Sol", M);
         noun("pool_float", "Boia", F);
+        noun("tent", "Barraca", F);
+        noun("sleeping_bag", "Saco de Dormir", M);
+        noun("hammock", "Rede", F);
+        noun("camp_chair", "Cadeira de Camping", F);
+        noun("log_bench", "Banco de Tronco", M);
+        noun("rocking_chair", "Cadeira de Balanço", F);
+        noun("cooler", "Caixa Térmica", F);
+        noun("lantern_post", "Poste de Lampião", M);
+        noun("firewood_rack", "Suporte de Lenha", M);
         noun("armchair", "Poltrona", F);
         noun("baby_mobile", "Móbile", M);
         noun("bar_stool", "Banqueta de Bar", F);
@@ -181,6 +190,9 @@ public class Portuguese extends RomanceGrammar {
         single("sauna_heater", "Aquecedor de Sauna");
         single("pool_ladder", "Escada de Piscina");
         single("diving_board", "Trampolim");
+        single("campfire_grill", "Grelha de Fogueira");
+        single("wood_stove", "Fogão a Lenha");
+        single("mounted_antlers", "Chifres de Parede");
         single("projector_screen", "Tela de Projeção");
         single("projector", "Projetor");
         single("popcorn_machine", "Máquina de Pipoca");
@@ -466,6 +478,7 @@ public class Portuguese extends RomanceGrammar {
         text(room + "metal", "Cobre e Ferro");
         text(room + "cafe", "Café & Padaria");
         text(room + "spa", "Spa & Piscina");
+        text(room + "camping", "Camping & Cabana");
         text("message.reikos_furniture.hot_tub_empty", "Encha a banheira de hidromassagem com um balde de água primeiro");
         text("item.reikos_furniture.croissant", "Croissant");
         text("item.reikos_furniture.cupcake", "Cupcake");

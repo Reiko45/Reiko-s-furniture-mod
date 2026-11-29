@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/camping/camp_chair",
+  "textures": {
+    "wool": "reikos_furniture:block/fabric/red"
+  }
+}

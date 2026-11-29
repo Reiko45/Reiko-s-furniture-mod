@@ -41,6 +41,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "camping": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#reikos_furniture:rooms/camping"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "decor": {
       "conditions": {
         "items": [
@@ -340,6 +350,9 @@
     ],
     [
       "spa"
+    ],
+    [
+      "camping"
     ]
   ],
   "rewards": {

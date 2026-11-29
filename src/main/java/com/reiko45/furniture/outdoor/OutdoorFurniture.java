@@ -61,7 +61,7 @@ public final class OutdoorFurniture {
     @SuppressWarnings("DataFlowIssue")
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<GrillBlockEntity>> GRILL_BLOCK_ENTITY =
             ModBlockEntities.BLOCK_ENTITIES.register("grill",
-                    () -> BlockEntityType.Builder.of(GrillBlockEntity::new, GRILL.get()).build(null));
+                    () -> BlockEntityType.Builder.of(GrillBlockEntity::new, ModBlockEntities.blocksOfType(GrillBlock.class)).build(null));
 
     /** Louvered shutters for the outside of a window; when closed they block all light. */
     public static final WoodSet<WindowCoveringBlock> SHUTTERS = FurnitureRegistry.woodSet("shutters", ROOM,

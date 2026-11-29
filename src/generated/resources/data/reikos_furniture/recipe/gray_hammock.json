@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": {
+      "tag": "minecraft:logs"
+    },
+    "T": {
+      "item": "minecraft:string"
+    },
+    "W": {
+      "item": "minecraft:gray_wool"
+    }
+  },
+  "pattern": [
+    "T T",
+    "WWW",
+    "L L"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:gray_hammock"
+  }
+}
