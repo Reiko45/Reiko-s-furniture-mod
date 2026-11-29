@@ -610,6 +610,25 @@ public class Portuguese extends RomanceGrammar {
         text("room.reikos_furniture.farm", "Fazenda e Estábulo");
         text("subtitles.reikos_furniture.churn", "Batedeira de manteiga bate");
         text("item.reikos_furniture.butter", "Manteiga");
+        noun("potion_shelf", "Prateleira de Poções", F);
+        noun("specimen_jar", "Pote de Espécime", M);
+        single("alembic", "Alambique");
+        single("lab_bench", "Bancada de Laboratório");
+        single("telescope", "Telescópio");
+        single("star_chart", "Mapa Estelar");
+        single("moon_calendar", "Calendário Lunar");
+        single("plasma_lamp", "Lâmpada de Plasma");
+        single("microscope", "Microscópio");
+        text("room.reikos_furniture.lab", "Laboratório e Observatório");
+        text("message.reikos_furniture.moon_phase", "A lua esta noite: %s");
+        text("message.reikos_furniture.moon_phase.0", "Lua cheia");
+        text("message.reikos_furniture.moon_phase.1", "Minguante gibosa");
+        text("message.reikos_furniture.moon_phase.2", "Quarto minguante");
+        text("message.reikos_furniture.moon_phase.3", "Lua minguante");
+        text("message.reikos_furniture.moon_phase.4", "Lua nova");
+        text("message.reikos_furniture.moon_phase.5", "Lua crescente");
+        text("message.reikos_furniture.moon_phase.6", "Quarto crescente");
+        text("message.reikos_furniture.moon_phase.7", "Crescente gibosa");
     }
 
     private void painting(String id, String title) {

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:glass_bottle"
+    },
+    "S": {
+      "item": "minecraft:birch_slab"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "B B",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:birch_potion_shelf"
+  }
+}

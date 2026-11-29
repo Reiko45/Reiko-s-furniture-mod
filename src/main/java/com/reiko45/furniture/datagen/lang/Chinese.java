@@ -636,6 +636,25 @@ public class Chinese extends CjkGrammar {
         text("room.reikos_furniture.farm", "农场与马厩");
         text("subtitles.reikos_furniture.churn", "黄油搅拌器：咚咚作响");
         text("item.reikos_furniture.butter", "黄油");
+        noun("potion_shelf", "药水架", N);
+        noun("specimen_jar", "标本罐", N);
+        single("alembic", "蒸馏器");
+        single("lab_bench", "实验台");
+        single("telescope", "望远镜");
+        single("star_chart", "星图");
+        single("moon_calendar", "月相日历");
+        single("plasma_lamp", "等离子灯");
+        single("microscope", "显微镜");
+        text("room.reikos_furniture.lab", "实验室与天文台");
+        text("message.reikos_furniture.moon_phase", "今晚的月相：%s");
+        text("message.reikos_furniture.moon_phase.0", "满月");
+        text("message.reikos_furniture.moon_phase.1", "亏凸月");
+        text("message.reikos_furniture.moon_phase.2", "下弦月");
+        text("message.reikos_furniture.moon_phase.3", "残月");
+        text("message.reikos_furniture.moon_phase.4", "新月");
+        text("message.reikos_furniture.moon_phase.5", "娥眉月");
+        text("message.reikos_furniture.moon_phase.6", "上弦月");
+        text("message.reikos_furniture.moon_phase.7", "盈凸月");
     }
 
     private void painting(String id, String title) {

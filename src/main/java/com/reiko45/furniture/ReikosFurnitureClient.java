@@ -67,6 +67,12 @@ public class ReikosFurnitureClient {
         // Turning furniture before placing it, and the placement preview.
         modBus.addListener(PlacementClient::registerKeys);
         NeoForge.EVENT_BUS.addListener(PlacementClient::onClientTick);
+        // Looking through a telescope.
+        modBus.addListener(com.reiko45.furniture.lab.LabClient::registerGuiLayers);
+        NeoForge.EVENT_BUS.addListener(com.reiko45.furniture.lab.LabClient::onClientTick);
+        NeoForge.EVENT_BUS.addListener(com.reiko45.furniture.lab.LabClient::onComputeFov);
+        NeoForge.EVENT_BUS.addListener(com.reiko45.furniture.lab.LabClient::onPlayerTurn);
+        NeoForge.EVENT_BUS.addListener(com.reiko45.furniture.lab.LabClient::onRenderHand);
         NeoForge.EVENT_BUS.addListener(PlacementClient::onRenderLevel);
         BlueprintItem.inventoryCount = item -> {
             var player = net.minecraft.client.Minecraft.getInstance().player;

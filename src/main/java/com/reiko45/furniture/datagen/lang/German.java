@@ -621,6 +621,25 @@ public class German extends Grammar {
         text("room.reikos_furniture.farm", "Bauernhof & Stall");
         text("subtitles.reikos_furniture.churn", "Butterfass stampft");
         text("item.reikos_furniture.butter", "Butter");
+        noun("potion_shelf", "Trankregal", N);
+        noun("specimen_jar", "Präparateglas", N);
+        single("alembic", "Alembik");
+        single("lab_bench", "Labortisch");
+        single("telescope", "Teleskop");
+        single("star_chart", "Sternkarte");
+        single("moon_calendar", "Mondkalender");
+        single("plasma_lamp", "Plasmalampe");
+        single("microscope", "Mikroskop");
+        text("room.reikos_furniture.lab", "Labor & Sternwarte");
+        text("message.reikos_furniture.moon_phase", "Der Mond heute Nacht: %s");
+        text("message.reikos_furniture.moon_phase.0", "Vollmond");
+        text("message.reikos_furniture.moon_phase.1", "Abnehmender Dreiviertelmond");
+        text("message.reikos_furniture.moon_phase.2", "Letztes Viertel");
+        text("message.reikos_furniture.moon_phase.3", "Abnehmende Sichel");
+        text("message.reikos_furniture.moon_phase.4", "Neumond");
+        text("message.reikos_furniture.moon_phase.5", "Zunehmende Sichel");
+        text("message.reikos_furniture.moon_phase.6", "Erstes Viertel");
+        text("message.reikos_furniture.moon_phase.7", "Zunehmender Dreiviertelmond");
     }
 
     private void painting(String id, String title) {

@@ -52,6 +52,8 @@ public class FurnitureActionTrigger extends SimpleCriterionTrigger<FurnitureActi
     public static final String BOING = "boing";
     public static final String FARM_FRESH = "farm_fresh";
     public static final String FEEDING_TIME = "feeding_time";
+    public static final String STARGAZER = "stargazer";
+    public static final String MAD_SCIENTIST = "mad_scientist";
 
     @Override
     public Codec<TriggerInstance> codec() {

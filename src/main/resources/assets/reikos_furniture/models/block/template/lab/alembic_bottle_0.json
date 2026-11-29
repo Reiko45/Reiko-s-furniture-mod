@@ -1,0 +1,218 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#glass",
+    "glass": "minecraft:block/glass",
+    "liquid": "minecraft:block/purple_stained_glass",
+    "iron": "minecraft:block/iron_block",
+    "wood": "minecraft:block/dark_oak_planks",
+    "flame": "minecraft:block/soul_fire_0"
+  },
+  "render_type": "minecraft:translucent",
+  "elements": [
+    {
+      "from": [
+        1.5,
+        1,
+        1.5
+      ],
+      "to": [
+        3.5,
+        5,
+        3.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            1.5,
+            12.5,
+            3.5,
+            14.5
+          ],
+          "texture": "#glass"
+        },
+        "up": {
+          "uv": [
+            1.5,
+            1.5,
+            3.5,
+            3.5
+          ],
+          "texture": "#glass"
+        },
+        "north": {
+          "uv": [
+            12.5,
+            11,
+            14.5,
+            15
+          ],
+          "texture": "#glass"
+        },
+        "south": {
+          "uv": [
+            1.5,
+            11,
+            3.5,
+            15
+          ],
+          "texture": "#glass"
+        },
+        "west": {
+          "uv": [
+            1.5,
+            11,
+            3.5,
+            15
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            12.5,
+            11,
+            14.5,
+            15
+          ],
+          "texture": "#glass"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        1.5,
+        2
+      ],
+      "to": [
+        3,
+        3.5,
+        3
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            2,
+            13,
+            3,
+            14
+          ],
+          "texture": "#liquid"
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "texture": "#liquid"
+        },
+        "north": {
+          "uv": [
+            13,
+            12.5,
+            14,
+            14.5
+          ],
+          "texture": "#liquid"
+        },
+        "south": {
+          "uv": [
+            2,
+            12.5,
+            3,
+            14.5
+          ],
+          "texture": "#liquid"
+        },
+        "west": {
+          "uv": [
+            2,
+            12.5,
+            3,
+            14.5
+          ],
+          "texture": "#liquid"
+        },
+        "east": {
+          "uv": [
+            13,
+            12.5,
+            14,
+            14.5
+          ],
+          "texture": "#liquid"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        5,
+        2
+      ],
+      "to": [
+        3,
+        5.5,
+        3
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            2,
+            13,
+            3,
+            14
+          ],
+          "texture": "#wood"
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "texture": "#wood"
+        },
+        "north": {
+          "uv": [
+            13,
+            10.5,
+            14,
+            11
+          ],
+          "texture": "#wood"
+        },
+        "south": {
+          "uv": [
+            2,
+            10.5,
+            3,
+            11
+          ],
+          "texture": "#wood"
+        },
+        "west": {
+          "uv": [
+            2,
+            10.5,
+            3,
+            11
+          ],
+          "texture": "#wood"
+        },
+        "east": {
+          "uv": [
+            13,
+            10.5,
+            14,
+            11
+          ],
+          "texture": "#wood"
+        }
+      }
+    }
+  ]
+}

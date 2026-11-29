@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:glass_bottle"
+    },
+    "S": {
+      "item": "minecraft:warped_slab"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "B B",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:warped_potion_shelf"
+  }
+}

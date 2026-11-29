@@ -649,6 +649,25 @@ public class Italian extends RomanceGrammar {
         text("room.reikos_furniture.farm", "Fattoria e stalla");
         text("subtitles.reikos_furniture.churn", "La zangola batte");
         text("item.reikos_furniture.butter", "Burro");
+        noun("potion_shelf", "Mensola per pozioni", F);
+        noun("specimen_jar", "Barattolo per campioni", M);
+        single("alembic", "Alambicco");
+        single("lab_bench", "Banco da laboratorio");
+        single("telescope", "Telescopio");
+        single("star_chart", "Mappa stellare");
+        single("moon_calendar", "Calendario lunare");
+        single("plasma_lamp", "Lampada al plasma");
+        single("microscope", "Microscopio");
+        text("room.reikos_furniture.lab", "Laboratorio e osservatorio");
+        text("message.reikos_furniture.moon_phase", "La luna stanotte: %s");
+        text("message.reikos_furniture.moon_phase.0", "Luna piena");
+        text("message.reikos_furniture.moon_phase.1", "Gibbosa calante");
+        text("message.reikos_furniture.moon_phase.2", "Ultimo quarto");
+        text("message.reikos_furniture.moon_phase.3", "Falce calante");
+        text("message.reikos_furniture.moon_phase.4", "Luna nuova");
+        text("message.reikos_furniture.moon_phase.5", "Falce crescente");
+        text("message.reikos_furniture.moon_phase.6", "Primo quarto");
+        text("message.reikos_furniture.moon_phase.7", "Gibbosa crescente");
     }
 
     private void painting(String id, String title) {

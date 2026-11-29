@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/lab/specimen_jar",
+  "textures": {
+    "liquid": "minecraft:block/brown_stained_glass"
+  }
+}

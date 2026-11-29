@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "reikos_furniture:block/gray_specimen_jar",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "reikos_furniture:block/gray_specimen_jar"
+    },
+    "facing=south": {
+      "model": "reikos_furniture:block/gray_specimen_jar",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "reikos_furniture:block/gray_specimen_jar",
+      "y": 270
+    }
+  }
+}

@@ -109,6 +109,7 @@ public class ReikosFurniture {
         com.reiko45.furniture.gym.GymFurniture.init();
         com.reiko45.furniture.playground.PlaygroundFurniture.init();
         com.reiko45.furniture.farm.FarmFurniture.init();
+        com.reiko45.furniture.lab.LabFurniture.init();
         StyleFurniture.init();
         Workbench.init();
         Tools.init();
@@ -149,6 +150,7 @@ public class ReikosFurniture {
         modBus.addListener(ModdedWoodPack::onAddPackFinders);
         NeoForge.EVENT_BUS.addListener(PetFurniture::onEntityJoin);
         NeoForge.EVENT_BUS.addListener(com.reiko45.furniture.villager.VillagerSeating::onEntityTick);
+        NeoForge.EVENT_BUS.addListener(com.reiko45.furniture.lab.AlembicBlock::onPotionBrewed);
         NeoForge.EVENT_BUS.addListener(FurnitureMaker::addTrades);
         NeoForge.EVENT_BUS.addListener(VillageWorkshops::onServerAboutToStart);
         NeoForge.EVENT_BUS.addListener(Repaint::onRightClickBlock);
@@ -164,6 +166,8 @@ public class ReikosFurniture {
         event.modify(BlockEntityType.JUKEBOX, MusicFurniture.RECORD_PLAYER.all().stream().map(block -> (Block) block.get()).toArray(Block[]::new));
         // The chalkboard is a sign with its own look.
         event.modify(BlockEntityType.SIGN, BarFurniture.CHALKBOARD.get());
+        // The alembic is a brewing stand with its own look.
+        event.modify(BlockEntityType.BREWING_STAND, com.reiko45.furniture.lab.LabFurniture.ALEMBIC.get());
     }
 
     /** Lets hoppers and pipes from other mods move items in and out of storage furniture (not the safe). */

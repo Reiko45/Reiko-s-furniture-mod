@@ -637,6 +637,25 @@ public class Japanese extends CjkGrammar {
         text("room.reikos_furniture.farm", "農場と馬小屋");
         text("subtitles.reikos_furniture.churn", "バターチャーンが鳴る");
         text("item.reikos_furniture.butter", "バター");
+        noun("potion_shelf", "ポーション棚", N);
+        noun("specimen_jar", "標本瓶", N);
+        single("alembic", "蒸留器");
+        single("lab_bench", "実験台");
+        single("telescope", "望遠鏡");
+        single("star_chart", "星図");
+        single("moon_calendar", "月齢カレンダー");
+        single("plasma_lamp", "プラズマランプ");
+        single("microscope", "顕微鏡");
+        text("room.reikos_furniture.lab", "研究室と天文台");
+        text("message.reikos_furniture.moon_phase", "今夜の月：%s");
+        text("message.reikos_furniture.moon_phase.0", "満月");
+        text("message.reikos_furniture.moon_phase.1", "欠けゆく月");
+        text("message.reikos_furniture.moon_phase.2", "下弦の月");
+        text("message.reikos_furniture.moon_phase.3", "有明の月");
+        text("message.reikos_furniture.moon_phase.4", "新月");
+        text("message.reikos_furniture.moon_phase.5", "三日月");
+        text("message.reikos_furniture.moon_phase.6", "上弦の月");
+        text("message.reikos_furniture.moon_phase.7", "十三夜");
     }
 
     private void painting(String id, String title) {

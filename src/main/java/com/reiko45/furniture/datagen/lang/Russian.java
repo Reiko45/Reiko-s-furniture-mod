@@ -673,6 +673,25 @@ public class Russian extends SlavicGrammar {
         text("room.reikos_furniture.farm", "Ферма и конюшня");
         text("subtitles.reikos_furniture.churn", "Маслобойка стучит");
         text("item.reikos_furniture.butter", "Сливочное масло");
+        noun("potion_shelf", "Полка для зелий", F);
+        noun("specimen_jar", "Банка для образцов", F);
+        single("alembic", "Перегонный куб");
+        single("lab_bench", "Лабораторный стол");
+        single("telescope", "Телескоп");
+        single("star_chart", "Звёздная карта");
+        single("moon_calendar", "Лунный календарь");
+        single("plasma_lamp", "Плазменная лампа");
+        single("microscope", "Микроскоп");
+        text("room.reikos_furniture.lab", "Лаборатория и обсерватория");
+        text("message.reikos_furniture.moon_phase", "Луна сегодня ночью: %s");
+        text("message.reikos_furniture.moon_phase.0", "Полнолуние");
+        text("message.reikos_furniture.moon_phase.1", "Убывающая луна");
+        text("message.reikos_furniture.moon_phase.2", "Последняя четверть");
+        text("message.reikos_furniture.moon_phase.3", "Убывающий серп");
+        text("message.reikos_furniture.moon_phase.4", "Новолуние");
+        text("message.reikos_furniture.moon_phase.5", "Растущий серп");
+        text("message.reikos_furniture.moon_phase.6", "Первая четверть");
+        text("message.reikos_furniture.moon_phase.7", "Растущая луна");
     }
 
     private void painting(String id, String title) {

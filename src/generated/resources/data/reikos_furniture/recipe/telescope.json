@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Y": {
+      "item": "minecraft:spyglass"
+    }
+  },
+  "pattern": [
+    "GYG",
+    "I I"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:telescope"
+  }
+}

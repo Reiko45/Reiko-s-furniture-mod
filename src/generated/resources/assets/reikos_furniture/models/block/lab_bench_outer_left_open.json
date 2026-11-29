@@ -1,0 +1,8 @@
+{
+  "parent": "reikos_furniture:block/template/stone/counter_outer_left_open",
+  "textures": {
+    "handle": "reikos_furniture:block/style/wrought_iron",
+    "side": "minecraft:block/white_concrete",
+    "top": "minecraft:block/black_concrete"
+  }
+}

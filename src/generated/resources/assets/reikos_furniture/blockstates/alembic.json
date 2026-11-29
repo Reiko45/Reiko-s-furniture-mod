@@ -1,0 +1,156 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_base"
+      },
+      "when": {
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_0"
+      },
+      "when": {
+        "facing": "north",
+        "has_bottle_0": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_1"
+      },
+      "when": {
+        "facing": "north",
+        "has_bottle_1": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_2"
+      },
+      "when": {
+        "facing": "north",
+        "has_bottle_2": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_base",
+        "y": 90
+      },
+      "when": {
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_0",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "has_bottle_0": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_1",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "has_bottle_1": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_2",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "has_bottle_2": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_base",
+        "y": 180
+      },
+      "when": {
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_0",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "has_bottle_0": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_1",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "has_bottle_1": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_2",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "has_bottle_2": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_base",
+        "y": 270
+      },
+      "when": {
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_0",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "has_bottle_0": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_1",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "has_bottle_1": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/lab/alembic_bottle_2",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "has_bottle_2": "true"
+      }
+    }
+  ]
+}

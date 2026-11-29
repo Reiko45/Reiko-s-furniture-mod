@@ -1477,6 +1477,93 @@ def smart_home():
     save(img, "block/decor/sensor_lens.png")
 
 
+def lab_textures():
+    """The lab and observatory: the moon in its eight phases, a star chart and the plasma lamp's sparks."""
+    import math
+    # Moon phases in vanilla's order: 0 full, 1-3 waning (lit on the left), 4 new, 5-7 waxing (lit on the right).
+    sky, lit, dark = (0x10, 0x16, 0x30), (0xF0, 0xEC, 0xD4), (0x2E, 0x33, 0x4C)
+    rnd = random.Random("moon")
+    stars = [(rnd.randrange(16), rnd.randrange(16)) for _ in range(6)]
+    for phase in range(8):
+        img = new(16, 16, sky)
+        px = img.load()
+        for x, y in stars:
+            px[x, y] = (0xC8, 0xCC, 0xE0, 255)
+        angle = phase * math.pi / 4
+        for y in range(16):
+            for x in range(16):
+                u, v = (x + 0.5 - 8) / 6.0, (y + 0.5 - 8) / 6.0
+                if u * u + v * v > 1:
+                    continue
+                w = math.sqrt(max(0.0, 1 - v * v))
+                shown = u < w * math.cos(angle) if phase <= 4 else u > -w * math.cos(angle)
+                c = lit if shown else dark
+                if shown and (x * 7 + y * 3) % 11 == 0:  # a few craters
+                    c = (0xD2, 0xCE, 0xB4)
+                px[x, y] = c + (255,)
+        save(img, f"block/lab/moon_{phase}.png")
+
+    # Star chart: deep blue paper with a faint grid, stars and constellations joined by lines.
+    img = new(32, 32, (0x14, 0x1C, 0x42))
+    px = img.load()
+    for i in range(0, 32, 8):
+        for j in range(32):
+            px[i, j] = (0x22, 0x2C, 0x5A, 255)
+            px[j, i] = (0x22, 0x2C, 0x5A, 255)
+    for x in range(32):
+        for y in range(32):
+            if (x - 16) ** 2 + (y - 16) ** 2 in range(196, 226):  # the ring of the zodiac
+                px[x, y] = (0x5A, 0x4E, 0x2C, 255)
+    constellations = [[(5, 6), (9, 4), (13, 7), (11, 11)], [(19, 5), (23, 8), (27, 6)], [(6, 20), (10, 24), (8, 28), (14, 26)],
+                      [(20, 19), (24, 23), (22, 27), (27, 26), (24, 23)]]
+
+    def line(a, b):
+        steps = max(abs(b[0] - a[0]), abs(b[1] - a[1]))
+        for k in range(steps + 1):
+            x = round(a[0] + (b[0] - a[0]) * k / steps)
+            y = round(a[1] + (b[1] - a[1]) * k / steps)
+            px[x, y] = (0x6C, 0x8E, 0xC8, 255)
+
+    for points in constellations:
+        for a, b in zip(points, points[1:]):
+            line(a, b)
+    for points in constellations:
+        for x, y in points:
+            px[x, y] = (0xFF, 0xF4, 0xB0, 255)
+    rnd = random.Random("star chart")
+    for _ in range(18):
+        x, y = rnd.randrange(32), rnd.randrange(32)
+        if px[x, y][:3] == (0x14, 0x1C, 0x42):
+            px[x, y] = (0xB8, 0xC0, 0xE0, 255)
+    save(img, "block/lab/star_chart.png")
+
+    # Plasma: purple glow with bright pink-white streaks from the middle, moving over four frames.
+    frames = 4
+    img = new(16, 16 * frames, (0x3A, 0x10, 0x5C))
+    px = img.load()
+    rnd = random.Random("plasma")
+    for f in range(frames):
+        for y in range(16):
+            for x in range(16):
+                d = math.hypot(x + 0.5 - 8, y + 0.5 - 8)
+                glow = max(0.0, 1 - d / 9)
+                px[x, f * 16 + y] = (int(0x3A + 0x50 * glow), int(0x10 + 0x18 * glow), int(0x5C + 0x60 * glow), 255)
+        for _ in range(5):  # streaks wander out from the middle
+            a = rnd.random() * math.pi * 2
+            x, y = 8.0, 8.0
+            for step in range(9):
+                a += rnd.uniform(-0.6, 0.6)
+                x += math.cos(a)
+                y += math.sin(a)
+                if 0 <= x < 16 and 0 <= y < 16:
+                    bright = 255 - step * 12
+                    px[int(x), f * 16 + int(y)] = (bright, int(bright * 0.55), 255, 255)
+        for x in range(7, 9):
+            for y in range(7, 9):
+                px[x, f * 16 + y] = (0xFF, 0xE8, 0xFF, 255)
+    save(img, "block/lab/plasma.png", frametime=3)
+
+
 if __name__ == "__main__":
     catalog_item()
     style_textures()
@@ -1508,4 +1595,5 @@ if __name__ == "__main__":
     computer_screen()
     arcade_screen()
     smart_home()
+    lab_textures()
     print("textures written to", os.path.normpath(ROOT))

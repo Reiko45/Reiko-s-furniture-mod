@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/lab/moon_calendar",
+  "textures": {
+    "moon": "reikos_furniture:block/lab/moon_5"
+  }
+}

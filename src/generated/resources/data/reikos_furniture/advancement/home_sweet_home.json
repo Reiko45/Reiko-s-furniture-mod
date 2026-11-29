@@ -151,6 +151,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "lab": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#reikos_furniture:rooms/lab"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "laundry": {
       "conditions": {
         "items": [
@@ -392,6 +402,9 @@
     ],
     [
       "farm"
+    ],
+    [
+      "lab"
     ]
   ],
   "rewards": {

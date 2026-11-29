@@ -30,7 +30,8 @@ public enum Room {
     CAMPING("camping", "Camping & Cabin"),
     GYM("gym", "Gym & Sports"),
     PLAYGROUND("playground", "Playground & Backyard"),
-    FARM("farm", "Farm & Stable");
+    FARM("farm", "Farm & Stable"),
+    LAB("lab", "Lab & Observatory");
 
     private final String id;
     private final String displayName;

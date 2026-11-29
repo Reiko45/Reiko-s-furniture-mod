@@ -674,6 +674,25 @@ public class Polish extends SlavicGrammar {
         text("room.reikos_furniture.farm", "Farma i stajnia");
         text("subtitles.reikos_furniture.churn", "Maselnica stuka");
         text("item.reikos_furniture.butter", "Masło");
+        noun("potion_shelf", "Półka na mikstury", F);
+        noun("specimen_jar", "Słoik na okazy", M);
+        single("alembic", "Alembik");
+        single("lab_bench", "Stół laboratoryjny");
+        single("telescope", "Teleskop");
+        single("star_chart", "Mapa nieba");
+        single("moon_calendar", "Kalendarz księżycowy");
+        single("plasma_lamp", "Lampa plazmowa");
+        single("microscope", "Mikroskop");
+        text("room.reikos_furniture.lab", "Laboratorium i obserwatorium");
+        text("message.reikos_furniture.moon_phase", "Księżyc dziś w nocy: %s");
+        text("message.reikos_furniture.moon_phase.0", "Pełnia");
+        text("message.reikos_furniture.moon_phase.1", "Ubywający garbaty");
+        text("message.reikos_furniture.moon_phase.2", "Ostatnia kwadra");
+        text("message.reikos_furniture.moon_phase.3", "Ubywający sierp");
+        text("message.reikos_furniture.moon_phase.4", "Nów");
+        text("message.reikos_furniture.moon_phase.5", "Przybywający sierp");
+        text("message.reikos_furniture.moon_phase.6", "Pierwsza kwadra");
+        text("message.reikos_furniture.moon_phase.7", "Przybywający garbaty");
     }
 
     private void painting(String id, String title) {

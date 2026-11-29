@@ -609,6 +609,25 @@ public class French extends RomanceGrammar {
         text("room.reikos_furniture.farm", "Ferme et écurie");
         text("subtitles.reikos_furniture.churn", "Une baratte cogne");
         text("item.reikos_furniture.butter", "Beurre");
+        noun("potion_shelf", "Étagère à potions", F);
+        noun("specimen_jar", "Bocal à spécimen", M);
+        single("alembic", "Alambic");
+        single("lab_bench", "Paillasse de laboratoire");
+        single("telescope", "Télescope");
+        single("star_chart", "Carte du ciel");
+        single("moon_calendar", "Calendrier lunaire");
+        single("plasma_lamp", "Lampe plasma");
+        single("microscope", "Microscope");
+        text("room.reikos_furniture.lab", "Laboratoire et observatoire");
+        text("message.reikos_furniture.moon_phase", "La lune ce soir : %s");
+        text("message.reikos_furniture.moon_phase.0", "Pleine lune");
+        text("message.reikos_furniture.moon_phase.1", "Gibbeuse décroissante");
+        text("message.reikos_furniture.moon_phase.2", "Dernier quartier");
+        text("message.reikos_furniture.moon_phase.3", "Dernier croissant");
+        text("message.reikos_furniture.moon_phase.4", "Nouvelle lune");
+        text("message.reikos_furniture.moon_phase.5", "Premier croissant");
+        text("message.reikos_furniture.moon_phase.6", "Premier quartier");
+        text("message.reikos_furniture.moon_phase.7", "Gibbeuse croissante");
     }
 
     private void painting(String id, String title) {
