@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=east,half=lower,seat=false": {
+      "model": "reikos_furniture:block/oak_swing_lower",
+      "y": 90
+    },
+    "facing=east,half=lower,seat=true": {
+      "model": "reikos_furniture:block/oak_swing_seat",
+      "y": 90
+    },
+    "facing=east,half=upper,seat=false": {
+      "model": "reikos_furniture:block/oak_swing_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,seat=true": {
+      "model": "reikos_furniture:block/oak_swing_seat",
+      "y": 90
+    },
+    "facing=north,half=lower,seat=false": {
+      "model": "reikos_furniture:block/oak_swing_lower"
+    },
+    "facing=north,half=lower,seat=true": {
+      "model": "reikos_furniture:block/oak_swing_seat"
+    },
+    "facing=north,half=upper,seat=false": {
+      "model": "reikos_furniture:block/oak_swing_upper"
+    },
+    "facing=north,half=upper,seat=true": {
+      "model": "reikos_furniture:block/oak_swing_seat"
+    },
+    "facing=south,half=lower,seat=false": {
+      "model": "reikos_furniture:block/oak_swing_lower",
+      "y": 180
+    },
+    "facing=south,half=lower,seat=true": {
+      "model": "reikos_furniture:block/oak_swing_seat",
+      "y": 180
+    },
+    "facing=south,half=upper,seat=false": {
+      "model": "reikos_furniture:block/oak_swing_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,seat=true": {
+      "model": "reikos_furniture:block/oak_swing_seat",
+      "y": 180
+    },
+    "facing=west,half=lower,seat=false": {
+      "model": "reikos_furniture:block/oak_swing_lower",
+      "y": 270
+    },
+    "facing=west,half=lower,seat=true": {
+      "model": "reikos_furniture:block/oak_swing_seat",
+      "y": 270
+    },
+    "facing=west,half=upper,seat=false": {
+      "model": "reikos_furniture:block/oak_swing_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,seat=true": {
+      "model": "reikos_furniture:block/oak_swing_seat",
+      "y": 270
+    }
+  }
+}

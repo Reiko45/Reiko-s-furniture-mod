@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/playground/seesaw_item",
+  "textures": {
+    "color": "minecraft:block/purple_concrete"
+  }
+}

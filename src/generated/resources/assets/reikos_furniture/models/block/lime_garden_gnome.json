@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/playground/garden_gnome",
+  "textures": {
+    "color": "minecraft:block/lime_concrete"
+  }
+}

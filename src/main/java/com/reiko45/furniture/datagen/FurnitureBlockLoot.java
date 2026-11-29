@@ -57,6 +57,18 @@ public class FurnitureBlockLoot extends BlockLootSubProvider {
             } else if (block instanceof ProjectorScreenBlock) {
                 // Six blocks, one item: only the bottom middle drops it.
                 add(block, createSinglePropConditionTable(block, ProjectorScreenBlock.PART, ProjectorScreenBlock.Part.BOTTOM_MIDDLE));
+            } else if (block instanceof com.reiko45.furniture.playground.SlideBlock) {
+                // The ladder drops the slide; the chute drops nothing.
+                add(block, createSinglePropConditionTable(block, com.reiko45.furniture.playground.SlideBlock.PART,
+                        com.reiko45.furniture.playground.SlideBlock.Part.BACK));
+            } else if (block instanceof com.reiko45.furniture.playground.SeesawBlock) {
+                // Only the half with the stand drops the seesaw.
+                add(block, LootTable.lootTable().withPool(applyExplosionCondition(block, LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1.0F))
+                        .add(LootItem.lootTableItem(block).when(net.minecraft.world.level.storage.loot.predicates
+                                .LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
+                                .setProperties(net.minecraft.advancements.critereon.StatePropertiesPredicate.Builder.properties()
+                                        .hasProperty(com.reiko45.furniture.playground.SeesawBlock.MAIN, true)))))));
             } else if (block instanceof SlabBlock) {
                 add(block, createSlabItemTable(block)); // a double slab drops two
             } else if (block.defaultBlockState().hasProperty(BlockStateProperties.BED_PART)) {

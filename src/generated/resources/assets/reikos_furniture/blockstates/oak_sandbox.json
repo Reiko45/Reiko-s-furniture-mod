@@ -1,0 +1,91 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "reikos_furniture:block/oak_sandbox_base"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/oak_sandbox_side"
+      },
+      "when": {
+        "north": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/oak_sandbox_post"
+      },
+      "when": {
+        "north": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/oak_sandbox_side",
+        "y": 90
+      },
+      "when": {
+        "east": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/oak_sandbox_post",
+        "y": 90
+      },
+      "when": {
+        "east": "false",
+        "north": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/oak_sandbox_side",
+        "y": 180
+      },
+      "when": {
+        "south": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/oak_sandbox_post",
+        "y": 180
+      },
+      "when": {
+        "east": "false",
+        "south": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/oak_sandbox_side",
+        "y": 270
+      },
+      "when": {
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/oak_sandbox_post",
+        "y": 270
+      },
+      "when": {
+        "south": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "reikos_furniture:block/template/playground/sandbox_castle"
+      },
+      "when": {
+        "castle": "true"
+      }
+    }
+  ]
+}

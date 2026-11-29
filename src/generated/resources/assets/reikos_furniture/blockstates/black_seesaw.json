@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=east,main=false,plank=false": {
+      "model": "reikos_furniture:block/black_seesaw_end",
+      "y": 90
+    },
+    "facing=east,main=false,plank=true": {
+      "model": "reikos_furniture:block/black_seesaw_plank",
+      "y": 90
+    },
+    "facing=east,main=true,plank=false": {
+      "model": "reikos_furniture:block/black_seesaw_stand",
+      "y": 90
+    },
+    "facing=east,main=true,plank=true": {
+      "model": "reikos_furniture:block/black_seesaw_plank",
+      "y": 90
+    },
+    "facing=north,main=false,plank=false": {
+      "model": "reikos_furniture:block/black_seesaw_end"
+    },
+    "facing=north,main=false,plank=true": {
+      "model": "reikos_furniture:block/black_seesaw_plank"
+    },
+    "facing=north,main=true,plank=false": {
+      "model": "reikos_furniture:block/black_seesaw_stand"
+    },
+    "facing=north,main=true,plank=true": {
+      "model": "reikos_furniture:block/black_seesaw_plank"
+    },
+    "facing=south,main=false,plank=false": {
+      "model": "reikos_furniture:block/black_seesaw_end",
+      "y": 180
+    },
+    "facing=south,main=false,plank=true": {
+      "model": "reikos_furniture:block/black_seesaw_plank",
+      "y": 180
+    },
+    "facing=south,main=true,plank=false": {
+      "model": "reikos_furniture:block/black_seesaw_stand",
+      "y": 180
+    },
+    "facing=south,main=true,plank=true": {
+      "model": "reikos_furniture:block/black_seesaw_plank",
+      "y": 180
+    },
+    "facing=west,main=false,plank=false": {
+      "model": "reikos_furniture:block/black_seesaw_end",
+      "y": 270
+    },
+    "facing=west,main=false,plank=true": {
+      "model": "reikos_furniture:block/black_seesaw_plank",
+      "y": 270
+    },
+    "facing=west,main=true,plank=false": {
+      "model": "reikos_furniture:block/black_seesaw_stand",
+      "y": 270
+    },
+    "facing=west,main=true,plank=true": {
+      "model": "reikos_furniture:block/black_seesaw_plank",
+      "y": 270
+    }
+  }
+}

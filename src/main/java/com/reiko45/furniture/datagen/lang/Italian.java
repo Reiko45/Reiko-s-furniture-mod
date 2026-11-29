@@ -627,6 +627,17 @@ public class Italian extends RomanceGrammar {
         noun("shop_sign", "Insegna appesa", F);
         single("house_number_plate", "Targa del numero civico");
         text("config.reikos_furniture.villagers_use_furniture", "Gli abitanti usano i mobili");
+        noun("swing", "Altalena", F);
+        noun("slide", "Scivolo", M);
+        noun("trampoline", "Trampolino elastico", M);
+        noun("sandbox", "Sabbiera", F);
+        noun("seesaw", "Altalena a bilico", F);
+        noun("picnic_table", "Tavolo da picnic", M);
+        noun("garden_gnome", "Nano da giardino", M);
+        single("garden_fountain", "Fontana da giardino");
+        single("bird_bath", "Bagnetto per uccelli");
+        text("room.reikos_furniture.playground", "Parco giochi e giardino");
+        text("subtitles.reikos_furniture.slide", "Qualcuno scende dallo scivolo");
     }
 
     private void painting(String id, String title) {

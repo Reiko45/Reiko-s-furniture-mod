@@ -48,7 +48,9 @@ final class CarpentryCosts {
             Map.entry("crown_molding", 1),
             // Garage and library
             Map.entry("pegboard", 3),
-            Map.entry("library_ladder", 2));
+            Map.entry("library_ladder", 2),
+            // Playground and backyard
+            Map.entry("picnic_table", 4));
 
     private CarpentryCosts() {
     }

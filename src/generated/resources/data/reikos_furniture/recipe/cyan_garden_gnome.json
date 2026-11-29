@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "minecraft:terracotta"
+    },
+    "W": {
+      "item": "minecraft:cyan_wool"
+    }
+  },
+  "pattern": [
+    "W",
+    "T",
+    "T"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:cyan_garden_gnome"
+  }
+}

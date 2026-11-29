@@ -296,6 +296,15 @@ def basket_swish(rnd):
     return (high * mix + low * (1 - mix)) * np.sin(np.pi * np.linspace(0, 1, n)) * 0.7
 
 
+def slide(rnd):
+    """Sliding down a plastic chute: a rising, then fading rub."""
+    n = int(RATE * 0.6)
+    noise = rnd.standard_normal(n)
+    rub = lowpass(noise, 900) * 0.8 + (noise - lowpass(noise, 2500)) * 0.25
+    swell = np.sin(np.pi * np.linspace(0, 1, n)) ** 1.5
+    return rub * swell * 0.7
+
+
 def toolbox_latch():
     tt = t(0.25)
     click = np.zeros(len(tt))
@@ -332,4 +341,5 @@ if __name__ == "__main__":
     write("treadmill", treadmill(rnd), 0.5)
     write("punch_thud", punch_thud(rnd), 0.7)
     write("basket_swish", basket_swish(rnd), 0.6)
+    write("slide", slide(rnd), 0.6)
     print("sounds written to", os.path.normpath(OUT))

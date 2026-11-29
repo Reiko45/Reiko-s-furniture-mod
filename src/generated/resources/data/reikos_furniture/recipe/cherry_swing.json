@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:chain"
+    },
+    "L": {
+      "item": "minecraft:cherry_log"
+    },
+    "S": {
+      "item": "minecraft:cherry_slab"
+    }
+  },
+  "pattern": [
+    "L L",
+    "C C",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:cherry_swing"
+  }
+}

@@ -615,6 +615,17 @@ public class Japanese extends CjkGrammar {
         noun("shop_sign", "吊り看板", N);
         single("house_number_plate", "番地プレート");
         text("config.reikos_furniture.villagers_use_furniture", "村人が家具を使う");
+        noun("swing", "ブランコ", N);
+        noun("slide", "すべり台", N);
+        noun("trampoline", "トランポリン", N);
+        noun("sandbox", "砂場", N);
+        noun("seesaw", "シーソー", N);
+        noun("picnic_table", "ピクニックテーブル", N);
+        noun("garden_gnome", "ガーデンノーム", N);
+        single("garden_fountain", "庭の噴水");
+        single("bird_bath", "バードバス");
+        text("room.reikos_furniture.playground", "遊び場と裏庭");
+        text("subtitles.reikos_furniture.slide", "誰かがすべり台をすべる");
     }
 
     private void painting(String id, String title) {

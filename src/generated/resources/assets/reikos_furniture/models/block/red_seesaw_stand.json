@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/playground/seesaw_stand",
+  "textures": {
+    "color": "minecraft:block/red_concrete"
+  }
+}

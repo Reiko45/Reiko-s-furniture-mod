@@ -589,6 +589,17 @@ public class Spanish extends RomanceGrammar {
         noun("shop_sign", "Letrero colgante", M);
         single("house_number_plate", "Placa de número de casa");
         text("config.reikos_furniture.villagers_use_furniture", "Los aldeanos usan los muebles");
+        noun("swing", "Columpio", M);
+        noun("slide", "Tobogán", M);
+        noun("trampoline", "Cama elástica", F);
+        noun("sandbox", "Arenero", M);
+        noun("seesaw", "Balancín", M);
+        noun("picnic_table", "Mesa de pícnic", F);
+        noun("garden_gnome", "Gnomo de jardín", M);
+        single("garden_fountain", "Fuente de jardín");
+        single("bird_bath", "Bebedero para pájaros");
+        text("room.reikos_furniture.playground", "Parque infantil y patio");
+        text("subtitles.reikos_furniture.slide", "Alguien se tira por el tobogán");
     }
 
     private void painting(String id, String title) {

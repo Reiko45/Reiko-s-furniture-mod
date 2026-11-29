@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:chain"
+    },
+    "L": {
+      "item": "minecraft:jungle_log"
+    },
+    "S": {
+      "item": "minecraft:jungle_slab"
+    }
+  },
+  "pattern": [
+    "L L",
+    "C C",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:jungle_swing"
+  }
+}

@@ -105,6 +105,10 @@ def write(room, name, boxes, textures=None, display=None, cull=True, particle="#
     if display:
         model["display"] = display
     model["elements"] = [b.json(cull) for b in boxes]
+    for element in model["elements"]:
+        # Minecraft refuses the whole model if any element reaches outside -16..32.
+        if min(element["from"] + element["to"]) < -16 or max(element["from"] + element["to"]) > 32:
+            raise ValueError(f"{room}/{name}: element {element['from']}..{element['to']} is outside -16..32")
     path = os.path.join(OUT, room, name + ".json")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as fh:

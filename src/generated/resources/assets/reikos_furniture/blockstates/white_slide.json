@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=east,part=back": {
+      "model": "reikos_furniture:block/white_slide_back",
+      "y": 90
+    },
+    "facing=east,part=front": {
+      "model": "reikos_furniture:block/white_slide_front",
+      "y": 90
+    },
+    "facing=north,part=back": {
+      "model": "reikos_furniture:block/white_slide_back"
+    },
+    "facing=north,part=front": {
+      "model": "reikos_furniture:block/white_slide_front"
+    },
+    "facing=south,part=back": {
+      "model": "reikos_furniture:block/white_slide_back",
+      "y": 180
+    },
+    "facing=south,part=front": {
+      "model": "reikos_furniture:block/white_slide_front",
+      "y": 180
+    },
+    "facing=west,part=back": {
+      "model": "reikos_furniture:block/white_slide_back",
+      "y": 270
+    },
+    "facing=west,part=front": {
+      "model": "reikos_furniture:block/white_slide_front",
+      "y": 270
+    }
+  }
+}

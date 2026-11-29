@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/playground/slide_item",
+  "textures": {
+    "color": "minecraft:block/light_gray_concrete"
+  }
+}

@@ -652,6 +652,17 @@ public class Polish extends SlavicGrammar {
         noun("shop_sign", "Szyld", M);
         single("house_number_plate", "Tabliczka z numerem domu");
         text("config.reikos_furniture.villagers_use_furniture", "Osadnicy korzystają z mebli");
+        noun("swing", "Huśtawka", F);
+        noun("slide", "Zjeżdżalnia", F);
+        noun("trampoline", "Trampolina", F);
+        noun("sandbox", "Piaskownica", F);
+        noun("seesaw", "Huśtawka wagowa", F);
+        noun("picnic_table", "Stół piknikowy", M);
+        noun("garden_gnome", "Krasnal ogrodowy", M);
+        single("garden_fountain", "Fontanna ogrodowa");
+        single("bird_bath", "Poidełko dla ptaków");
+        text("room.reikos_furniture.playground", "Plac zabaw i ogród");
+        text("subtitles.reikos_furniture.slide", "Ktoś zjeżdża ze zjeżdżalni");
     }
 
     private void painting(String id, String title) {

@@ -37,6 +37,7 @@ public final class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> TREADMILL = register("treadmill");
     public static final DeferredHolder<SoundEvent, SoundEvent> PUNCH_THUD = register("punch_thud");
     public static final DeferredHolder<SoundEvent, SoundEvent> BASKET_SWISH = register("basket_swish");
+    public static final DeferredHolder<SoundEvent, SoundEvent> SLIDE = register("slide");
 
     /** English subtitles, keyed by sound name. */
     public static final java.util.Map<String, String> SUBTITLES = java.util.Map.ofEntries(
@@ -63,7 +64,8 @@ public final class ModSounds {
             java.util.Map.entry("steam_hiss", "Sauna steam hisses"),
             java.util.Map.entry("treadmill", "Treadmill whirs"),
             java.util.Map.entry("punch_thud", "Punching bag thuds"),
-            java.util.Map.entry("basket_swish", "Basket swishes"));
+            java.util.Map.entry("basket_swish", "Basket swishes"),
+            java.util.Map.entry("slide", "Someone slides down"));
 
     private ModSounds() {
     }

@@ -231,6 +231,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "playground": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#reikos_furniture:rooms/playground"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "spa": {
       "conditions": {
         "items": [
@@ -366,6 +376,9 @@
     ],
     [
       "gym"
+    ],
+    [
+      "playground"
     ]
   ],
   "rewards": {

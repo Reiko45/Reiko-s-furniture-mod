@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "block": "reikos_furniture:light_blue_slide",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "part": "back"
+              }
+            }
+          ],
+          "name": "reikos_furniture:light_blue_slide"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "reikos_furniture:blocks/light_blue_slide"
+}

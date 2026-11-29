@@ -1,0 +1,282 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#color",
+    "iron": "minecraft:block/iron_block",
+    "seat": "minecraft:block/black_concrete"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        6,
+        0
+      ],
+      "to": [
+        10,
+        7,
+        16
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ],
+          "texture": "#color"
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            10,
+            16
+          ],
+          "texture": "#color"
+        },
+        "north": {
+          "uv": [
+            6,
+            9,
+            10,
+            10
+          ],
+          "texture": "#color"
+        },
+        "south": {
+          "uv": [
+            6,
+            9,
+            10,
+            10
+          ],
+          "texture": "#color"
+        },
+        "west": {
+          "uv": [
+            0,
+            9,
+            16,
+            10
+          ],
+          "texture": "#color"
+        },
+        "east": {
+          "uv": [
+            0,
+            9,
+            16,
+            10
+          ],
+          "texture": "#color"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        7,
+        11
+      ],
+      "to": [
+        10.5,
+        8,
+        15
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            5.5,
+            1,
+            10.5,
+            5
+          ],
+          "texture": "#seat"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            11,
+            10.5,
+            15
+          ],
+          "texture": "#seat"
+        },
+        "north": {
+          "uv": [
+            5.5,
+            8,
+            10.5,
+            9
+          ],
+          "texture": "#seat"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            8,
+            10.5,
+            9
+          ],
+          "texture": "#seat"
+        },
+        "west": {
+          "uv": [
+            11,
+            8,
+            15,
+            9
+          ],
+          "texture": "#seat"
+        },
+        "east": {
+          "uv": [
+            1,
+            8,
+            5,
+            9
+          ],
+          "texture": "#seat"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        7,
+        9
+      ],
+      "to": [
+        8.5,
+        11,
+        10
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            7.5,
+            6,
+            8.5,
+            7
+          ],
+          "texture": "#iron"
+        },
+        "up": {
+          "uv": [
+            7.5,
+            9,
+            8.5,
+            10
+          ],
+          "texture": "#iron"
+        },
+        "north": {
+          "uv": [
+            7.5,
+            5,
+            8.5,
+            9
+          ],
+          "texture": "#iron"
+        },
+        "south": {
+          "uv": [
+            7.5,
+            5,
+            8.5,
+            9
+          ],
+          "texture": "#iron"
+        },
+        "west": {
+          "uv": [
+            9,
+            5,
+            10,
+            9
+          ],
+          "texture": "#iron"
+        },
+        "east": {
+          "uv": [
+            6,
+            5,
+            7,
+            9
+          ],
+          "texture": "#iron"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        10,
+        9
+      ],
+      "to": [
+        10.5,
+        11,
+        10
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            5.5,
+            6,
+            10.5,
+            7
+          ],
+          "texture": "#iron"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            9,
+            10.5,
+            10
+          ],
+          "texture": "#iron"
+        },
+        "north": {
+          "uv": [
+            5.5,
+            5,
+            10.5,
+            6
+          ],
+          "texture": "#iron"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            5,
+            10.5,
+            6
+          ],
+          "texture": "#iron"
+        },
+        "west": {
+          "uv": [
+            9,
+            5,
+            10,
+            6
+          ],
+          "texture": "#iron"
+        },
+        "east": {
+          "uv": [
+            6,
+            5,
+            7,
+            6
+          ],
+          "texture": "#iron"
+        }
+      }
+    }
+  ]
+}

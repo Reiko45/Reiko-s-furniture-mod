@@ -1,0 +1,145 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#wool",
+    "mat": "minecraft:block/black_concrete",
+    "steel": "minecraft:block/gray_concrete"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        9.5,
+        0
+      ],
+      "to": [
+        16,
+        10.5,
+        16
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#mat"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#mat"
+        },
+        "north": {
+          "uv": [
+            0,
+            5.5,
+            16,
+            6.5
+          ],
+          "texture": "#mat",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            5.5,
+            16,
+            6.5
+          ],
+          "texture": "#mat",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            5.5,
+            16,
+            6.5
+          ],
+          "texture": "#mat",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            5.5,
+            16,
+            6.5
+          ],
+          "texture": "#mat",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        7.5,
+        0
+      ],
+      "to": [
+        16,
+        9.5,
+        16
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#wool"
+        },
+        "north": {
+          "uv": [
+            0,
+            6.5,
+            16,
+            8.5
+          ],
+          "texture": "#wool",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            6.5,
+            16,
+            8.5
+          ],
+          "texture": "#wool",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            0,
+            6.5,
+            16,
+            8.5
+          ],
+          "texture": "#wool",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            6.5,
+            16,
+            8.5
+          ],
+          "texture": "#wool",
+          "cullface": "east"
+        }
+      }
+    }
+  ]
+}

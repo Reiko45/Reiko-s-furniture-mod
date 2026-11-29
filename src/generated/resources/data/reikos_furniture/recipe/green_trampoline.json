@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:slime_ball"
+    },
+    "W": {
+      "item": "minecraft:green_wool"
+    }
+  },
+  "pattern": [
+    "WWW",
+    "B B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:green_trampoline"
+  }
+}

@@ -48,6 +48,8 @@ public class FurnitureActionTrigger extends SimpleCriterionTrigger<FurnitureActi
     public static final String SMART_HOME = "smart_home";
     public static final String BRIGHT_LIGHTS = "bright_lights";
     public static final String VILLAGER_SAT = "villager_sat";
+    public static final String WEEE = "weee";
+    public static final String BOING = "boing";
 
     @Override
     public Codec<TriggerInstance> codec() {

@@ -101,7 +101,9 @@ public class SeatEntity extends Entity {
      */
     @Override
     protected Vec3 getPassengerAttachmentPoint(Entity passenger, EntityDimensions dimensions, float partialTick) {
-        return new Vec3(0, -0.6, 0).add(passenger.getVehicleAttachmentPoint(this));
+        Vec3 point = new Vec3(0, -0.6, 0).add(passenger.getVehicleAttachmentPoint(this));
+        BlockState state = level().getBlockState(blockPosition());
+        return state.getBlock() instanceof SeatBlock seat ? point.add(seat.riderOffset(level(), blockPosition(), state)) : point;
     }
 
     /** Mobs sitting down face the way the seat faces. */
@@ -109,8 +111,8 @@ public class SeatEntity extends Entity {
     protected void positionRider(Entity passenger, MoveFunction callback) {
         super.positionRider(passenger, callback);
         BlockState state = level().getBlockState(blockPosition());
-        if (passenger instanceof Mob mob && state.hasProperty(FurnitureBlock.FACING)) {
-            float yaw = state.getValue(FurnitureBlock.FACING).toYRot();
+        if (passenger instanceof Mob mob && state.getBlock() instanceof SeatBlock seat && state.hasProperty(FurnitureBlock.FACING)) {
+            float yaw = seat.sitterFacing(state).toYRot();
             mob.setYRot(yaw);
             mob.setYBodyRot(yaw);
             mob.setYHeadRot(yaw + Mth.clamp(Mth.wrapDegrees(mob.getYHeadRot() - yaw), -75F, 75F));

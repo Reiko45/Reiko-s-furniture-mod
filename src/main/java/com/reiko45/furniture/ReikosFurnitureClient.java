@@ -21,6 +21,8 @@ import com.reiko45.furniture.livingroom.WallClockRenderer;
 import com.reiko45.furniture.nursery.AquariumRenderer;
 import com.reiko45.furniture.nursery.BirdCageRenderer;
 import com.reiko45.furniture.nursery.NurseryFurniture;
+import com.reiko45.furniture.playground.PlaygroundFurniture;
+import com.reiko45.furniture.playground.PlaygroundRenderer;
 import com.reiko45.furniture.outdoor.GrillRenderer;
 import com.reiko45.furniture.outdoor.OutdoorFurniture;
 import com.reiko45.furniture.studio.CanvasItemRenderer;
@@ -76,7 +78,8 @@ public class ReikosFurnitureClient {
         // Bathtub water takes the biome's water color, like a cauldron.
         event.register((state, level, pos, tintIndex) -> level != null && pos != null
                 ? BiomeColors.getAverageWaterColor(level, pos) : 0x3F76E4, BathroomFurniture.BATHTUB.get(),
-                com.reiko45.furniture.spa.SpaFurniture.HOT_TUB.get());
+                com.reiko45.furniture.spa.SpaFurniture.HOT_TUB.get(), PlaygroundFurniture.GARDEN_FOUNTAIN.get(),
+                PlaygroundFurniture.BIRD_BATH.get());
     }
 
     /** The canvas item draws its painting. */
@@ -113,6 +116,8 @@ public class ReikosFurnitureClient {
         event.registerBlockEntityRenderer(StudioFurniture.CANVAS_BLOCK_ENTITY.get(), CanvasRenderer::new);
         event.registerBlockEntityRenderer(com.reiko45.furniture.core.text.TextSigns.TEXT_BLOCK_ENTITY.get(),
                 com.reiko45.furniture.core.text.TextRenderer::new);
+        // The swinging seat of the swing and the seesaw's planks.
+        event.registerBlockEntityRenderer(PlaygroundFurniture.PLAYGROUND_BLOCK_ENTITY.get(), PlaygroundRenderer::new);
     }
 
     /** The moving dolly shows a crate on it while it carries furniture. */

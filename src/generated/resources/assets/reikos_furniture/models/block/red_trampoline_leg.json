@@ -1,0 +1,6 @@
+{
+  "parent": "reikos_furniture:block/template/playground/trampoline_leg",
+  "textures": {
+    "wool": "minecraft:block/red_wool"
+  }
+}

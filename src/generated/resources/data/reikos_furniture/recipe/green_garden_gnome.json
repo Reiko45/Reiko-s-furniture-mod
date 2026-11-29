@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": {
+      "item": "minecraft:terracotta"
+    },
+    "W": {
+      "item": "minecraft:green_wool"
+    }
+  },
+  "pattern": [
+    "W",
+    "T",
+    "T"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:green_garden_gnome"
+  }
+}

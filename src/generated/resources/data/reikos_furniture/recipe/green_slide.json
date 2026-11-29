@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:green_concrete"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "  C",
+    " CC",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:green_slide"
+  }
+}

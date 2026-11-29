@@ -588,6 +588,17 @@ public class Portuguese extends RomanceGrammar {
         noun("shop_sign", "Placa Suspensa", F);
         single("house_number_plate", "Placa de Número da Casa");
         text("config.reikos_furniture.villagers_use_furniture", "Aldeões Usam os Móveis");
+        noun("swing", "Balanço", M);
+        noun("slide", "Escorregador", M);
+        noun("trampoline", "Cama Elástica", F);
+        noun("sandbox", "Caixa de Areia", F);
+        noun("seesaw", "Gangorra", F);
+        noun("picnic_table", "Mesa de Piquenique", F);
+        noun("garden_gnome", "Gnomo de Jardim", M);
+        single("garden_fountain", "Fonte de Jardim");
+        single("bird_bath", "Bebedouro de Pássaros");
+        text("room.reikos_furniture.playground", "Parquinho e Quintal");
+        text("subtitles.reikos_furniture.slide", "Alguém desce o escorregador");
     }
 
     private void painting(String id, String title) {

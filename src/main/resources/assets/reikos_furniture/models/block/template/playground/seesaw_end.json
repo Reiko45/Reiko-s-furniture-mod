@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#color",
+    "iron": "minecraft:block/iron_block",
+    "seat": "minecraft:block/black_concrete"
+  },
+  "elements": []
+}

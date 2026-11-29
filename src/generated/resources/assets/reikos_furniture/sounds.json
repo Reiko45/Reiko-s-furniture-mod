@@ -89,6 +89,12 @@
     ],
     "subtitle": "subtitles.reikos_furniture.sewing_machine"
   },
+  "slide": {
+    "sounds": [
+      "reikos_furniture:slide"
+    ],
+    "subtitle": "subtitles.reikos_furniture.slide"
+  },
   "sliding_door": {
     "sounds": [
       "reikos_furniture:sliding_door"

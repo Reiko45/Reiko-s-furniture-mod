@@ -599,6 +599,17 @@ public class German extends Grammar {
         noun("shop_sign", "Ladenschild", N);
         single("house_number_plate", "Hausnummernschild");
         text("config.reikos_furniture.villagers_use_furniture", "Dorfbewohner benutzen Möbel");
+        noun("swing", "Schaukel", F);
+        noun("slide", "Rutsche", F);
+        noun("trampoline", "Trampolin", N);
+        noun("sandbox", "Sandkasten", M);
+        noun("seesaw", "Wippe", F);
+        noun("picnic_table", "Picknicktisch", M);
+        noun("garden_gnome", "Gartenzwerg", M);
+        single("garden_fountain", "Gartenbrunnen");
+        single("bird_bath", "Vogeltränke");
+        text("room.reikos_furniture.playground", "Spielplatz & Garten");
+        text("subtitles.reikos_furniture.slide", "Jemand rutscht");
     }
 
     private void painting(String id, String title) {
