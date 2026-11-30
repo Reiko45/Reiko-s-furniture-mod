@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:take_a_seat",
+  "criteria": {
+    "doctors_orders": {
+      "conditions": {
+        "action": "doctors_orders"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.doctors_orders.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:light_blue_medical_bed"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.doctors_orders.title"
+    }
+  },
+  "requirements": [
+    [
+      "doctors_orders"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

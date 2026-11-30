@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:bright_lights",
+  "criteria": {
+    "teachers_pet": {
+      "conditions": {
+        "action": "teachers_pet"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.teachers_pet.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:blackboard"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.teachers_pet.title"
+    }
+  },
+  "requirements": [
+    [
+      "teachers_pet"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

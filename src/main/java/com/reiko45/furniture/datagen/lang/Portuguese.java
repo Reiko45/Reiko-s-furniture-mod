@@ -692,6 +692,156 @@ public class Portuguese extends RomanceGrammar {
         single("sea_chart", "Carta Náutica");
         text("room.reikos_furniture.harbor", "Cabine e Porto");
         text("subtitles.reikos_furniture.ships_wheel", "Timão gira");
+        text("catalog.reikos_furniture.handbook", "Como Funciona");
+        text("catalog.reikos_furniture.handbook_hint", "Escolha um tópico para ler como funciona.");
+        text("catalog.reikos_furniture.handbook_back", "‹ Todos os Tópicos");
+        text("catalog.reikos_furniture.handbook.sitting.title", "Assentos e Camas");
+        text("catalog.reikos_furniture.handbook.sitting.text",
+                "Clique com o botão direito em um assento com a mão vazia para sentar, e agache para levantar. Cabe "
+                + "um jogador em cada assento. Camas, beliches, barracas, sacos de dormir e redes funcionam como camas "
+                + "normais: durma para passar a noite e definir seu ponto de renascimento. Sofás virados para o mesmo "
+                + "lado se juntam em um sofá comprido, e mesas da mesma madeira, em uma mesa grande.");
+        text("catalog.reikos_furniture.handbook.placing.title", "Colocar Móveis");
+        text("catalog.reikos_furniture.handbook.placing.text",
+                "Enquanto você segura um móvel, uma prévia transparente mostra onde ele vai ficar e para que lado "
+                + "vai estar virado, e fica vermelha onde ele não cabe. Aperte R para girá-lo um quarto de volta antes "
+                + "de colocá-lo (agache e aperte R para o outro lado). Móveis de parede acompanham a parede. A maioria "
+                + "dos móveis pode ser colocada debaixo d'água.");
+        text("catalog.reikos_furniture.handbook.hammer.title", "Martelo");
+        text("catalog.reikos_furniture.handbook.hammer.text",
+                "Clique com o botão direito em um móvel colocado com o martelo de marceneiro para girá-lo no sentido "
+                + "horário, ou agache e clique com o botão direito para girá-lo para o outro lado. Móveis de dois "
+                + "blocos de altura giram inteiros. Camas, portas e móveis que não caberiam depois de girar ficam como "
+                + "estão.");
+        text("catalog.reikos_furniture.handbook.dolly.title", "Carrinho");
+        text("catalog.reikos_furniture.handbook.dolly.text",
+                "Clique com o botão direito em um móvel de armazenamento com o carrinho de mudança para pegá-lo com "
+                + "tudo o que tem dentro e depois clique com o botão direito onde quiser deixá-lo. Ele fica virado "
+                + "para você, com todo o conteúdo. Um cofre ou um baú do tesouro só pode ser movido pelo dono.");
+        text("catalog.reikos_furniture.handbook.repaint.title", "Repintar e Tingir");
+        text("catalog.reikos_furniture.handbook.repaint.text",
+                "Agache e clique com o botão direito em um móvel colocado com tábuas de outra madeira para refazê-lo "
+                + "nessa madeira, com um corante ou lã para mudar a cor do tecido, ou com o material de um estilo para "
+                + "dar a ele esse estilo. Ele continua virado para o mesmo lado e mantém o que estiver guardado nele. "
+                + "Para tingir um móvel de madeira, agache e clique com o botão direito nele com um corante; uma "
+                + "esponja tira o tingimento.");
+        text("catalog.reikos_furniture.handbook.workbench.title", "Marcenaria");
+        text("catalog.reikos_furniture.handbook.workbench.text",
+                "A bancada de marcenaria funciona como um cortador de pedras: coloque tábuas de qualquer madeira no "
+                + "espaço da esquerda, clique em um móvel e retire-o (Shift + clique para tantos quanto as tábuas "
+                + "permitirem). Ela faz, nessa madeira, todos os móveis feitos só de madeira. Móveis que precisam de "
+                + "outros materiais são feitos numa bancada de trabalho.");
+        text("catalog.reikos_furniture.handbook.catalog.title", "Este Catálogo");
+        text("catalog.reikos_furniture.handbook.catalog.text",
+                "Escolha uma seção à esquerda e clique em um móvel para ver a receita; role sobre ela para ver as "
+                + "outras madeiras e cores. “Fabricar” faz o móvel com o que está no seu inventário (Shift: quantos "
+                + "der). Pesquise por nome, cômodo ou estilo, marque seus favoritos com a estrela e coloque móveis na "
+                + "lista de compras para ver todos os materiais de que eles precisam.");
+        text("catalog.reikos_furniture.handbook.blueprints.title", "Plantas de Cômodo");
+        text("catalog.reikos_furniture.handbook.blueprints.text",
+                "Clique com o botão direito em dois cantos opostos de um cômodo com uma planta de cômodo para copiar "
+                + "os móveis dele e depois clique com o botão direito onde a cópia deve ficar: primeiro aparece uma "
+                + "prévia, e R a gira. No modo Sobrevivência, ela usa móveis do seu inventário e diz o que está "
+                + "faltando. Agache e clique com o botão direito no ar para apagar a planta.");
+        text("catalog.reikos_furniture.handbook.light_switches.title", "Interruptores");
+        text("catalog.reikos_furniture.handbook.light_switches.text",
+                "Segure um interruptor de luz, agache e clique com o botão direito em luminárias para conectá-las "
+                + "(até 32 luminárias num raio de 32 blocos) e depois coloque o interruptor numa parede. Clique nele "
+                + "com o botão direito para apagar todas as suas luminárias, ou para acendê-las se estiverem todas "
+                + "apagadas. Todas as luminárias do mod podem ser conectadas.");
+        text("catalog.reikos_furniture.handbook.smart_home.title", "Casa Inteligente");
+        text("catalog.reikos_furniture.handbook.smart_home.text",
+                "Conecte luminárias, a TV, o projetor e cortinas, persianas ou venezianas a um painel de controle, "
+                + "temporizador de luminárias ou sensor de movimento do mesmo jeito que a um interruptor de luz. O "
+                + "painel de controle comanda tudo de uma só tela, com cenas como Noite de Cinema e Boa Noite. O "
+                + "temporizador segue a hora do dia, e o sensor de movimento acende as luminárias enquanto houver "
+                + "alguém por perto.");
+        text("catalog.reikos_furniture.handbook.signs.title", "Placas e Quadros");
+        text("catalog.reikos_furniture.handbook.signs.text",
+                "Clique com o botão direito em um letreiro de neon, capacho, placa de número da casa, placa "
+                + "suspensa, quadro-negro ou quadro branco para escrever nele. Letreiros de neon da mesma cor e "
+                + "quadros do mesmo tipo, lado a lado numa parede, se juntam em um só letreiro comprido, com o texto "
+                + "ao longo de toda a fileira. Agache e clique com o botão direito em um letreiro de neon, ou use "
+                + "redstone, para ligá-lo e desligá-lo.");
+        text("catalog.reikos_furniture.handbook.appliances.title", "Eletrodomésticos");
+        text("catalog.reikos_furniture.handbook.appliances.text",
+                "O fogão e o micro-ondas cozinham a comida como um defumador. As máquinas de comidas e bebidas, da "
+                + "cafeteira à máquina de velas, começam assim que o que você coloca forma uma receita: clique com o "
+                + "botão direito nelas com cada ingrediente, e o resultado sai quando fica pronto. Neste catálogo, a "
+                + "página de cada item mostra como ele é feito.");
+        text("catalog.reikos_furniture.handbook.villagers.title", "Aldeões");
+        text("catalog.reikos_furniture.handbook.villagers.text",
+                "Quando têm tempo, os aldeões vão até as cadeiras, bancos e sofás por perto e se sentam um pouco: à "
+                + "mesa na hora da reunião, e diante de uma TV ligada no fim da tarde. Eles se levantam quando um "
+                + "jogador quer o assento. O moveleiro trabalha na bancada de marcenaria e negocia móveis.");
+        text("catalog.reikos_furniture.handbook.pets.title", "Pets");
+        text("catalog.reikos_furniture.handbook.pets.text",
+                "Gatos e cachorros domesticados tiram uma soneca nas caminhas de pet por perto, e também em sofás e "
+                + "camas (uma configuração do servidor pode limitá-los às caminhas de pet). Eles ficam perto do dono "
+                + "quando ele está por ali e nunca pegam um assento em que alguém esteja sentado. Pets feridos comem "
+                + "de um comedouro cheio de carne ou peixe e se curam.");
+        text("catalog.reikos_furniture.handbook.mail.title", "Correio");
+        text("catalog.reikos_furniture.handbook.mail.text",
+                "Uma caixa de correio pertence a quem a coloca. Qualquer um pode enviar dela até nove itens para o "
+                + "dono, ou para outro jogador que também tenha uma caixa de correio. A correspondência espera "
+                + "enquanto eles estão fora, aparece em qualquer uma das caixas deles, e a bandeira vermelha sobe "
+                + "quando há correspondência.");
+        text("catalog.reikos_furniture.handbook.elevator.title", "Elevadores");
+        text("catalog.reikos_furniture.handbook.elevator.text",
+                "Coloque blocos de elevador um acima do outro, com dois blocos livres acima de cada um. Pule em um "
+                + "elevador para subir até o próximo acima, e agache para descer até o próximo abaixo, a até 32 blocos "
+                + "de distância. Elevadores de qualquer cor funcionam juntos.");
+        text("catalog.reikos_furniture.handbook.playground.title", "Parquinho");
+        text("catalog.reikos_furniture.handbook.playground.text",
+                "Sente-se num balanço e ele balança cada vez mais alto. Suba a escada do escorregador e passe para a "
+                + "rampa para escorregar (agache para ficar parado). Camas elásticas fazem você quicar um pouco mais "
+                + "alto a cada vez, e cair nelas nunca machuca; agache para parar. Cabem dois numa gangorra, e um "
+                + "clique com o botão direito faz um castelo de areia na caixa de areia.");
+        text("catalog.reikos_furniture.handbook.farm.title", "Fazenda e Estábulo");
+        text("catalog.reikos_furniture.handbook.farm.text",
+                "Encha um cocho com o que os animais comem: animais feridos próximos se curam, e adultos com um "
+                + "parceiro por perto acasalam como se você os tivesse alimentado. As galinhas botam seus ovos nos "
+                + "ninhos. Agache e clique com o botão direito numa porta de estábulo para abrir só a metade de cima. "
+                + "Um latão de leite guarda quatro baldes de leite.");
+        text("catalog.reikos_furniture.handbook.lab.title", "Lab. e Observatório");
+        text("catalog.reikos_furniture.handbook.lab.text",
+                "No fundo, o alambique é um suporte de poções: qualquer poção pode ser preparada nele, e funis o "
+                + "abastecem. Clique com o botão direito num telescópio para olhar por ele; à noite, a céu aberto, ele "
+                + "diz qual é a fase da lua. O calendário lunar acompanha a lua.");
+        text("catalog.reikos_furniture.handbook.apiary.title", "Apiário");
+        text("catalog.reikos_furniture.handbook.apiary.text",
+                "As abelhas vivem nas caixas de colmeia como nas colmeias artificiais: as caixas se enchem de mel, "
+                + "que se tira com uma tesoura ou um frasco. A centrífuga de mel faz um frasco de mel com dois favos "
+                + "de mel e um frasco de vidro, e a máquina de velas faz velas com favo de mel e linha (adicione um "
+                + "corante para fazer velas coloridas).");
+        text("catalog.reikos_furniture.handbook.classroom.title", "Sala de Aula");
+        text("catalog.reikos_furniture.handbook.classroom.text",
+                "Escreva três linhas num quadro-negro ou quadro branco; quadros lado a lado formam um só quadro "
+                + "grande. A carteira escolar é assento e mesa ao mesmo tempo. O sino escolar toca quando você clica "
+                + "nele ou quando ele recebe um pulso de redstone, e as contas do ábaco deslizam quando você clica "
+                + "nelas.");
+        text("catalog.reikos_furniture.handbook.clinic.title", "Clínica");
+        text("catalog.reikos_furniture.handbook.clinic.text",
+                "Sente-se numa cama hospitalar quando estiver ferido para receber Regeneração até se recuperar. Os "
+                + "aldeões deixam as camas para os pacientes. O negatoscópio é uma luminária, e os biombos e suportes "
+                + "de soro têm dois blocos de altura.");
+        text("catalog.reikos_furniture.handbook.harbor.title", "Cabine do Navio");
+        text("catalog.reikos_furniture.handbook.harbor.text",
+                "Clique com o botão direito num timão para fazê-lo girar. O baú do tesouro é um cofre: só o jogador "
+                + "que o colocou pode abri-lo ou quebrá-lo. Clique numa escotilha para abri-la, e acenda e apague a "
+                + "lanterna de navio como qualquer luminária.");
+        text("advancements.reikos_furniture.going_up.title", "Subindo!");
+        text("advancements.reikos_furniture.going_up.description", "Ande de elevador");
+        text("advancements.reikos_furniture.cat_nap.title", "Soneca");
+        text("advancements.reikos_furniture.cat_nap.description", "Veja seu pet tirar uma soneca nos móveis");
+        text("advancements.reikos_furniture.busy_bee.title", "Abelhinha Ocupada");
+        text("advancements.reikos_furniture.busy_bee.description", "Tire o mel de uma caixa de colmeia cheia");
+        text("advancements.reikos_furniture.teachers_pet.title", "Queridinho do Professor");
+        text("advancements.reikos_furniture.teachers_pet.description", "Escreva em um quadro-negro ou quadro branco");
+        text("advancements.reikos_furniture.doctors_orders.title", "Ordens Médicas");
+        text("advancements.reikos_furniture.doctors_orders.description", "Recupere-se em uma cama hospitalar");
+        text("advancements.reikos_furniture.ahoy.title", "Ahoy!");
+        text("advancements.reikos_furniture.ahoy.description", "Gire um timão");
     }
 
     private void painting(String id, String title) {

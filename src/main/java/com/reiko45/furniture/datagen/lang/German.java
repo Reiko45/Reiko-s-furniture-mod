@@ -703,6 +703,155 @@ public class German extends Grammar {
         single("sea_chart", "Seekarte");
         text("room.reikos_furniture.harbor", "Kajüte & Hafen");
         text("subtitles.reikos_furniture.ships_wheel", "Steuerrad dreht sich");
+        text("catalog.reikos_furniture.handbook", "So funktioniert's");
+        text("catalog.reikos_furniture.handbook_hint", "Wähle ein Thema, um zu lesen, wie es funktioniert.");
+        text("catalog.reikos_furniture.handbook_back", "‹ Alle Themen");
+        text("catalog.reikos_furniture.handbook.sitting.title", "Sitzen & Betten");
+        text("catalog.reikos_furniture.handbook.sitting.text",
+                "Ein Rechtsklick mit leerer Hand auf einen Sitz setzt dich hin, durch Schleichen stehst du wieder "
+                + "auf. Auf jeden Sitz passt ein Spieler. Betten, Etagenbetten, Zelte, Schlafsäcke und Hängematten "
+                + "funktionieren wie Vanilla-Betten: Du schläfst die Nacht durch und setzt deinen "
+                + "Wiedereinstiegspunkt. Gleich ausgerichtete Sofas verbinden sich zu einem langen Sofa, Tische aus "
+                + "demselben Holz zu einem großen Tisch.");
+        text("catalog.reikos_furniture.handbook.placing.title", "Möbel platzieren");
+        text("catalog.reikos_furniture.handbook.placing.text",
+                "Solange du ein Möbelstück hältst, zeigt eine durchsichtige Vorschau, wo es hinkommt und in welche "
+                + "Richtung es zeigt; wo es nicht passt, färbt sie sich rot. Drücke R, um es vor dem Platzieren um "
+                + "eine Vierteldrehung zu drehen (Schleichen und R für die andere Richtung). Möbel an Wänden richten "
+                + "sich nach der Wand. Die meisten Möbel lassen sich auch unter Wasser platzieren.");
+        text("catalog.reikos_furniture.handbook.hammer.title", "Möbelhammer");
+        text("catalog.reikos_furniture.handbook.hammer.text",
+                "Ein Rechtsklick mit dem Möbelhammer auf ein platziertes Möbelstück dreht es im Uhrzeigersinn, beim "
+                + "Schleichen andersherum. Zwei Blöcke hohe Möbel drehen sich als Ganzes. Betten, Türen und Möbel, die "
+                + "nach dem Drehen nicht mehr passen würden, bleiben, wie sie sind.");
+        text("catalog.reikos_furniture.handbook.dolly.title", "Sackkarre");
+        text("catalog.reikos_furniture.handbook.dolly.text",
+                "Ein Rechtsklick mit der Sackkarre auf ein Aufbewahrungsmöbel hebt es mit allem darin auf, ein "
+                + "weiterer Rechtsklick stellt es dort ab, wo du es haben willst. Es wird samt Inhalt abgestellt und "
+                + "zeigt zu dir. Einen Tresor oder eine Schatztruhe kann nur der Besitzer bewegen.");
+        text("catalog.reikos_furniture.handbook.repaint.title", "Streichen & Beizen");
+        text("catalog.reikos_furniture.handbook.repaint.text",
+                "Klicke ein platziertes Möbelstück beim Schleichen rechts an: mit Brettern einer anderen Holzart, um "
+                + "es aus diesem Holz neu zu bauen, mit Farbstoff oder Wolle, um die Farbe seines Stoffs zu ändern, "
+                + "oder mit dem Material eines Stils, um ihm diesen Stil zu geben. Es behält seine Ausrichtung und "
+                + "seinen Inhalt. Um Holzmöbel zu beizen, klicke sie beim Schleichen mit einem Farbstoff rechts an; "
+                + "ein Schwamm entfernt die Beize.");
+        text("catalog.reikos_furniture.handbook.workbench.title", "Möbelwerkbank");
+        text("catalog.reikos_furniture.handbook.workbench.text",
+                "Die Möbelwerkbank funktioniert wie eine Steinsäge: Lege Bretter einer beliebigen Holzart in das "
+                + "linke Feld, klicke ein Möbelstück an und nimm es heraus (Umschalt-Klick für so viele, wie die "
+                + "Bretter reichen). Sie stellt jedes Möbelstück, das ganz aus Holz ist, in diesem Holz her. Möbel, "
+                + "die andere Materialien brauchen, werden an einer Werkbank hergestellt.");
+        text("catalog.reikos_furniture.handbook.catalog.title", "Dieser Katalog");
+        text("catalog.reikos_furniture.handbook.catalog.text",
+                "Wähle links einen Bereich und klicke auf ein Möbelstück, um sein Rezept zu sehen; scrolle darüber "
+                + "für seine anderen Hölzer und Farben. „Herstellen“ stellt es aus deinem Inventar her (Umschalt: so "
+                + "viele wie möglich). Suche nach Name, Raum oder Stil, markiere deine Favoriten mit dem Stern und "
+                + "setze Möbel auf die Einkaufsliste, um alle Materialien zu sehen, die sie brauchen.");
+        text("catalog.reikos_furniture.handbook.blueprints.title", "Raumbaupläne");
+        text("catalog.reikos_furniture.handbook.blueprints.text",
+                "Klicke mit einem Raumbauplan zwei gegenüberliegende Ecken eines Raums rechts an, um seine Möbel zu "
+                + "kopieren, und dann die Stelle, an die die Kopie soll: Zuerst erscheint eine Vorschau, und R dreht "
+                + "sie. Im Überlebensmodus nimmt der Plan die Möbel aus deinem Inventar und sagt dir, was fehlt. Ein "
+                + "Rechtsklick beim Schleichen in die Luft leert den Bauplan.");
+        text("catalog.reikos_furniture.handbook.light_switches.title", "Lichtschalter");
+        text("catalog.reikos_furniture.handbook.light_switches.text",
+                "Halte einen Lichtschalter und klicke beim Schleichen Lampen rechts an, um sie zu verbinden (bis zu "
+                + "32 Lampen im Umkreis von 32 Blöcken), und setze den Schalter dann an eine Wand. Ein Rechtsklick "
+                + "darauf schaltet alle seine Lampen aus oder, wenn alle aus sind, ein. Jede Lampe aus dieser Mod "
+                + "lässt sich verbinden.");
+        text("catalog.reikos_furniture.handbook.smart_home.title", "Smart Home");
+        text("catalog.reikos_furniture.handbook.smart_home.text",
+                "Lampen, den Fernseher, den Projektor sowie Vorhänge, Jalousien oder Fensterläden verbindest du "
+                + "genauso mit einem Steuerpanel, einer Lampen-Zeitschaltuhr oder einem Bewegungsmelder wie mit einem "
+                + "Lichtschalter. Das Steuerpanel bedient alles von einem Bildschirm aus, mit Szenen wie „Filmabend“ "
+                + "und „Gute Nacht“. Die Zeitschaltuhr richtet sich nach der Tageszeit, und der Bewegungsmelder "
+                + "schaltet die Lampen ein, solange jemand in der Nähe ist.");
+        text("catalog.reikos_furniture.handbook.signs.title", "Schilder & Tafeln");
+        text("catalog.reikos_furniture.handbook.signs.text",
+                "Klicke ein Neonschild, eine Fußmatte, ein Hausnummernschild, ein Ladenschild, eine Tafel oder ein "
+                + "Whiteboard rechts an, um darauf zu schreiben. Neonschilder einer Farbe und Tafeln einer Art "
+                + "verbinden sich nebeneinander an einer Wand zu einem langen Schild, dessen Text über die ganze Reihe "
+                + "läuft. Ein Rechtsklick beim Schleichen oder Redstone schaltet ein Neonschild ein und aus.");
+        text("catalog.reikos_furniture.handbook.appliances.title", "Küchengeräte");
+        text("catalog.reikos_furniture.handbook.appliances.text",
+                "Herd und Mikrowelle garen Essen wie ein Räucherofen. Die Geräte für Essen und Getränke, von der "
+                + "Kaffeemaschine bis zum Kerzenmacher, legen los, sobald das Hineingelegte ein Rezept ergibt: Klicke "
+                + "sie mit jeder Zutat rechts an, und wenn es fertig ist, springt das Ergebnis heraus. In diesem "
+                + "Katalog zeigt die Seite jedes Stücks, woraus es gemacht wird.");
+        text("catalog.reikos_furniture.handbook.villagers.title", "Dorfbewohner");
+        text("catalog.reikos_furniture.handbook.villagers.text",
+                "Wenn sie Zeit haben, gehen Dorfbewohner zu Stühlen, Bänken und Sofas in der Nähe und setzen sich "
+                + "eine Weile: zur Versammlungszeit an einen Tisch und abends vor einen eingeschalteten Fernseher. Sie "
+                + "stehen auf, wenn ein Spieler den Platz haben möchte. Der Möbeltischler arbeitet an der "
+                + "Möbelwerkbank und handelt mit Möbeln.");
+        text("catalog.reikos_furniture.handbook.pets.title", "Haustiere");
+        text("catalog.reikos_furniture.handbook.pets.text",
+                "Gezähmte Katzen und Hunde machen auf Haustierbetten in der Nähe ein Nickerchen, aber auch auf Sofas "
+                + "und Betten (eine Servereinstellung kann sie auf Haustierbetten beschränken). Sie bleiben bei ihrem "
+                + "Besitzer, solange er da ist, und nehmen nie einen Platz ein, auf dem schon jemand sitzt. Verletzte "
+                + "Haustiere fressen aus einem mit Fleisch oder Fisch gefüllten Futternapf und werden geheilt.");
+        text("catalog.reikos_furniture.handbook.mail.title", "Post");
+        text("catalog.reikos_furniture.handbook.mail.text",
+                "Ein Briefkasten gehört dem, der ihn aufstellt. Jeder kann von dort bis zu neun Gegenstände an den "
+                + "Besitzer schicken oder an einen anderen Spieler, der auch einen Briefkasten hat. Die Post wartet, "
+                + "solange der Empfänger fort ist, jeder seiner Briefkästen zeigt sie an, und die rote Fahne geht "
+                + "hoch, wenn Post da ist.");
+        text("catalog.reikos_furniture.handbook.elevator.title", "Aufzüge");
+        text("catalog.reikos_furniture.handbook.elevator.text",
+                "Stelle Aufzüge übereinander, mit zwei freien Blöcken über jedem. Spring auf einen Aufzug, um zum "
+                + "nächsten darüber zu fahren, und schleiche, um zum nächsten darunter zu fahren, bis zu 32 Blöcke "
+                + "weit. Aufzüge beliebiger Farben arbeiten zusammen.");
+        text("catalog.reikos_furniture.handbook.playground.title", "Spielplatz");
+        text("catalog.reikos_furniture.handbook.playground.text",
+                "Setz dich auf eine Schaukel, und sie schwingt immer höher. Klettere die Leiter der Rutsche hinauf "
+                + "und tritt auf die Rutschfläche, um hinunterzurutschen (schleiche, um stehen zu bleiben). Trampoline "
+                + "lassen dich jedes Mal ein wenig höher springen, und die Landung darauf tut nie weh; schleiche, um "
+                + "anzuhalten. Auf einer Wippe haben zwei Platz, und ein Rechtsklick baut im Sandkasten eine Sandburg.");
+        text("catalog.reikos_furniture.handbook.farm.title", "Bauernhof & Stall");
+        text("catalog.reikos_furniture.handbook.farm.text",
+                "Fülle einen Futtertrog mit dem, was Tiere fressen: Verletzte Tiere in der Nähe werden geheilt, und "
+                + "ausgewachsene Tiere mit einem Partner daneben vermehren sich, als hättest du sie gefüttert. Hühner "
+                + "legen ihre Eier in Nistkästen. Ein Rechtsklick beim Schleichen auf eine Stalltür öffnet nur ihre "
+                + "obere Hälfte. Eine Milchkanne fasst vier Milcheimer.");
+        text("catalog.reikos_furniture.handbook.lab.title", "Labor & Sternwarte");
+        text("catalog.reikos_furniture.handbook.lab.text",
+                "Der Alembik ist im Grunde ein Braustand: Jeder Trank lässt sich darin brauen, und Trichter befüllen "
+                + "ihn. Ein Rechtsklick auf ein Teleskop lässt dich hindurchschauen; nachts unter freiem Himmel verrät "
+                + "es dir die Mondphase. Der Mondkalender folgt dem Mond.");
+        text("catalog.reikos_furniture.handbook.apiary.title", "Imkerei");
+        text("catalog.reikos_furniture.handbook.apiary.text",
+                "Bienen leben in Bienenbeuten wie in Bienenstöcken: Die Beuten füllen sich mit Honig, und mit einer "
+                + "Schere oder einer Glasflasche holst du ihn heraus. Die Honigschleuder macht aus zwei Honigwaben und "
+                + "einer Glasflasche eine Honigflasche, und der Kerzenmacher macht aus Honigwabe und Faden Kerzen (gib "
+                + "einen Farbstoff dazu für farbige).");
+        text("catalog.reikos_furniture.handbook.classroom.title", "Klassenzimmer");
+        text("catalog.reikos_furniture.handbook.classroom.text",
+                "Schreibe drei Zeilen auf eine Tafel oder ein Whiteboard; nebeneinander bilden Tafeln eine große "
+                + "Tafel. Eine Schulbank ist Sitz und Pult in einem. Die Schulglocke läutet, wenn du sie anklickst "
+                + "oder ihr einen Redstone-Impuls gibst, und die Perlen des Abakus gleiten, wenn du sie anklickst.");
+        text("catalog.reikos_furniture.handbook.clinic.title", "Klinik");
+        text("catalog.reikos_furniture.handbook.clinic.text",
+                "Setz dich, wenn du verletzt bist, in ein Krankenbett, und du bekommst Regeneration, bis du wieder "
+                + "gesund bist. Dorfbewohner überlassen die Betten den Patienten. Der Röntgenbildbetrachter ist eine "
+                + "Lampe, und Paravents und Infusionsständer sind zwei Blöcke hoch.");
+        text("catalog.reikos_furniture.handbook.harbor.title", "Schiffskajüte");
+        text("catalog.reikos_furniture.handbook.harbor.text",
+                "Ein Rechtsklick auf ein Steuerrad bringt es zum Drehen. Die Schatztruhe ist ein Tresor: Nur der "
+                + "Spieler, der sie platziert hat, kann sie öffnen oder abbauen. Klicke ein Bullauge an, um es "
+                + "aufzuklappen, und schalte die Schiffslaterne wie jede Lampe.");
+        text("advancements.reikos_furniture.going_up.title", "Aufwärts!");
+        text("advancements.reikos_furniture.going_up.description", "Fahre mit einem Aufzug");
+        text("advancements.reikos_furniture.cat_nap.title", "Nickerchen");
+        text("advancements.reikos_furniture.cat_nap.description", "Sieh zu, wie dein Haustier auf den Möbeln ein Nickerchen macht");
+        text("advancements.reikos_furniture.busy_bee.title", "Fleißiges Bienchen");
+        text("advancements.reikos_furniture.busy_bee.description", "Ernte den Honig aus einer vollen Bienenbeute");
+        text("advancements.reikos_furniture.teachers_pet.title", "Lehrers Liebling");
+        text("advancements.reikos_furniture.teachers_pet.description", "Schreibe an eine Tafel oder ein Whiteboard");
+        text("advancements.reikos_furniture.doctors_orders.title", "Ärztliche Anordnung");
+        text("advancements.reikos_furniture.doctors_orders.description", "Werde in einem Krankenbett wieder gesund");
+        text("advancements.reikos_furniture.ahoy.title", "Ahoi!");
+        text("advancements.reikos_furniture.ahoy.description", "Dreh an einem Steuerrad");
     }
 
     private void painting(String id, String title) {

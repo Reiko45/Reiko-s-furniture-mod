@@ -125,4 +125,16 @@ public class CatalogListGameTests {
         helper.assertValueEqual(lists(player).count(id(block.asItem())), 2, "both nightstands on the list");
         helper.succeed();
     }
+
+    @GameTest(template = CoreGameTests.EMPTY)
+    public static void everyHandbookPageHasATitleTextAndIcon(GameTestHelper helper) {
+        java.util.Set<String> ids = new java.util.HashSet<>();
+        for (com.reiko45.furniture.core.catalog.CatalogHandbook.Topic topic : com.reiko45.furniture.core.catalog.CatalogHandbook.TOPICS) {
+            helper.assertTrue(ids.add(topic.id()), topic.id() + " is used once");
+            helper.assertFalse(topic.title().isBlank() || topic.text().isBlank(), topic.id() + " has a title and a text");
+            helper.assertFalse(topic.iconStack().isEmpty(), topic.id() + " has an icon");
+        }
+        helper.assertTrue(ids.size() >= 20, "about twenty pages");
+        helper.succeed();
+    }
 }

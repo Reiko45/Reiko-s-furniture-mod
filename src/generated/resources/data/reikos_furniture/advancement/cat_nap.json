@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:take_a_seat",
+  "criteria": {
+    "pet_nap": {
+      "conditions": {
+        "action": "pet_nap"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.cat_nap.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:red_pet_bed"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.cat_nap.title"
+    }
+  },
+  "requirements": [
+    [
+      "pet_nap"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

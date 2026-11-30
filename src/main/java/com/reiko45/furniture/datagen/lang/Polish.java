@@ -756,6 +756,154 @@ public class Polish extends SlavicGrammar {
         single("sea_chart", "Mapa morska");
         text("room.reikos_furniture.harbor", "Kajuta i port");
         text("subtitles.reikos_furniture.ships_wheel", "Obraca się ster");
+        text("catalog.reikos_furniture.handbook", "Jak to działa");
+        text("catalog.reikos_furniture.handbook_hint", "Wybierz temat, aby przeczytać, jak to działa.");
+        text("catalog.reikos_furniture.handbook_back", "‹ Wszystkie tematy");
+        text("catalog.reikos_furniture.handbook.sitting.title", "Siedzenie i łóżka");
+        text("catalog.reikos_furniture.handbook.sitting.text",
+                "Z pustą ręką kliknij siedzisko prawym przyciskiem, aby usiąść, a skradaj się, aby wstać. Na każdym "
+                + "siedzisku mieści się jeden gracz. Łóżka, łóżka piętrowe, namioty, śpiwory i hamaki działają jak "
+                + "zwykłe łóżka: możesz w nich przespać noc i ustawić punkt odradzania. Sofy zwrócone w tę samą stronę "
+                + "łączą się w jedną długą sofę, a stoły z tego samego drewna w jeden duży stół.");
+        text("catalog.reikos_furniture.handbook.placing.title", "Stawianie mebli");
+        text("catalog.reikos_furniture.handbook.placing.text",
+                "Gdy trzymasz mebel, przezroczysty podgląd pokazuje, gdzie stanie i w którą stronę będzie zwrócony, "
+                + "a tam, gdzie się nie mieści, robi się czerwony. Naciśnij R, aby przed postawieniem obrócić go o "
+                + "ćwierć obrotu (skradając się: w drugą stronę). Meble na ścianach dopasowują się do ściany. "
+                + "Większość mebli można stawiać pod wodą.");
+        text("catalog.reikos_furniture.handbook.hammer.title", "Młotek meblarski");
+        text("catalog.reikos_furniture.handbook.hammer.text",
+                "Trzymając młotek meblarski, kliknij prawym przyciskiem postawiony mebel, aby obrócić go zgodnie z "
+                + "ruchem wskazówek zegara; skradając się, obrócisz go w drugą stronę. Meble wysokie na dwa bloki "
+                + "obracają się w całości. Łóżka, drzwi i meble, które po obróceniu by się nie zmieściły, zostają bez "
+                + "zmian.");
+        text("catalog.reikos_furniture.handbook.dolly.title", "Wózek transportowy");
+        text("catalog.reikos_furniture.handbook.dolly.text",
+                "Trzymając wózek transportowy, kliknij prawym przyciskiem mebel do przechowywania, aby podnieść go z "
+                + "całą zawartością, a potem kliknij prawym przyciskiem tam, gdzie ma stanąć. Zostanie postawiony "
+                + "przodem do ciebie, razem z zawartością. Sejf lub skrzynię skarbów może przewieźć tylko ich "
+                + "właściciel.");
+        text("catalog.reikos_furniture.handbook.repaint.title", "Malowanie i bejca");
+        text("catalog.reikos_furniture.handbook.repaint.text",
+                "Skradając się, kliknij prawym przyciskiem postawiony mebel: deskami z innego drewna, aby wykonać go "
+                + "na nowo z tego drewna, barwnikiem lub wełną, aby zmienić kolor jego tkaniny, albo materiałem danego "
+                + "stylu, aby nadać mu ten styl. Mebel zachowuje swoje ustawienie i zawartość. Aby zabejcować "
+                + "drewniany mebel, kliknij go prawym przyciskiem barwnikiem, skradając się; gąbka usuwa bejcę.");
+        text("catalog.reikos_furniture.handbook.workbench.title", "Warsztat meblarski");
+        text("catalog.reikos_furniture.handbook.workbench.text",
+                "Warsztat meblarski działa jak przecinarka: włóż deski z dowolnego drewna do lewego pola, kliknij "
+                + "mebel i go wyjmij (Shift + kliknięcie: tyle, na ile starczy desek). Wytwarza z tego drewna każdy "
+                + "mebel wykonany w całości z drewna. Meble wymagające innych materiałów wytwarza się na stole "
+                + "rzemieślniczym.");
+        text("catalog.reikos_furniture.handbook.catalog.title", "Ten katalog");
+        text("catalog.reikos_furniture.handbook.catalog.text",
+                "Wybierz dział po lewej i kliknij mebel, aby zobaczyć jego recepturę; przewiń nad nim, aby zobaczyć "
+                + "inne rodzaje drewna i kolory. „Wytwórz” robi go z tego, co masz w ekwipunku (Shift: tyle, ile się "
+                + "da). Szukaj według nazwy, pomieszczenia lub stylu, oznaczaj ulubione gwiazdką i dodawaj meble do "
+                + "listy zakupów, aby zobaczyć wszystkie potrzebne materiały.");
+        text("catalog.reikos_furniture.handbook.blueprints.title", "Plany pomieszczeń");
+        text("catalog.reikos_furniture.handbook.blueprints.text",
+                "Trzymając plan pomieszczenia, kliknij prawym przyciskiem dwa przeciwległe narożniki pokoju, aby "
+                + "skopiować jego meble, a potem kliknij prawym przyciskiem miejsce, w którym ma stanąć kopia: "
+                + "najpierw pojawi się podgląd, a R go obraca. W trybie przetrwania plan używa mebli z twojego "
+                + "ekwipunku i mówi ci, czego brakuje. Skradając się, kliknij prawym przyciskiem w powietrze, aby "
+                + "wyczyścić plan.");
+        text("catalog.reikos_furniture.handbook.light_switches.title", "Włączniki światła");
+        text("catalog.reikos_furniture.handbook.light_switches.text",
+                "Trzymając włącznik światła, skradaj się i klikaj lampy prawym przyciskiem, aby je połączyć (do 32 "
+                + "lamp w promieniu 32 bloków), a potem umieść włącznik na ścianie. Kliknij go prawym przyciskiem, aby "
+                + "wyłączyć wszystkie jego lampy albo je włączyć, jeśli wszystkie są wyłączone. Połączyć można każdą "
+                + "lampę z tego modu.");
+        text("catalog.reikos_furniture.handbook.smart_home.title", "Inteligentny dom");
+        text("catalog.reikos_furniture.handbook.smart_home.text",
+                "Lampy, telewizor, projektor oraz zasłony, żaluzje lub okiennice łączysz z panelem sterowania, "
+                + "wyłącznikiem czasowym lamp lub czujnikiem ruchu tak samo jak z włącznikiem światła. Panel "
+                + "sterowania obsługuje je wszystkie z jednego ekranu, ze scenami takimi jak „Wieczór filmowy” i "
+                + "„Dobranoc”. Wyłącznik czasowy kieruje się porą dnia, a czujnik ruchu włącza lampy, gdy ktoś jest w "
+                + "pobliżu.");
+        text("catalog.reikos_furniture.handbook.signs.title", "Szyldy i tablice");
+        text("catalog.reikos_furniture.handbook.signs.text",
+                "Kliknij prawym przyciskiem neon, wycieraczkę, tabliczkę z numerem domu, szyld, tablicę lub białą "
+                + "tablicę, aby coś na nim napisać. Neony w jednym kolorze i tablice jednego rodzaju ustawione obok "
+                + "siebie na ścianie łączą się w jeden długi napis, którego tekst biegnie przez cały rząd. Skradając "
+                + "się, kliknij neon prawym przyciskiem lub użyj redstone, aby go włączyć lub wyłączyć.");
+        text("catalog.reikos_furniture.handbook.appliances.title", "Urządzenia");
+        text("catalog.reikos_furniture.handbook.appliances.text",
+                "Kuchenka i mikrofalówka gotują jedzenie jak wędzarka. Urządzenia do jedzenia i napojów, od ekspresu "
+                + "do kawy po maszynę do świec, zaczynają pracę, gdy tylko to, co do nich włożysz, tworzy recepturę: "
+                + "kliknij je prawym przyciskiem, trzymając po kolei każdy składnik, a gotowy wynik sam wyskoczy. "
+                + "Strona każdej pozycji w tym katalogu pokazuje, z czego powstaje.");
+        text("catalog.reikos_furniture.handbook.villagers.title", "Osadnicy");
+        text("catalog.reikos_furniture.handbook.villagers.text",
+                "Gdy mają czas, osadnicy podchodzą do pobliskich krzeseł, ławek oraz sof i siadają na chwilę: przy "
+                + "stole w porze spotkań, a wieczorem przed włączonym telewizorem. Wstają, gdy gracz chce zająć ich "
+                + "miejsce. Meblarz pracuje przy warsztacie meblarskim i handluje meblami.");
+        text("catalog.reikos_furniture.handbook.pets.title", "Zwierzaki");
+        text("catalog.reikos_furniture.handbook.pets.text",
+                "Oswojone koty i psy drzemią na pobliskich legowiskach dla zwierzaków, a także na sofach i łóżkach "
+                + "(ustawienie serwera może ograniczyć je do legowisk). Trzymają się blisko właściciela, gdy ten jest "
+                + "obecny, i nigdy nie zajmują miejsca, na którym ktoś siedzi. Ranne zwierzaki jedzą z miski na karmę "
+                + "wypełnionej mięsem lub rybą i wracają do zdrowia.");
+        text("catalog.reikos_furniture.handbook.mail.title", "Poczta");
+        text("catalog.reikos_furniture.handbook.mail.text",
+                "Skrzynka pocztowa należy do tego, kto ją postawi. Każdy może wysłać z niej do dziewięciu "
+                + "przedmiotów jej właścicielowi albo innemu graczowi, który też ma skrzynkę pocztową. Poczta czeka, "
+                + "gdy odbiorcy nie ma, widać ją w każdej z jego skrzynek, a czerwona chorągiewka podnosi się, gdy "
+                + "jest poczta.");
+        text("catalog.reikos_furniture.handbook.elevator.title", "Windy");
+        text("catalog.reikos_furniture.handbook.elevator.text",
+                "Ustaw bloki windy jeden nad drugim, z dwoma wolnymi blokami nad każdym. Skocz na windę, aby wjechać "
+                + "na następną powyżej, a skradaj się, aby zjechać na następną poniżej, do 32 bloków dalej. Windy w "
+                + "dowolnych kolorach współpracują ze sobą.");
+        text("catalog.reikos_furniture.handbook.playground.title", "Plac zabaw");
+        text("catalog.reikos_furniture.handbook.playground.text",
+                "Usiądź na huśtawce, a będzie się bujać coraz wyżej. Wejdź po drabince zjeżdżalni i stań na ślizgu, "
+                + "aby zjechać (skradaj się, aby zostać na miejscu). Trampoliny wybijają cię za każdym razem trochę "
+                + "wyżej, a lądowanie na nich nigdy nie boli; skradaj się, aby się zatrzymać. Na huśtawce wagowej mogą "
+                + "bujać się dwie osoby, a kliknięcie prawym przyciskiem buduje w piaskownicy zamek z piasku.");
+        text("catalog.reikos_furniture.handbook.farm.title", "Farma i stajnia");
+        text("catalog.reikos_furniture.handbook.farm.text",
+                "Napełnij koryto tym, co jedzą zwierzęta: ranne zwierzęta dookoła wracają do zdrowia, a dorosłe z "
+                + "partnerem w pobliżu rozmnażają się jak po nakarmieniu. Kury znoszą jajka do gniazd dla kur. "
+                + "Skradając się, kliknij prawym przyciskiem drzwi do stajni, aby otworzyć tylko ich górną połowę. "
+                + "Bańka na mleko mieści cztery wiadra mleka.");
+        text("catalog.reikos_furniture.handbook.lab.title", "Lab i obserwatorium");
+        text("catalog.reikos_furniture.handbook.lab.text",
+                "Alembik to w gruncie rzeczy statyw alchemiczny: można w nim uwarzyć każdą miksturę, a napełniać go "
+                + "mogą leje. Kliknij teleskop prawym przyciskiem, aby przez niego spojrzeć; nocą pod gołym niebem "
+                + "pokaże ci fazę księżyca. Kalendarz księżycowy zmienia się razem z księżycem.");
+        text("catalog.reikos_furniture.handbook.apiary.title", "Pasieka");
+        text("catalog.reikos_furniture.handbook.apiary.text",
+                "Ule działają jak zwykłe ule: mieszkają w nich pszczoły, wypełniają się miodem, a nożycami lub "
+                + "butelką go zbierzesz. Miodarka wytwarza butelkę miodu z dwóch plastrów miodu i szklanej butelki, a "
+                + "maszyna do świec robi świece z plastra miodu i nici (dodaj barwnik, aby były kolorowe).");
+        text("catalog.reikos_furniture.handbook.classroom.title", "Klasa");
+        text("catalog.reikos_furniture.handbook.classroom.text",
+                "Na tablicy lub białej tablicy możesz napisać trzy linijki; tablice obok siebie tworzą jedną dużą "
+                + "tablicę. Ławka szkolna to krzesło i biurko w jednym. Dzwonek szkolny dzwoni, gdy go klikniesz albo "
+                + "podasz mu impuls redstone, a koraliki liczydła przesuwają się, gdy je klikniesz.");
+        text("catalog.reikos_furniture.handbook.clinic.title", "Przychodnia");
+        text("catalog.reikos_furniture.handbook.clinic.text",
+                "Usiądź na łóżku szpitalnym, gdy brakuje ci zdrowia, a otrzymasz Regenerację, dopóki nie "
+                + "wyzdrowiejesz. Osadnicy zostawiają łóżka pacjentom. Negatoskop jest lampą, a parawany i stojaki na "
+                + "kroplówkę mają dwa bloki wysokości.");
+        text("catalog.reikos_furniture.handbook.harbor.title", "Kajuta");
+        text("catalog.reikos_furniture.handbook.harbor.text",
+                "Kliknij ster prawym przyciskiem, aby nim zakręcić. Skrzynia skarbów to sejf: otworzyć lub zniszczyć "
+                + "ją może tylko gracz, który ją postawił. Kliknij bulaj, aby go otworzyć, a latarnię okrętową włączaj "
+                + "jak każdą lampę.");
+        text("advancements.reikos_furniture.going_up.title", "W górę!");
+        text("advancements.reikos_furniture.going_up.description", "Przejedź się windą");
+        text("advancements.reikos_furniture.cat_nap.title", "Drzemka");
+        text("advancements.reikos_furniture.cat_nap.description", "Zobacz, jak twój zwierzak drzemie na meblach");
+        text("advancements.reikos_furniture.busy_bee.title", "Pracowita pszczółka");
+        text("advancements.reikos_furniture.busy_bee.description", "Zbierz miód z pełnego ula");
+        text("advancements.reikos_furniture.teachers_pet.title", "Pupil nauczyciela");
+        text("advancements.reikos_furniture.teachers_pet.description", "Napisz coś na tablicy lub białej tablicy");
+        text("advancements.reikos_furniture.doctors_orders.title", "Zalecenia lekarza");
+        text("advancements.reikos_furniture.doctors_orders.description", "Wyzdrowiej na łóżku szpitalnym");
+        text("advancements.reikos_furniture.ahoy.title", "Ahoj!");
+        text("advancements.reikos_furniture.ahoy.description", "Zakręć sterem");
     }
 
     private void painting(String id, String title) {

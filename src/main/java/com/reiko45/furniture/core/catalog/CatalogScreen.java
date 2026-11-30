@@ -94,6 +94,9 @@ public class CatalogScreen extends Screen {
     private Button craftButton;
     @Nullable
     private ResourceLocation craftTarget;
+    /** The open "How it works" page, or -1 for the list of pages. */
+    private int topic = -1;
+    private int textScroll;
 
     public CatalogScreen() {
         super(Component.translatable("item.reikos_furniture.furniture_catalog"));
@@ -183,6 +186,14 @@ public class CatalogScreen extends Screen {
         return section == listIndex();
     }
 
+    private int handbookIndex() {
+        return listIndex() + 1;
+    }
+
+    private boolean inHandbook() {
+        return section == handbookIndex();
+    }
+
     /** Every piece by any of its items (woods and colors). */
     private Map<Item, CatalogEntries.Entry> entryByItem() {
         if (entryByItem == null) {
@@ -215,6 +226,7 @@ public class CatalogScreen extends Screen {
             wanted.add(new CatalogEntries.Entry(List.of(new ItemStack(BuiltInRegistries.ITEM.get(entry.item()), entry.count()))));
         }
         out.add(new CatalogEntries.Section(Component.translatable("catalog.reikos_furniture.shopping_list"), wanted));
+        out.add(new CatalogEntries.Section(Component.translatable(CatalogHandbook.SECTION_KEY), List.of()));
         out.addAll(base);
         sections = out;
         section = Mth.clamp(section, 0, sections.size() - 1);
@@ -329,7 +341,9 @@ public class CatalogScreen extends Screen {
         g.fill(x - 4, y - 4, x + WIDTH + 4, y + HEIGHT + 4, COVER);
         g.fill(x, y, x + WIDTH, y + HEIGHT, PAPER);
         g.fill(x + LIST_W + 6, y + 18, x + LIST_W + 7, y + HEIGHT - 6, PAPER_DARK);
-        g.fill(detailX() - 4, y + 18, detailX() - 3, y + HEIGHT - 6, PAPER_DARK);
+        if (!inHandbook() || topic < 0) {
+            g.fill(detailX() - 4, y + 18, detailX() - 3, y + HEIGHT - 6, PAPER_DARK);
+        }
         g.drawString(font, title, x + (WIDTH - font.width(title)) / 2, y + 6, INK, false);
     }
 
@@ -340,8 +354,12 @@ public class CatalogScreen extends Screen {
         updateCraftButton();
         super.render(g, mouseX, mouseY, partialTick);
         renderSections(g, mouseX, mouseY);
-        ItemStack hoveredItem = renderGrid(g, mouseX, mouseY);
         tooltip = null;
+        if (inHandbook()) {
+            renderHandbook(g, mouseX, mouseY);
+            return;
+        }
+        ItemStack hoveredItem = renderGrid(g, mouseX, mouseY);
         ItemStack hoveredRecipe = inList() && selected == null ? renderMaterials(g, mouseX, mouseY) : renderDetail(g, mouseX, mouseY);
         if (hoveredItem != null) {
             g.renderTooltip(font, hoveredItem, mouseX, mouseY);
@@ -528,6 +546,79 @@ public class CatalogScreen extends Screen {
         return hovered;
     }
 
+    // ---- How it works ------------------------------------------------------------------------------
+
+    private int handbookRows() {
+        return GRID_ROWS;
+    }
+
+    private int handbookWidth() {
+        return left() + WIDTH - 6 - gridX();
+    }
+
+    /** The y of the first line of a page's text, below the back link and the title. */
+    private int pageTextTop() {
+        return top() + 20 + 30;
+    }
+
+    private int pageTextLines() {
+        return (top() + HEIGHT - 8 - pageTextTop()) / 10;
+    }
+
+    /**
+     * The "How it works" section: the list of pages in the middle with a hint on the right, or one page,
+     * whose text runs across both the middle and the right (the right alone is too narrow to read).
+     */
+    private void renderHandbook(GuiGraphics g, int mouseX, int mouseY) {
+        int x = gridX();
+        int y = top() + 20;
+        List<CatalogHandbook.Topic> topics = CatalogHandbook.TOPICS;
+        if (topic < 0) {
+            int rowW = COLS * SLOT;
+            for (int i = 0; i < handbookRows() && gridScroll + i < topics.size(); i++) {
+                CatalogHandbook.Topic page = topics.get(gridScroll + i);
+                int rowY = y + i * SLOT;
+                if (mouseX >= x && mouseX < x + rowW && mouseY >= rowY && mouseY < rowY + SLOT) {
+                    g.fill(x, rowY, x + rowW - 1, rowY + SLOT - 1, PAPER_DARK);
+                }
+                g.renderItem(page.iconStack(), x + 1, rowY + 1);
+                String name = Component.translatable(page.titleKey()).getString();
+                if (font.width(name) > rowW - 22) {
+                    name = font.plainSubstrByWidth(name, rowW - 22 - font.width("..")) + "..";
+                }
+                g.drawString(font, name, x + 20, rowY + 5, INK, false);
+            }
+            int pages = topics.size() - handbookRows();
+            if (pages > 0) {
+                String scroll = (gridScroll + 1) + "/" + (pages + 1);
+                g.drawString(font, scroll, x + COLS * SLOT - font.width(scroll), top() + HEIGHT - 11, INK_LIGHT, false);
+            }
+            lines(g, Component.translatable(CatalogHandbook.HINT_KEY), detailX(), y, detailWidth(), INK_LIGHT);
+            return;
+        }
+        CatalogHandbook.Topic page = topics.get(topic);
+        int w = handbookWidth();
+        Component back = Component.translatable(CatalogHandbook.BACK_KEY);
+        boolean overBack = mouseX >= x && mouseX < x + font.width(back) && mouseY >= y && mouseY < y + 9;
+        g.drawString(font, back, x, y, overBack ? INK : INK_LIGHT, false);
+        g.renderItem(page.iconStack(), x, y + 11);
+        g.drawString(font, Component.translatable(page.titleKey()).withStyle(ChatFormatting.BOLD), x + 20, y + 15, INK, false);
+        List<FormattedCharSequence> text = font.split(Component.translatable(page.textKey()), w);
+        int shown = pageTextLines();
+        textScroll = Mth.clamp(textScroll, 0, Math.max(0, text.size() - shown));
+        int lineY = pageTextTop();
+        for (int i = textScroll; i < text.size() && i < textScroll + shown; i++) {
+            g.drawString(font, text.get(i), x, lineY, INK, false);
+            lineY += 10;
+        }
+        if (textScroll > 0) {
+            g.drawString(font, "^", x + w - 6, pageTextTop() - 10, INK_LIGHT, false);
+        }
+        if (textScroll + shown < text.size()) {
+            g.drawString(font, "v", x + w - 6, top() + HEIGHT - 11, INK_LIGHT, false);
+        }
+    }
+
     /** For the shopping list: everything it needs, with how much of each the player has. */
     @Nullable
     private ItemStack renderMaterials(GuiGraphics g, int mouseX, int mouseY) {
@@ -659,14 +750,31 @@ public class CatalogScreen extends Screen {
             if (index < sections.size()) {
                 section = index;
                 gridScroll = 0;
-                if (inList()) {
-                    selected = null; // show what the list needs
+                topic = -1;
+                if (inList() || inHandbook()) {
+                    selected = null; // show what the list needs, or the pages
                 }
                 search.setFocused(false);
                 return true;
             }
         }
         int gx = gridX();
+        if (inHandbook()) {
+            if (topic < 0 && mouseX >= gx && mouseX < gx + COLS * SLOT && mouseY >= y && mouseY < y + handbookRows() * SLOT) {
+                int index = gridScroll + (int) ((mouseY - y) / SLOT);
+                if (index < CatalogHandbook.TOPICS.size()) {
+                    topic = index;
+                    textScroll = 0;
+                    search.setFocused(false);
+                    return true;
+                }
+            } else if (topic >= 0 && mouseX >= gx && mouseX < gx + font.width(Component.translatable(CatalogHandbook.BACK_KEY))
+                    && mouseY >= y && mouseY < y + 9) {
+                topic = -1;
+                return true;
+            }
+            return super.mouseClicked(mouseX, mouseY, button);
+        }
         if (mouseX >= gx && mouseX < gx + COLS * SLOT && mouseY >= y && mouseY < y + GRID_ROWS * SLOT) {
             int index = gridScroll * COLS + (int) ((mouseY - y) / SLOT) * COLS + (int) ((mouseX - gx) / SLOT);
             List<CatalogEntries.Entry> entries = sections.get(section).entries();
@@ -685,6 +793,12 @@ public class CatalogScreen extends Screen {
         int step = scrollY > 0 ? -1 : scrollY < 0 ? 1 : 0;
         if (mouseX < gridX() - 4) {
             listScroll = Mth.clamp(listScroll + step, 0, Math.max(0, sections.size() - listRows()));
+        } else if (inHandbook()) {
+            if (topic < 0) {
+                gridScroll = Mth.clamp(gridScroll + step, 0, Math.max(0, CatalogHandbook.TOPICS.size() - handbookRows()));
+            } else {
+                textScroll = Math.max(0, textScroll + step); // clamped when drawn
+            }
         } else if (mouseX < detailX() - 4) {
             int rows = Mth.positiveCeilDiv(sections.get(section).entries().size(), COLS);
             gridScroll = Mth.clamp(gridScroll + step, 0, Math.max(0, rows - GRID_ROWS));

@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:root",
+  "criteria": {
+    "ahoy": {
+      "conditions": {
+        "action": "ahoy"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.ahoy.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:oak_ships_wheel"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.ahoy.title"
+    }
+  },
+  "requirements": [
+    [
+      "ahoy"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:root",
+  "criteria": {
+    "going_up": {
+      "conditions": {
+        "action": "going_up"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.going_up.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:white_elevator"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.going_up.title"
+    }
+  },
+  "requirements": [
+    [
+      "going_up"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

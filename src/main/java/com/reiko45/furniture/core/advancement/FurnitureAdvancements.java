@@ -115,6 +115,12 @@ public class FurnitureAdvancements implements AdvancementProvider.AdvancementGen
         name("feeding_time", "Feeding Time", "See animals fall in love at a feeding trough");
         name("stargazer", "Stargazer", "Look at the night sky through a telescope");
         name("mad_scientist", "Mad Scientist", "Brew a potion in an alembic");
+        name("going_up", "Going Up", "Ride an elevator");
+        name("cat_nap", "Cat Nap", "See your pet take a nap on the furniture");
+        name("busy_bee", "Busy Bee", "Take the honey from a full hive box");
+        name("teachers_pet", "Teacher's Pet", "Write on a blackboard or a whiteboard");
+        name("doctors_orders", "Doctor's Orders", "Get well again in a medical bed");
+        name("ahoy", "Ahoy!", "Spin a ship's wheel");
     }
 
     private static void name(String id, String title, String description) {
@@ -225,6 +231,17 @@ public class FurnitureAdvancements implements AdvancementProvider.AdvancementGen
                 FurnitureActionTrigger.FEEDING_TIME);
         action(saver, "stargazer", "root", com.reiko45.furniture.lab.LabFurniture.TELESCOPE.get(), FurnitureActionTrigger.STARGAZER);
         action(saver, "mad_scientist", "root", com.reiko45.furniture.lab.LabFurniture.ALEMBIC.get(), FurnitureActionTrigger.MAD_SCIENTIST);
+        // 1.7: the elevator, pets on the furniture, the apiary, the classroom, the clinic and the harbor
+        action(saver, "going_up", "root", com.reiko45.furniture.core.elevator.Elevators.ELEVATOR.get(DyeColor.WHITE).get(),
+                FurnitureActionTrigger.GOING_UP);
+        action(saver, "cat_nap", "take_a_seat", com.reiko45.furniture.pets.PetFurniture.PET_BED.get(DyeColor.RED).get(),
+                FurnitureActionTrigger.PET_NAP);
+        action(saver, "busy_bee", "root", com.reiko45.furniture.apiary.ApiaryFurniture.HIVE_BOX.get(oak).get(), FurnitureActionTrigger.BUSY_BEE);
+        action(saver, "teachers_pet", "bright_lights", com.reiko45.furniture.school.SchoolFurniture.BLACKBOARD.get(),
+                FurnitureActionTrigger.TEACHERS_PET);
+        action(saver, "doctors_orders", "take_a_seat", com.reiko45.furniture.clinic.ClinicFurniture.MEDICAL_BED.get(DyeColor.LIGHT_BLUE).get(),
+                FurnitureActionTrigger.DOCTORS_ORDERS);
+        action(saver, "ahoy", "root", com.reiko45.furniture.harbor.HarborFurniture.SHIPS_WHEEL.get(oak).get(), FurnitureActionTrigger.AHOY);
     }
 
     /** An advancement for doing something with furniture ({@link FurnitureActionTrigger}). */

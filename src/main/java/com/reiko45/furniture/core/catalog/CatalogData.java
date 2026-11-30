@@ -71,6 +71,7 @@ public class CatalogData implements RoomData {
         add.accept("tooltip.reikos_furniture.painting", "\"%s\" by %s");
         add.accept("config.jade.plugin_reikos_furniture.furniture", "Reiko's Furniture");
         add.accept("config.waila.plugin_reikos_furniture.furniture", "Reiko's Furniture");
+        CatalogHandbook.translations(add);
         FurnitureAdvancements.NAMES.forEach((id, text) -> {
             add.accept(FurnitureAdvancements.titleKey(id), text[0]);
             add.accept(FurnitureAdvancements.descriptionKey(id), text[1]);

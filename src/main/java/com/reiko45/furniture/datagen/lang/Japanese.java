@@ -718,6 +718,111 @@ public class Japanese extends CjkGrammar {
         single("sea_chart", "海図");
         text("room.reikos_furniture.harbor", "船室と港");
         text("subtitles.reikos_furniture.ships_wheel", "舵輪が回る");
+        text("catalog.reikos_furniture.handbook", "使い方");
+        text("catalog.reikos_furniture.handbook_hint", "トピックを選ぶと、使い方を読めます。");
+        text("catalog.reikos_furniture.handbook_back", "‹ トピック一覧");
+        text("catalog.reikos_furniture.handbook.sitting.title", "座席とベッド");
+        text("catalog.reikos_furniture.handbook.sitting.text",
+                "素手で座席を右クリックすると座り、スニークすると立ち上がります。1つの座席に座れるのは1人までです。ベッド、二段ベッド、テント、寝袋、ハンモックはバニラのベッドと同じように使え、眠って夜を明かしたり、"
+                + "スポーン地点を設定したりできます。同じ向きのソファはつながって1つの長いソファになり、同じ木材のテーブルは1つの大きなテーブルになります。");
+        text("catalog.reikos_furniture.handbook.placing.title", "家具の設置");
+        text("catalog.reikos_furniture.handbook.placing.text",
+                "家具を持っていると、半透明のプレビューで置く場所と向きが表示され、置けない場所では赤くなります。設置する前にRを押すと90度回転します（スニークしながらRで逆回転）。壁に付ける家具は壁に合わせた向きに"
+                + "なります。ほとんどの家具は水中にも置けます。");
+        text("catalog.reikos_furniture.handbook.hammer.title", "家具用ハンマー");
+        text("catalog.reikos_furniture.handbook.hammer.text",
+                "設置した家具を家具用ハンマーで右クリックすると時計回りに、スニークしながら右クリックすると逆回りに回転します。高さ2ブロックの家具は丸ごと回転します。ベッド、ドア、回転すると収まらなくなる家具はそのま"
+                + "まです。");
+        text("catalog.reikos_furniture.handbook.dolly.title", "台車");
+        text("catalog.reikos_furniture.handbook.dolly.text",
+                "収納家具を台車で右クリックすると中身ごと持ち上げ、置きたい場所を右クリックすると降ろせます。家具はこちらを向いて、中身も入ったまま置かれます。金庫と宝箱は持ち主しか運べません。");
+        text("catalog.reikos_furniture.handbook.repaint.title", "塗り替えとステイン");
+        text("catalog.reikos_furniture.handbook.repaint.text",
+                "設置した家具をスニークしながら右クリックすると、別の木材の板材ならその木材で作り直され、染料か羊毛なら布の色が変わり、スタイルの素材ならそのスタイルになります。向きも収納した中身もそのままです。木製家"
+                + "具をステインで着色するには、スニークしながら染料で右クリックします。スポンジでステインを落とせます。");
+        text("catalog.reikos_furniture.handbook.workbench.title", "家具作業台");
+        text("catalog.reikos_furniture.handbook.workbench.text",
+                "家具作業台は石切台と同じように使えます。左のスロットに好きな木材の板材を入れ、家具をクリックして取り出します（Shift+クリックで板材が足りる分だけまとめて）。木材だけでできた家具は、すべてその木材"
+                + "で作れます。ほかの材料が必要な家具は作業台で作ります。");
+        text("catalog.reikos_furniture.handbook.catalog.title", "このカタログ");
+        text("catalog.reikos_furniture.handbook.catalog.text",
+                "左のセクションを選び、家具をクリックするとレシピが表示されます。その上でスクロールすると、ほかの木材や色に切り替わります。「作成」でインベントリ内の材料から作れます（Shift：作れるだけ）。名前・部"
+                + "屋・スタイルで検索したり、お気に入りに星を付けたり、家具を買い物リストに入れて必要な材料をすべて確認したりできます。");
+        text("catalog.reikos_furniture.handbook.blueprints.title", "部屋の設計図");
+        text("catalog.reikos_furniture.handbook.blueprints.text",
+                "部屋の設計図で部屋の対角にある2つの角を右クリックすると、その部屋の家具をコピーします。次にコピーを置きたい場所を右クリックします。まずプレビューが表示され、Rで回転できます。サバイバルではインベント"
+                + "リの家具が使われ、足りないものが表示されます。スニークしながら空中を右クリックすると設計図を消去します。");
+        text("catalog.reikos_furniture.handbook.light_switches.title", "照明スイッチ");
+        text("catalog.reikos_furniture.handbook.light_switches.text",
+                "照明スイッチを持ってスニークしながらランプを右クリックして接続し（32ブロック以内で最大32個）、スイッチを壁に取り付けます。スイッチを右クリックすると接続したランプがすべて消え、すべて消えているとき"
+                + "は点きます。このModのランプはすべて接続できます。");
+        text("catalog.reikos_furniture.handbook.smart_home.title", "スマートホーム");
+        text("catalog.reikos_furniture.handbook.smart_home.text",
+                "ランプ、テレビ、プロジェクター、カーテン、ブラインド、鎧戸は、照明スイッチと同じ方法でコントロールパネル、照明タイマー、人感センサーに接続できます。コントロールパネルでは1つの画面ですべてを操作でき、"
+                + "「映画の夜」や「おやすみ」などのシーンも使えます。タイマーは時刻に合わせて動き、人感センサーは近くに誰かいる間ランプを点けます。");
+        text("catalog.reikos_furniture.handbook.signs.title", "看板とボード");
+        text("catalog.reikos_furniture.handbook.signs.text",
+                "ネオンサイン、玄関マット、番地プレート、吊り看板、黒板、ホワイトボードを右クリックすると文字を書けます。同じ色のネオンサインや同じ種類のボードを壁に横に並べると、つながって1つの長い看板になり、文字が"
+                + "列全体に表示されます。ネオンサインは、スニークしながら右クリックするかレッドストーンでオン・オフを切り替えられます。");
+        text("catalog.reikos_furniture.handbook.appliances.title", "家電");
+        text("catalog.reikos_furniture.handbook.appliances.text",
+                "コンロと電子レンジは燻製器のように食べ物を調理します。コーヒーメーカーからキャンドルメーカーまで、食べ物や飲み物を作る家電は、入れたものでレシピがそろうとすぐに動き出します。材料を1つずつ持って右クリ"
+                + "ックすれば、完成したものが飛び出してきます。作り方はこのカタログのそれぞれのページに載っています。");
+        text("catalog.reikos_furniture.handbook.villagers.title", "村人");
+        text("catalog.reikos_furniture.handbook.villagers.text",
+                "村人は時間があると、近くの椅子やベンチ、ソファまで歩いて行き、しばらく座ります。集会の時間にはテーブルに、夜にはついているテレビの前に座ります。プレイヤーがその席に座りたいときは立ち上がります。家具職"
+                + "人は家具作業台で働き、家具を取引します。");
+        text("catalog.reikos_furniture.handbook.pets.title", "ペット");
+        text("catalog.reikos_furniture.handbook.pets.text",
+                "飼いならしたネコやイヌは、近くのペットベッドや、ソファやベッドの上で昼寝をします（サーバー設定でペットベッドだけにできます）。飼い主が近くにいればそのそばにいて、誰かが座っている席には座りません。けが"
+                + "をしたペットは、肉や魚を入れた餌皿から食べて回復します。");
+        text("catalog.reikos_furniture.handbook.mail.title", "郵便");
+        text("catalog.reikos_furniture.handbook.mail.text",
+                "郵便受けは設置した人のものになります。誰でもそこから、持ち主や、郵便受けを持っているほかのプレイヤーにアイテムを9個まで送れます。郵便は相手が留守の間も届いたまま待っていて、相手のどの郵便受けからでも"
+                + "確認でき、郵便があると赤い旗が上がります。");
+        text("catalog.reikos_furniture.handbook.elevator.title", "エレベーター");
+        text("catalog.reikos_furniture.handbook.elevator.text",
+                "エレベーターブロックを縦に並べ、それぞれの上に2ブロックの空きを作ります。エレベーターの上でジャンプすると上の次のエレベーターへ、スニークすると下の次のエレベーターへ移動します（最大32ブロック先まで"
+                + "）。色が違うエレベーター同士でも使えます。");
+        text("catalog.reikos_furniture.handbook.playground.title", "遊び場");
+        text("catalog.reikos_furniture.handbook.playground.text",
+                "ブランコに座ると、どんどん高く揺れます。すべり台のはしごを登ってすべり面に乗るとすべり降ります（スニークするとその場にとどまります）。トランポリンは跳ねるたびに少しずつ高く跳び、着地してもダメージを受"
+                + "けません。スニークすると止まります。シーソーには2人で乗れます。砂場を右クリックすると砂の城ができます。");
+        text("catalog.reikos_furniture.handbook.farm.title", "農場と馬小屋");
+        text("catalog.reikos_furniture.handbook.farm.text",
+                "飼い葉桶に動物の食べ物を入れると、近くのけがをした動物は回復し、近くに相手がいる大人の動物は、エサを与えたときと同じように繁殖します。ニワトリは産卵箱に卵を産みます。スニークしながら馬房の扉を右クリッ"
+                + "クすると、上半分だけが開きます。ミルク缶には牛乳入りバケツ4杯分が入ります。");
+        text("catalog.reikos_furniture.handbook.lab.title", "研究室と天文台");
+        text("catalog.reikos_furniture.handbook.lab.text",
+                "蒸留器のしくみは醸造台と同じです。どんなポーションも醸造でき、ホッパーで補充できます。望遠鏡を右クリックするとのぞけます。夜に空の開けた場所なら、月の満ち欠けを教えてくれます。月齢カレンダーは月に合わ"
+                + "せて変わります。");
+        text("catalog.reikos_furniture.handbook.apiary.title", "養蜂場");
+        text("catalog.reikos_furniture.handbook.apiary.text",
+                "ミツバチは養蜂箱と同じように巣箱に住みます。巣箱にはハチミツがたまり、ハサミか瓶で取り出せます。はちみつ分離機はハニカム2個とガラス瓶からハチミツ入りの瓶を作り、キャンドルメーカーはハニカムと糸からろ"
+                + "うそくを作ります（染料を加えると色付きになります）。");
+        text("catalog.reikos_furniture.handbook.classroom.title", "教室");
+        text("catalog.reikos_furniture.handbook.classroom.text",
+                "黒板やホワイトボードには3行書けます。横に並べたボードは1つの大きなボードになります。学校の机は座席と机を兼ねています。学校のベルはクリックするかレッドストーンのパルスを送ると鳴り、そろばんの玉はクリ"
+                + "ックするとスライドします。");
+        text("catalog.reikos_furniture.handbook.clinic.title", "診療所");
+        text("catalog.reikos_furniture.handbook.clinic.text",
+                "けがをしているときに医療用ベッドで体を起こして座ると、治るまで再生能力の効果を受けます。村人は患者のためにベッドを空けておきます。シャウカステンはランプとして使え、衝立と点滴スタンドは高さ2ブロックで"
+                + "す。");
+        text("catalog.reikos_furniture.handbook.harbor.title", "船室");
+        text("catalog.reikos_furniture.handbook.harbor.text",
+                "舵輪を右クリックすると回せます。宝箱は金庫と同じで、設置したプレイヤーだけが開けたり壊したりできます。舷窓はクリックすると開き、船のランタンはほかのランプと同じように点けたり消したりできます。");
+        text("advancements.reikos_furniture.going_up.title", "上へまいります");
+        text("advancements.reikos_furniture.going_up.description", "エレベーターに乗る");
+        text("advancements.reikos_furniture.cat_nap.title", "お昼寝");
+        text("advancements.reikos_furniture.cat_nap.description", "ペットが家具の上でお昼寝するのを見る");
+        text("advancements.reikos_furniture.busy_bee.title", "働き蜂");
+        text("advancements.reikos_furniture.busy_bee.description", "いっぱいになった巣箱からハチミツを採る");
+        text("advancements.reikos_furniture.teachers_pet.title", "先生のお気に入り");
+        text("advancements.reikos_furniture.teachers_pet.description", "黒板かホワイトボードに書く");
+        text("advancements.reikos_furniture.doctors_orders.title", "お医者さんの指示");
+        text("advancements.reikos_furniture.doctors_orders.description", "医療用ベッドで元気になる");
+        text("advancements.reikos_furniture.ahoy.title", "アホイ！");
+        text("advancements.reikos_furniture.ahoy.description", "舵輪を回す");
     }
 
     private void painting(String id, String title) {

@@ -1,0 +1,29 @@
+{
+  "parent": "reikos_furniture:root",
+  "criteria": {
+    "busy_bee": {
+      "conditions": {
+        "action": "busy_bee"
+      },
+      "trigger": "reikos_furniture:furniture_action"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.reikos_furniture.busy_bee.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "reikos_furniture:oak_hive_box"
+    },
+    "title": {
+      "translate": "advancements.reikos_furniture.busy_bee.title"
+    }
+  },
+  "requirements": [
+    [
+      "busy_bee"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
