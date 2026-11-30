@@ -744,6 +744,18 @@ public class Polish extends SlavicGrammar {
         single("eye_chart", "Tablica do badania wzroku");
         single("doctors_scale", "Waga lekarska");
         text("room.reikos_furniture.clinic", "Przychodnia");
+        noun("ships_wheel", "Ster", M);
+        noun("captains_chair", "Fotel kapitański", M);
+        single("treasure_chest", "Skrzynia skarbów");
+        single("porthole", "Bulaj");
+        single("ship_lantern", "Latarnia okrętowa");
+        single("anchor", "Kotwica");
+        single("lifebuoy", "Koło ratunkowe");
+        single("rope_coil", "Zwój liny");
+        single("ship_in_a_bottle", "Statek w butelce");
+        single("sea_chart", "Mapa morska");
+        text("room.reikos_furniture.harbor", "Kajuta i port");
+        text("subtitles.reikos_furniture.ships_wheel", "Obraca się ster");
     }
 
     private void painting(String id, String title) {

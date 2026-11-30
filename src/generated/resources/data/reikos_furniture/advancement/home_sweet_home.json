@@ -141,6 +141,16 @@
       },
       "trigger": "minecraft:inventory_changed"
     },
+    "harbor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#reikos_furniture:rooms/harbor"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
     "holiday": {
       "conditions": {
         "items": [
@@ -444,6 +454,9 @@
     ],
     [
       "clinic"
+    ],
+    [
+      "harbor"
     ]
   ],
   "rewards": {

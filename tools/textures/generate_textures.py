@@ -1664,6 +1664,54 @@ def clinic_textures():
     save(chart, "block/clinic/eye_chart.png")
 
 
+def sea_chart():
+    """A sea chart: a coast and an island in a blue sea on parchment, a compass rose, and a dotted route
+    from the harbor to an X."""
+    rnd = random.Random("sea_chart")
+    parchment, sea, land, green, ink, red = (0xE6, 0xD6, 0xAE), (0x6A, 0x9A, 0xC2), (0xD2, 0xB8, 0x7E), (0x7E, 0x9C, 0x52), \
+        (0x3A, 0x2C, 0x1E), (0xC0, 0x30, 0x28)
+    img = new(color=parchment)
+    px = img.load()
+    coast = [6, 6, 5, 5, 4, 4, 5, 6, 6, 5, 4, 3, 3, 4]  # how far the land reaches in, row by row (y 1..14)
+    for y in range(1, 15):
+        for x in range(1, 15):
+            if x <= coast[y - 1]:
+                c = green if x < coast[y - 1] - 1 else land
+            elif (x - 11) ** 2 + (y - 11) ** 2 <= 3:
+                c = land if (x - 11) ** 2 + (y - 11) ** 2 > 1 else green
+            else:
+                c = sea
+            px[x, y] = shade(c, 0.95 + rnd.random() * 0.08) + (255,)
+    for x, y in ((7, 3), (8, 3), (9, 3), (8, 2), (8, 4), (12, 3), (12, 2), (11, 3), (13, 3), (12, 4)):
+        if (x, y) in ((12, 3),):
+            px[x, y] = red + (255,)
+        elif x >= 11:
+            px[x, y] = ink + (255,)  # the compass rose
+    for x, y in ((7, 6), (8, 8), (9, 9), (10, 11)):
+        px[x, y] = red + (255,)  # the route
+    for x, y in ((10, 10), (12, 12), (12, 10), (10, 12)):
+        px[x, y] = red + (255,)  # the X, on the island
+    px[11, 11] = red + (255,)
+    for i in range(16):
+        for x, y in ((i, 0), (i, 15), (0, i), (15, i)):
+            px[x, y] = (0xC8, 0xB0, 0x80, 255)
+    save(img, "block/harbor/sea_chart.png")
+
+
+def rope():
+    """Twisted rope: tan strands running on the slant."""
+    rnd = random.Random("rope")
+    img = new()
+    px = img.load()
+    light, dark = (0xD4, 0xB8, 0x86), (0xA0, 0x80, 0x52)
+    for x in range(16):
+        for y in range(16):
+            k = (x + y) % 4
+            c = light if k == 0 else mix(light, dark, 0.45) if k in (1, 3) else dark
+            px[x, y] = shade(c, 0.93 + rnd.random() * 0.12) + (255,)
+    save(img, "block/harbor/rope.png")
+
+
 if __name__ == "__main__":
     catalog_item()
     style_textures()
@@ -1699,4 +1747,6 @@ if __name__ == "__main__":
     elevator_plate()
     abc_poster()
     clinic_textures()
+    sea_chart()
+    rope()
     print("textures written to", os.path.normpath(ROOT))

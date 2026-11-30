@@ -743,6 +743,18 @@ public class Russian extends SlavicGrammar {
         single("eye_chart", "Таблица для проверки зрения");
         single("doctors_scale", "Медицинские весы");
         text("room.reikos_furniture.clinic", "Клиника");
+        noun("ships_wheel", "Штурвал", M);
+        noun("captains_chair", "Капитанское кресло", N);
+        single("treasure_chest", "Сундук с сокровищами");
+        single("porthole", "Иллюминатор");
+        single("ship_lantern", "Корабельный фонарь");
+        single("anchor", "Якорь");
+        single("lifebuoy", "Спасательный круг");
+        single("rope_coil", "Бухта каната");
+        single("ship_in_a_bottle", "Корабль в бутылке");
+        single("sea_chart", "Морская карта");
+        text("room.reikos_furniture.harbor", "Каюта и гавань");
+        text("subtitles.reikos_furniture.ships_wheel", "Вращается штурвал");
     }
 
     private void painting(String id, String title) {

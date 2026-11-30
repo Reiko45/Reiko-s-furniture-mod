@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "T": {
+      "item": "minecraft:torch"
+    }
+  },
+  "pattern": [
+    " C ",
+    "GTG",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "reikos_furniture:ship_lantern"
+  }
+}

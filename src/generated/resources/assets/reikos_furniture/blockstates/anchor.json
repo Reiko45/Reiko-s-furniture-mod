@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "reikos_furniture:block/template/harbor/anchor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "reikos_furniture:block/template/harbor/anchor"
+    },
+    "facing=south": {
+      "model": "reikos_furniture:block/template/harbor/anchor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "reikos_furniture:block/template/harbor/anchor",
+      "y": 270
+    }
+  }
+}

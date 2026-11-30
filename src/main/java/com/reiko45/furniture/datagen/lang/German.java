@@ -691,6 +691,18 @@ public class German extends Grammar {
         single("eye_chart", "Sehtesttafel");
         single("doctors_scale", "Arztwaage");
         text("room.reikos_furniture.clinic", "Klinik");
+        noun("ships_wheel", "Steuerrad", N);
+        noun("captains_chair", "Kapitänsstuhl", M);
+        single("treasure_chest", "Schatztruhe");
+        single("porthole", "Bullauge");
+        single("ship_lantern", "Schiffslaterne");
+        single("anchor", "Anker");
+        single("lifebuoy", "Rettungsring");
+        single("rope_coil", "Seilrolle");
+        single("ship_in_a_bottle", "Buddelschiff");
+        single("sea_chart", "Seekarte");
+        text("room.reikos_furniture.harbor", "Kajüte & Hafen");
+        text("subtitles.reikos_furniture.ships_wheel", "Steuerrad dreht sich");
     }
 
     private void painting(String id, String title) {

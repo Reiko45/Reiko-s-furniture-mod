@@ -92,6 +92,7 @@ public final class DataGenerators {
             new com.reiko45.furniture.apiary.ApiaryData(),
             new com.reiko45.furniture.school.SchoolData(),
             new com.reiko45.furniture.clinic.ClinicData(),
+            new com.reiko45.furniture.harbor.HarborData(),
             new com.reiko45.furniture.villager.VillagerData(),
             new StyleData(),
             new CatalogData(),

@@ -59,7 +59,7 @@ public final class OfficeFurniture {
     @SuppressWarnings("DataFlowIssue")
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<SafeBlockEntity>> SAFE_BLOCK_ENTITY =
             ModBlockEntities.BLOCK_ENTITIES.register("safe",
-                    () -> BlockEntityType.Builder.of(SafeBlockEntity::new, SAFE.get()).build(null));
+                    () -> BlockEntityType.Builder.of(SafeBlockEntity::new, ModBlockEntities.blocksOfType(SafeBlock.class)).build(null));
 
     private OfficeFurniture() {
     }

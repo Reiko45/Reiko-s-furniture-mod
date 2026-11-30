@@ -681,6 +681,18 @@ public class Spanish extends RomanceGrammar {
         single("eye_chart", "Optotipo");
         single("doctors_scale", "Báscula médica");
         text("room.reikos_furniture.clinic", "Clínica");
+        noun("ships_wheel", "Timón", M);
+        noun("captains_chair", "Silla de capitán", F);
+        single("treasure_chest", "Cofre del tesoro");
+        single("porthole", "Ojo de buey");
+        single("ship_lantern", "Farol de barco");
+        single("anchor", "Ancla");
+        single("lifebuoy", "Salvavidas");
+        single("rope_coil", "Rollo de cuerda");
+        single("ship_in_a_bottle", "Barco en una botella");
+        single("sea_chart", "Carta náutica");
+        text("room.reikos_furniture.harbor", "Camarote y puerto");
+        text("subtitles.reikos_furniture.ships_wheel", "El timón gira");
     }
 
     private void painting(String id, String title) {

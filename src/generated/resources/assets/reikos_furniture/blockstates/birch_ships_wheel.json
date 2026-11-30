@@ -1,0 +1,244 @@
+{
+  "variants": {
+    "angle=0,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 90
+    },
+    "angle=0,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel"
+    },
+    "angle=0,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 180
+    },
+    "angle=0,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 270
+    },
+    "angle=1,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 90
+    },
+    "angle=1,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned"
+    },
+    "angle=1,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 180
+    },
+    "angle=1,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 270
+    },
+    "angle=10,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 90
+    },
+    "angle=10,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel"
+    },
+    "angle=10,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 180
+    },
+    "angle=10,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 270
+    },
+    "angle=11,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 90
+    },
+    "angle=11,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned"
+    },
+    "angle=11,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 180
+    },
+    "angle=11,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 270
+    },
+    "angle=12,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 90
+    },
+    "angle=12,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel"
+    },
+    "angle=12,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 180
+    },
+    "angle=12,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 270
+    },
+    "angle=13,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 90
+    },
+    "angle=13,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned"
+    },
+    "angle=13,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 180
+    },
+    "angle=13,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 270
+    },
+    "angle=14,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 90
+    },
+    "angle=14,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel"
+    },
+    "angle=14,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 180
+    },
+    "angle=14,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 270
+    },
+    "angle=15,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 90
+    },
+    "angle=15,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned"
+    },
+    "angle=15,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 180
+    },
+    "angle=15,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 270
+    },
+    "angle=2,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 90
+    },
+    "angle=2,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel"
+    },
+    "angle=2,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 180
+    },
+    "angle=2,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 270
+    },
+    "angle=3,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 90
+    },
+    "angle=3,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned"
+    },
+    "angle=3,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 180
+    },
+    "angle=3,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 270
+    },
+    "angle=4,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 90
+    },
+    "angle=4,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel"
+    },
+    "angle=4,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 180
+    },
+    "angle=4,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 270
+    },
+    "angle=5,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 90
+    },
+    "angle=5,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned"
+    },
+    "angle=5,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 180
+    },
+    "angle=5,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 270
+    },
+    "angle=6,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 90
+    },
+    "angle=6,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel"
+    },
+    "angle=6,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 180
+    },
+    "angle=6,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 270
+    },
+    "angle=7,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 90
+    },
+    "angle=7,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned"
+    },
+    "angle=7,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 180
+    },
+    "angle=7,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 270
+    },
+    "angle=8,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 90
+    },
+    "angle=8,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel"
+    },
+    "angle=8,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 180
+    },
+    "angle=8,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel",
+      "y": 270
+    },
+    "angle=9,facing=east": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 90
+    },
+    "angle=9,facing=north": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned"
+    },
+    "angle=9,facing=south": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 180
+    },
+    "angle=9,facing=west": {
+      "model": "reikos_furniture:block/birch_ships_wheel_turned",
+      "y": 270
+    }
+  }
+}

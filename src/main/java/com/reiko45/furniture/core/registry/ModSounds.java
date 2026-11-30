@@ -42,6 +42,7 @@ public final class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> ELEVATOR = register("elevator");
     public static final DeferredHolder<SoundEvent, SoundEvent> EXTRACTOR = register("extractor");
     public static final DeferredHolder<SoundEvent, SoundEvent> SCHOOL_BELL = register("school_bell");
+    public static final DeferredHolder<SoundEvent, SoundEvent> SHIPS_WHEEL = register("ships_wheel");
 
     /** English subtitles, keyed by sound name. */
     public static final java.util.Map<String, String> SUBTITLES = java.util.Map.ofEntries(
@@ -73,7 +74,8 @@ public final class ModSounds {
             java.util.Map.entry("churn", "Butter churn thumps"),
             java.util.Map.entry("elevator", "Elevator chimes"),
             java.util.Map.entry("extractor", "Honey extractor whirs"),
-            java.util.Map.entry("school_bell", "School bell rings"));
+            java.util.Map.entry("school_bell", "School bell rings"),
+            java.util.Map.entry("ships_wheel", "Ship's wheel turns"));
 
     private ModSounds() {
     }

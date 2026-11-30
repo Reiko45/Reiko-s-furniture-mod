@@ -705,6 +705,18 @@ public class Chinese extends CjkGrammar {
         single("eye_chart", "视力表");
         single("doctors_scale", "体重秤");
         text("room.reikos_furniture.clinic", "诊所");
+        noun("ships_wheel", "舵轮", N);
+        noun("captains_chair", "船长椅", N);
+        single("treasure_chest", "宝箱");
+        single("porthole", "舷窗");
+        single("ship_lantern", "船灯");
+        single("anchor", "船锚");
+        single("lifebuoy", "救生圈");
+        single("rope_coil", "绳卷");
+        single("ship_in_a_bottle", "瓶中船");
+        single("sea_chart", "海图");
+        text("room.reikos_furniture.harbor", "船舱与港口");
+        text("subtitles.reikos_furniture.ships_wheel", "舵轮：转动");
     }
 
     private void painting(String id, String title) {

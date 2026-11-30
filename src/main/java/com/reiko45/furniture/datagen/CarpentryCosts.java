@@ -54,7 +54,9 @@ final class CarpentryCosts {
             // Farm and stable
             Map.entry("feeding_trough", 2),
             Map.entry("saddle_rack", 2),
-            Map.entry("stable_door", 3));
+            Map.entry("stable_door", 3),
+            // Ship cabin and harbor
+            Map.entry("ships_wheel", 8));
 
     private CarpentryCosts() {
     }

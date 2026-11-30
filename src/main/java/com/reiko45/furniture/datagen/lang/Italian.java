@@ -719,6 +719,18 @@ public class Italian extends RomanceGrammar {
         single("eye_chart", "Ottotipo");
         single("doctors_scale", "Bilancia medica");
         text("room.reikos_furniture.clinic", "Clinica");
+        noun("ships_wheel", "Timone", M);
+        noun("captains_chair", "Sedia del capitano", F);
+        single("treasure_chest", "Forziere del tesoro");
+        single("porthole", "Oblò");
+        single("ship_lantern", "Lanterna da nave");
+        single("anchor", "Ancora");
+        single("lifebuoy", "Salvagente");
+        single("rope_coil", "Rotolo di corda");
+        single("ship_in_a_bottle", "Nave in bottiglia");
+        single("sea_chart", "Carta nautica");
+        text("room.reikos_furniture.harbor", "Cabina e porto");
+        text("subtitles.reikos_furniture.ships_wheel", "Il timone gira");
     }
 
     private void painting(String id, String title) {

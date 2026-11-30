@@ -113,6 +113,12 @@
     ],
     "subtitle": "subtitles.reikos_furniture.sewing_machine"
   },
+  "ships_wheel": {
+    "sounds": [
+      "reikos_furniture:ships_wheel"
+    ],
+    "subtitle": "subtitles.reikos_furniture.ships_wheel"
+  },
   "slide": {
     "sounds": [
       "reikos_furniture:slide"

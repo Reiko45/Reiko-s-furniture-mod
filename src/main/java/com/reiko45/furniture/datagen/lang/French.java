@@ -679,6 +679,18 @@ public class French extends RomanceGrammar {
         single("eye_chart", "Tableau d'acuité visuelle");
         single("doctors_scale", "Balance médicale");
         text("room.reikos_furniture.clinic", "Clinique");
+        noun("ships_wheel", "Barre à roue", F);
+        noun("captains_chair", "Fauteuil de capitaine", M);
+        single("treasure_chest", "Coffre au trésor");
+        single("porthole", "Hublot");
+        single("ship_lantern", "Lanterne de navire");
+        single("anchor", "Ancre");
+        single("lifebuoy", "Bouée de sauvetage");
+        single("rope_coil", "Rouleau de corde");
+        single("ship_in_a_bottle", "Bateau en bouteille");
+        single("sea_chart", "Carte marine");
+        text("room.reikos_furniture.harbor", "Cabine et port");
+        text("subtitles.reikos_furniture.ships_wheel", "La barre tourne");
     }
 
     private void painting(String id, String title) {

@@ -22,7 +22,9 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 /** English names. "oak_nightstand" becomes "Oak Nightstand", "light_gray_sofa" becomes "Light Gray Sofa". */
 public class FurnitureLanguageProvider extends LanguageProvider {
     /** Words that should not just be capitalized. */
-    private static final Map<String, String> SPECIAL_WORDS = Map.of("tv", "TV", "teachers", "Teacher's", "doctors", "Doctor's", "xray", "X-Ray", "iv", "IV");
+    private static final Map<String, String> SPECIAL_WORDS = Map.ofEntries(Map.entry("tv", "TV"), Map.entry("iv", "IV"),
+            Map.entry("xray", "X-Ray"), Map.entry("teachers", "Teacher's"), Map.entry("doctors", "Doctor's"), Map.entry("ships", "Ship's"),
+            Map.entry("captains", "Captain's"), Map.entry("in", "in"), Map.entry("a", "a"));
 
     /** Key holding the word for oak as it appears in names; modded woods swap it for their own name. */
     public static final String OAK_WORD_KEY = "reikos_furniture.wood.oak";

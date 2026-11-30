@@ -706,6 +706,18 @@ public class Japanese extends CjkGrammar {
         single("eye_chart", "視力検査表");
         single("doctors_scale", "体重計");
         text("room.reikos_furniture.clinic", "診療所");
+        noun("ships_wheel", "舵輪", N);
+        noun("captains_chair", "船長の椅子", N);
+        single("treasure_chest", "宝箱");
+        single("porthole", "舷窓");
+        single("ship_lantern", "船のランタン");
+        single("anchor", "錨");
+        single("lifebuoy", "救命浮き輪");
+        single("rope_coil", "巻いたロープ");
+        single("ship_in_a_bottle", "ボトルシップ");
+        single("sea_chart", "海図");
+        text("room.reikos_furniture.harbor", "船室と港");
+        text("subtitles.reikos_furniture.ships_wheel", "舵輪が回る");
     }
 
     private void painting(String id, String title) {

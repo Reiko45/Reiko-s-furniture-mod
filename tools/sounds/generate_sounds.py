@@ -351,6 +351,21 @@ def toolbox_latch():
     return click * env(len(tt), 0.001, 0.02)
 
 
+def ships_wheel(rnd):
+    """Wooden knocks of the spokes going round, slowing down, over a low creak."""
+    n = int(RATE * 1.4)
+    tt = t(1.4)
+    speed = np.exp(-tt * 1.6)
+    phase = np.cumsum(speed * 9 / RATE)
+    ticks = np.zeros(n)
+    ticks[np.where(np.diff(np.floor(phase), prepend=0) > 0)] = 1.0
+    k = t(0.06)
+    knock = np.sin(2 * np.pi * 230 * k) * np.exp(-k * 70)
+    knocks = np.convolve(ticks, knock)[:n] * 0.9
+    creak = lowpass(rnd.standard_normal(n), 350) * speed * 1.5
+    return (knocks + creak) * env(n, 0.01, 0.25)
+
+
 if __name__ == "__main__":
     rnd = np.random.default_rng(45)
     write("microwave_ding", microwave_ding(), 0.6)
@@ -382,4 +397,5 @@ if __name__ == "__main__":
     write("elevator", elevator(), 0.5)
     write("extractor", extractor(rnd), 0.5)
     write("school_bell", school_bell(), 0.5)
+    write("ships_wheel", ships_wheel(rnd), 0.6)
     print("sounds written to", os.path.normpath(OUT))
