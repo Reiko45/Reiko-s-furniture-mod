@@ -1,5 +1,86 @@
 # Changelog
 
+## 1.7.0
+
+3,545 furniture items in thirty-four sections (up from 3,380 in thirty), elevators, pets that nap on
+the furniture, and a "How It Works" guide in the catalog.
+
+### New features
+- **Elevators** in 16 colors: jump on one to go up to the next elevator above, sneak to go down to the
+  next one below (any color, up to 32 blocks away). An elevator needs two free blocks above it to be
+  stopped at, and each ride chimes at both ends.
+- **Pets use furniture:** with nothing to do, tamed cats and dogs walk to a pet bed nearby, or a sofa or
+  a bed, and nap there for half a minute to a minute. They stay near an owner who is around, never take
+  a seat someone is sitting on, and don't share a spot. A new server setting, Pets Use Furniture, keeps
+  them to pet beds.
+- **How It Works:** the furniture catalog has a new section with 23 short pages, from sitting and the
+  hammer to the smart home, villagers, elevators and each room with something to do, in every
+  language.
+
+### New rooms
+- **Apiary & candle shop:** hive boxes in every wood that bees live in like beehives (they fill with
+  honey for shears or a bottle), a honey extractor and a candle maker (plain and colored candles),
+  honey and candle shelves, flower carts, a candelabra that is a lamp, and a bee smoker.
+- **Classroom & school:** blackboards and whiteboards that join side by side and take three lines of
+  chalk or marker, school desks to sit at, teacher's desks and cubby shelves for storage, an abacus
+  whose beads slide, a school bell that rings on a click or a redstone pulse, a pencil cup and an ABC
+  poster.
+- **Clinic:** medical beds in 16 colors that give Regeneration to whoever sits up in them hurt, until
+  they are well, two-tall privacy screens, a first-aid cabinet, an X-ray lightbox that is a lamp, a
+  two-tall IV stand, a wheelchair, an eye chart and a doctor's scale.
+- **Ship cabin & harbor:** ship's wheels in every wood that spin, captain's chairs, a treasure chest
+  that only its owner can open or break (like the safe), a porthole that swings open, a ship's lantern
+  that is a lamp, an anchor, a lifebuoy, a rope coil, a ship in a bottle and a sea chart.
+
+### Villages
+- The furniture maker also sells flower carts, school desks, captain's chairs, ship's wheels and
+  elevators.
+
+### Advancements
+- Going Up, Cat Nap, Busy Bee, Teacher's Pet, Doctor's Orders and Ahoy! (43 in all). Home Sweet Home
+  asks for the four new rooms too.
+
+### Fixes
+- Cats never lay down in pet beds: vanilla's cat goal aims at the block above a bed, which is too high
+  for a low pet bed. They now curl up in them.
+
+## 1.6.0
+
+3,380 furniture items in thirty sections (up from 3,152 in twenty-seven): smart home controls,
+furniture you write on, villagers who sit on the furniture, and three new rooms.
+
+### New features
+- **Smart home:** a control panel that works linked lamps, light switches, TVs, projectors, curtains,
+  blinds and shutters from one screen, with the scenes Movie Night, Good Morning, Good Night and All
+  Off; a lamp timer that switches its lamps (and curtains) at set hours; and a motion sensor that
+  switches its lamps on while a player or villager is near and powers redstone meanwhile. They link
+  like the light switch and keep their links when broken.
+- **Furniture you write on:** neon signs in 16 colors that join into one long sign with two lines
+  across the whole row (sneak and right-click, redstone, a light switch or a control panel switches
+  them), doormats, a house number plate, and shop signs in every wood that read from both sides.
+- **Villagers use furniture:** in their free time grown-up villagers sit down on the mod's chairs,
+  benches, sofas and armchairs for a while: at a table at meeting time, and facing a TV that is on in
+  the evening. They get up for work, when hurt, or when a player wants the seat. A new server setting,
+  Villagers Use Furniture, turns it off.
+
+### New rooms
+- **Playground & backyard:** swings and seesaws that move with their riders, a slide, trampolines that
+  join and bounce you higher each time, sandboxes that join and hold a sandcastle, a picnic table,
+  garden gnomes, a garden fountain and a bird bath.
+- **Farm & stable:** feeding troughs that feed nearby animals (they heal, and pairs breed), a water
+  trough, straw bales to sit on, saddle racks, stable doors whose top half opens on its own, nesting
+  boxes the hens lay in, a butter churn (butter goes into croissants too) and a milk can.
+- **Lab & observatory:** an alembic that is a real brewing stand, a telescope to look through (it names
+  the moon's phase at night), a moon calendar, a star chart, potion shelves, specimen jars, a
+  microscope, a plasma lamp and lab benches that form corners.
+
+### Villages
+- The furniture maker also sells garden gnomes, trampolines, neon signs, swings and telescopes.
+
+### Advancements
+- Smart Home, Bright Lights, Make Yourself at Home, Weee!, Boing!, Farm Fresh, Feeding Time, Stargazer
+  and Mad Scientist (37 in all).
+
 ## 1.5.0
 
 3,152 furniture items in twenty-seven sections (up from 2,799 in twenty-three), new ways to place
